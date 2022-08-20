@@ -88,12 +88,17 @@ class CmsConfigWebsiteController extends Controller
 		//$model->translations = '{"es":{"name":"Espaniol","value":true},"en":{"name":"English","value":false},"de":{"name":"Deucht","value":false}}';
 
 		if ($model->load(Yii::$app->request->post())) {
-		    print_r($model->translations); exit();
+		    //print_r($model->translations); exit();
 		    $model->imageLogo = UploadedFile::getInstance($model, 'imageLogo');
 		    $model->imageFavicon = UploadedFile::getInstance($model, 'imageFavicon');
 		    //print_r($model->imageFavicon); exit();
 		    $model->imageWatermark = UploadedFile::getInstance($model, 'imageWatermark');
 		    $model->translations = json_encode($model->translations);
+		    $languages = [];
+		    foreach ($model->translations as $lang) {
+		        $languages[$lang] = $model->languages[$lang]["name"];
+		    }
+		    $model->translations = json_encode($languages);
 		    if ($model->uploadSave()) {
 		        // file is uploaded successfully
 		        return $this->redirect(['update', 'id'=>$model->id]);
