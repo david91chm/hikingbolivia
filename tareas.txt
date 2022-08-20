@@ -1,0 +1,5 @@
+Miguel
+	Mejorar el interfaz de menu y categorías
+	http://localhost/cmsapp/backend/web/index.php?r=category
+David
+	Terminar en la base de datos paginas y secciones  

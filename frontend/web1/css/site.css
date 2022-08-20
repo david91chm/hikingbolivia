@@ -1,0 +1,55 @@
+body {
+  background-color: #f5f5f5;
+}
+#gridAjaxAppBusinessGallery .list-view .item {
+  margin-top: 20px;
+}
+#gridAjaxAppBusinessGallery .list-view .item .card img {
+  width: 250px;
+  height: 250px;
+}
+#gridAjaxAppBusinessGallery .list-view .item .card .card-body {
+  border-top: 1px solid #ccc;
+}
+.headerBusiness {
+  margin-top: -145px;
+}
+.headerBusiness .imageBusiness {
+  width: 180px;
+  height: 180px;
+  border-radius: 20px;
+  border: 3px solid #fff;
+}
+.headerBusiness .rrssButtonList a {
+  font-size: 2rem;
+}
+.headerBusiness h3 {
+  font-weight: bold;
+}
+.list-group-item {
+  padding: 0.2rem .75rem;
+}
+.infoBusiness h5,
+.infoBusiness h6 {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+#gridProductoList .list-view .item {
+  margin-top: 20px;
+}
+#gridProductoList .list-view .item .card {
+  padding-top: 8px;
+}
+#gridProductoList .list-view .item .card img {
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 155px;
+  height: 155px;
+  float: none;
+  margin: auto;
+  margin-bottom: 8px;
+}
+#gridProductoList .list-view .item .card .card-body {
+  border-top: 1px solid #ccc;
+}

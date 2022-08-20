@@ -1,0 +1,92 @@
+<?php
+
+namespace backend\models;
+
+use Yii;
+
+/**
+ * This is the model class for table "cms_category".
+ *
+ * @property int $id
+ * @property string $title
+ * @property string $url
+ * @property string|null $translations
+ * @property string|null $description
+ * @property int|null $categoryId
+ * @property int|null $sorterAt
+ * @property int|null $visible
+ *
+ * @property CmsPaquete[] $cmsPaquetes
+*/
+class CmsCategory extends \yii\db\ActiveRecord{
+	/**
+	* {@inheritdoc}
+	*/
+	public static function tableName(){
+		return 'cms_category';
+	}
+
+	/**
+	* {@inheritdoc}
+	*/
+	public function rules(){
+		return [
+			[['title', 'url'], 'required'],
+            [['translations', 'description'], 'string'],
+		    [['url'], 'unique'],
+            [['categoryId', 'sorterAt', 'visible'], 'integer'],
+            [['title', 'url'], 'string', 'max' => 150],
+        ];
+	}
+
+	/**
+	* {@inheritdoc}
+	*/
+	public function attributeLabels(){
+		return [
+			'id' => 'ID',
+			'title' => 'Título',
+			'url' => 'Enlace',
+			'translations' => 'Traducciones',
+			'description' => 'Descripción',
+			'categoryId' => 'Categoría',
+			'sorterAt' => 'Ordernar',
+			'visible' => 'Visible',
+		];
+	}
+
+	/**
+	* Gets query for [[CmsPaquetes]].
+	*
+	* @return \yii\db\ActiveQuery
+	*/
+	public function getPackages(){
+		return $this->hasMany(CmsPackage::className(), ['categoryId' => 'id']);
+	}
+	/*
+	* Sorted Items CmsCategory
+	*/
+	public function saveSorted($listItem){
+		$sql="UPDATE cms_category SET sort = :odr WHERE id =:id";
+		$del=Yii::$app->db->createCommand($sql);
+		foreach($listItem as $id=>$sort){
+			$del->bindParam(":odr", $sort);
+			$del->bindParam(":id", $id);
+			$del->execute();
+		}
+		return true;
+	}
+	
+	/*
+	* Delete Group CmsCategory
+	*/
+	public static function deleteGroup($ids_array){
+		$sql="DELETE FROM cms_category WHERE id =:id";
+		$del=Yii::$app->db->createCommand($sql);
+		foreach($ids_array as $v){
+			$del->bindParam(":id", $v);
+			$del->execute();
+		}
+		return 1;
+	}
+}

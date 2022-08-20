@@ -1,0 +1,13 @@
+Options -Indexes
+IndexIgnore */*
+
+Options FollowSymlinks
+RewriteEngine on
+
+
+RewriteRule ^admin(.+)?$ backend/web/$1 [L,PT]
+RewriteRule ^account(.+)?$ account/web/$1 [L,PT]
+RewriteRule ^api/(.+)?$ api/web/$1 [L,PT]
+RewriteRule ^media/(.+)?$ media/$1 [L,PT]
+RewriteRule ^webapp(.+)?$ webapp/web/$1 [L,PT]
+RewriteRule ^(.+)?$ frontend/web/$1 [L,PT]

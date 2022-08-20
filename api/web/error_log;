@@ -1,0 +1,2490 @@
+[02-May-2019 14:38:41 America/Chicago] An Error occurred while handling another error:
+yii\base\InvalidRouteException: Unable to resolve the request "site/error". in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php:537
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#2 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#3 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_COOKIE' => 'advanced-backend=db44c5c3c13eb7ceef67baa8334ce22f; _identity-backend=972cfc5fa30b44f816e1389ee4463d60f582671be031716b7a5f91121f0beb39a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22Kon1NTU2Shf_exBg_wvQdmyVvRQL4u8d%22%2C2592000%5D%22%3B%7D; _csrf-backend=824bbf3a0ea3d106222d2a0b9d44de5c16426376b2e7c935ce27796aac2b938ea%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22YLOANXPx6PNskh1ZpC_RhO5Q2MwQDehL%22%3B%7D',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36',
+    'HTTP_X_FORWARDED_FOR' => '200.87.21.244',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtHQMR2IJfU@UKOz2y7kQAAASk',
+    'REDIRECT_URL' => '/api/',
+    'REMOTE_ADDR' => '200.87.21.244',
+    'REMOTE_PORT' => '50468',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtHQMR2IJfU@UKOz2y7kQAAASk',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556825921.051827907562255859375,
+    'REQUEST_TIME' => 1556825921,
+    'argv' => [],
+    'argc' => 0,
+]
+[02-May-2019 14:43:56 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_identity-backend=972cfc5fa30b44f816e1389ee4463d60f582671be031716b7a5f91121f0beb39a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22Kon1NTU2Shf_exBg_wvQdmyVvRQL4u8d%22%2C2592000%5D%22%3B%7D; _csrf-backend=824bbf3a0ea3d106222d2a0b9d44de5c16426376b2e7c935ce27796aac2b938ea%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22YLOANXPx6PNskh1ZpC_RhO5Q2MwQDehL%22%3B%7D; advanced-backend=2c514d511fd4a11dd689acd9389137cd',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36',
+    'HTTP_X_FORWARDED_FOR' => '200.87.21.244',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtIfMR2IJfU@UKOz2zAUgAAAQI',
+    'REDIRECT_URL' => '/api/',
+    'REMOTE_ADDR' => '200.87.21.244',
+    'REMOTE_PORT' => '56192',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtIfMR2IJfU@UKOz2zAUgAAAQI',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556826236.4994781017303466796875,
+    'REQUEST_TIME' => 1556826236,
+    'argv' => [],
+    'argc' => 0,
+]
+[02-May-2019 15:01:37 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_COOKIE' => '_identity-backend=972cfc5fa30b44f816e1389ee4463d60f582671be031716b7a5f91121f0beb39a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22Kon1NTU2Shf_exBg_wvQdmyVvRQL4u8d%22%2C2592000%5D%22%3B%7D; _csrf-backend=824bbf3a0ea3d106222d2a0b9d44de5c16426376b2e7c935ce27796aac2b938ea%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22YLOANXPx6PNskh1ZpC_RhO5Q2MwQDehL%22%3B%7D; advanced-backend=2c514d511fd4a11dd689acd9389137cd',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36',
+    'HTTP_X_FORWARDED_FOR' => '200.87.21.244',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtMoR5aN7wxuQ4rGPbS-wAAALY',
+    'REDIRECT_URL' => '/api/',
+    'REMOTE_ADDR' => '200.87.21.244',
+    'REMOTE_PORT' => '23477',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtMoR5aN7wxuQ4rGPbS-wAAALY',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556827297.326489925384521484375,
+    'REQUEST_TIME' => 1556827297,
+    'argv' => [],
+    'argc' => 0,
+]
+[02-May-2019 15:02:36 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_identity-backend=972cfc5fa30b44f816e1389ee4463d60f582671be031716b7a5f91121f0beb39a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22Kon1NTU2Shf_exBg_wvQdmyVvRQL4u8d%22%2C2592000%5D%22%3B%7D; _csrf-backend=824bbf3a0ea3d106222d2a0b9d44de5c16426376b2e7c935ce27796aac2b938ea%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22YLOANXPx6PNskh1ZpC_RhO5Q2MwQDehL%22%3B%7D; advanced-backend=2c514d511fd4a11dd689acd9389137cd',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36',
+    'HTTP_X_FORWARDED_FOR' => '200.87.21.244',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtM3B5aN7wxuQ4rGPbUegAAALc',
+    'REDIRECT_URL' => '/api/',
+    'REMOTE_ADDR' => '200.87.21.244',
+    'REMOTE_PORT' => '25237',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtM3B5aN7wxuQ4rGPbUegAAALc',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556827356.8468940258026123046875,
+    'REQUEST_TIME' => 1556827356,
+    'argv' => [],
+    'argc' => 0,
+]
+[02-May-2019 15:02:40 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_identity-backend=972cfc5fa30b44f816e1389ee4463d60f582671be031716b7a5f91121f0beb39a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22Kon1NTU2Shf_exBg_wvQdmyVvRQL4u8d%22%2C2592000%5D%22%3B%7D; _csrf-backend=824bbf3a0ea3d106222d2a0b9d44de5c16426376b2e7c935ce27796aac2b938ea%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22YLOANXPx6PNskh1ZpC_RhO5Q2MwQDehL%22%3B%7D; advanced-backend=2c514d511fd4a11dd689acd9389137cd',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36',
+    'HTTP_X_FORWARDED_FOR' => '200.87.21.244',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtM3x5aN7wxuQ4rGPbUgAAAAI4',
+    'REDIRECT_URL' => '/api/',
+    'REMOTE_ADDR' => '200.87.21.244',
+    'REMOTE_PORT' => '25293',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtM3x5aN7wxuQ4rGPbUgAAAAI4',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556827359.9919030666351318359375,
+    'REQUEST_TIME' => 1556827359,
+    'argv' => [],
+    'argc' => 0,
+]
+[02-May-2019 15:03:27 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_identity-backend=972cfc5fa30b44f816e1389ee4463d60f582671be031716b7a5f91121f0beb39a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22Kon1NTU2Shf_exBg_wvQdmyVvRQL4u8d%22%2C2592000%5D%22%3B%7D; _csrf-backend=824bbf3a0ea3d106222d2a0b9d44de5c16426376b2e7c935ce27796aac2b938ea%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22YLOANXPx6PNskh1ZpC_RhO5Q2MwQDehL%22%3B%7D; advanced-backend=2c514d511fd4a11dd689acd9389137cd',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36',
+    'HTTP_X_FORWARDED_FOR' => '200.87.21.244',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtNDh5aN7wxuQ4rGPbVQwAAAKg',
+    'REDIRECT_URL' => '/api/',
+    'REMOTE_ADDR' => '200.87.21.244',
+    'REMOTE_PORT' => '26379',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtNDh5aN7wxuQ4rGPbVQwAAAKg',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556827406.9653720855712890625,
+    'REQUEST_TIME' => 1556827406,
+    'argv' => [],
+    'argc' => 0,
+]
+[02-May-2019 15:03:29 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_identity-backend=972cfc5fa30b44f816e1389ee4463d60f582671be031716b7a5f91121f0beb39a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22Kon1NTU2Shf_exBg_wvQdmyVvRQL4u8d%22%2C2592000%5D%22%3B%7D; _csrf-backend=824bbf3a0ea3d106222d2a0b9d44de5c16426376b2e7c935ce27796aac2b938ea%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22YLOANXPx6PNskh1ZpC_RhO5Q2MwQDehL%22%3B%7D; advanced-backend=2c514d511fd4a11dd689acd9389137cd',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36',
+    'HTTP_X_FORWARDED_FOR' => '200.87.21.244',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtNER5aN7wxuQ4rGPbVSgAAAJQ',
+    'REDIRECT_URL' => '/api/',
+    'REMOTE_ADDR' => '200.87.21.244',
+    'REMOTE_PORT' => '26415',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtNER5aN7wxuQ4rGPbVSgAAAJQ',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556827409.3972780704498291015625,
+    'REQUEST_TIME' => 1556827409,
+    'argv' => [],
+    'argc' => 0,
+]
+[02-May-2019 15:04:02 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_identity-backend=972cfc5fa30b44f816e1389ee4463d60f582671be031716b7a5f91121f0beb39a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22Kon1NTU2Shf_exBg_wvQdmyVvRQL4u8d%22%2C2592000%5D%22%3B%7D; _csrf-backend=824bbf3a0ea3d106222d2a0b9d44de5c16426376b2e7c935ce27796aac2b938ea%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22YLOANXPx6PNskh1ZpC_RhO5Q2MwQDehL%22%3B%7D; advanced-backend=2c514d511fd4a11dd689acd9389137cd',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36',
+    'HTTP_X_FORWARDED_FOR' => '200.87.21.244',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtNMZM-r9DorTdMH3yFzgAAABQ',
+    'REDIRECT_URL' => '/api/',
+    'REMOTE_ADDR' => '200.87.21.244',
+    'REMOTE_PORT' => '27025',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtNMZM-r9DorTdMH3yFzgAAABQ',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556827442.2196300029754638671875,
+    'REQUEST_TIME' => 1556827442,
+    'argv' => [],
+    'argc' => 0,
+]
+[02-May-2019 15:08:27 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_COOKIE' => '_identity-backend=972cfc5fa30b44f816e1389ee4463d60f582671be031716b7a5f91121f0beb39a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22Kon1NTU2Shf_exBg_wvQdmyVvRQL4u8d%22%2C2592000%5D%22%3B%7D; _csrf-backend=824bbf3a0ea3d106222d2a0b9d44de5c16426376b2e7c935ce27796aac2b938ea%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22YLOANXPx6PNskh1ZpC_RhO5Q2MwQDehL%22%3B%7D; advanced-backend=2c514d511fd4a11dd689acd9389137cd',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36',
+    'HTTP_X_FORWARDED_FOR' => '200.87.21.244',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtOOx5aN7wxuQ4rGPbZZAAAAI8',
+    'REDIRECT_URL' => '/api/',
+    'REMOTE_ADDR' => '200.87.21.244',
+    'REMOTE_PORT' => '32651',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtOOx5aN7wxuQ4rGPbZZAAAAI8',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556827707.862452983856201171875,
+    'REQUEST_TIME' => 1556827707,
+    'argv' => [],
+    'argc' => 0,
+]
+[02-May-2019 15:09:42 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_identity-backend=972cfc5fa30b44f816e1389ee4463d60f582671be031716b7a5f91121f0beb39a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22Kon1NTU2Shf_exBg_wvQdmyVvRQL4u8d%22%2C2592000%5D%22%3B%7D; _csrf-backend=824bbf3a0ea3d106222d2a0b9d44de5c16426376b2e7c935ce27796aac2b938ea%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22YLOANXPx6PNskh1ZpC_RhO5Q2MwQDehL%22%3B%7D; advanced-backend=2c514d511fd4a11dd689acd9389137cd',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36',
+    'HTTP_X_FORWARDED_FOR' => '200.87.21.244',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtOhjfPqlKCvi4p8LDLEwAAAP0',
+    'REDIRECT_URL' => '/api/',
+    'REMOTE_ADDR' => '200.87.21.244',
+    'REMOTE_PORT' => '33941',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtOhjfPqlKCvi4p8LDLEwAAAP0',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556827782.2504189014434814453125,
+    'REQUEST_TIME' => 1556827782,
+    'argv' => [],
+    'argc' => 0,
+]
+[02-May-2019 15:10:11 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_identity-backend=972cfc5fa30b44f816e1389ee4463d60f582671be031716b7a5f91121f0beb39a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22Kon1NTU2Shf_exBg_wvQdmyVvRQL4u8d%22%2C2592000%5D%22%3B%7D; _csrf-backend=824bbf3a0ea3d106222d2a0b9d44de5c16426376b2e7c935ce27796aac2b938ea%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22YLOANXPx6PNskh1ZpC_RhO5Q2MwQDehL%22%3B%7D; advanced-backend=2c514d511fd4a11dd689acd9389137cd',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36',
+    'HTTP_X_FORWARDED_FOR' => '200.87.21.244',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtOozfPqlKCvi4p8LDLXwAAAPg',
+    'REDIRECT_URL' => '/api/',
+    'REMOTE_ADDR' => '200.87.21.244',
+    'REMOTE_PORT' => '34557',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtOozfPqlKCvi4p8LDLXwAAAPg',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556827811.588275909423828125,
+    'REQUEST_TIME' => 1556827811,
+    'argv' => [],
+    'argc' => 0,
+]
+[02-May-2019 15:10:14 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_identity-backend=972cfc5fa30b44f816e1389ee4463d60f582671be031716b7a5f91121f0beb39a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22Kon1NTU2Shf_exBg_wvQdmyVvRQL4u8d%22%2C2592000%5D%22%3B%7D; _csrf-backend=824bbf3a0ea3d106222d2a0b9d44de5c16426376b2e7c935ce27796aac2b938ea%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22YLOANXPx6PNskh1ZpC_RhO5Q2MwQDehL%22%3B%7D; advanced-backend=2c514d511fd4a11dd689acd9389137cd',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36',
+    'HTTP_X_FORWARDED_FOR' => '200.87.21.244',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtOppM-r9DorTdMH3yKVQAAABo',
+    'REDIRECT_URL' => '/api/',
+    'REMOTE_ADDR' => '200.87.21.244',
+    'REMOTE_PORT' => '34645',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtOppM-r9DorTdMH3yKVQAAABo',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556827814.449183940887451171875,
+    'REQUEST_TIME' => 1556827814,
+    'argv' => [],
+    'argc' => 0,
+]
+[02-May-2019 15:11:21 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_identity-backend=972cfc5fa30b44f816e1389ee4463d60f582671be031716b7a5f91121f0beb39a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22Kon1NTU2Shf_exBg_wvQdmyVvRQL4u8d%22%2C2592000%5D%22%3B%7D; _csrf-backend=824bbf3a0ea3d106222d2a0b9d44de5c16426376b2e7c935ce27796aac2b938ea%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22YLOANXPx6PNskh1ZpC_RhO5Q2MwQDehL%22%3B%7D; advanced-backend=2c514d511fd4a11dd689acd9389137cd',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36',
+    'HTTP_X_FORWARDED_FOR' => '200.87.21.244',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtO6JM-r9DorTdMH3yK7wAAACA',
+    'REDIRECT_URL' => '/api/',
+    'REMOTE_ADDR' => '200.87.21.244',
+    'REMOTE_PORT' => '35913',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtO6JM-r9DorTdMH3yK7wAAACA',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556827880.985186100006103515625,
+    'REQUEST_TIME' => 1556827880,
+    'argv' => [],
+    'argc' => 0,
+]
+[02-May-2019 15:11:24 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_ACCEPT_LANGUAGE' => 'es-ES,es;q=0.9',
+    'HTTP_CACHE_CONTROL' => 'max-age=0',
+    'HTTP_COOKIE' => '_identity-backend=972cfc5fa30b44f816e1389ee4463d60f582671be031716b7a5f91121f0beb39a%3A2%3A%7Bi%3A0%3Bs%3A17%3A%22_identity-backend%22%3Bi%3A1%3Bs%3A46%3A%22%5B5%2C%22Kon1NTU2Shf_exBg_wvQdmyVvRQL4u8d%22%2C2592000%5D%22%3B%7D; _csrf-backend=824bbf3a0ea3d106222d2a0b9d44de5c16426376b2e7c935ce27796aac2b938ea%3A2%3A%7Bi%3A0%3Bs%3A13%3A%22_csrf-backend%22%3Bi%3A1%3Bs%3A32%3A%22YLOANXPx6PNskh1ZpC_RhO5Q2MwQDehL%22%3B%7D; advanced-backend=2c514d511fd4a11dd689acd9389137cd',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1',
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/73.0.3683.103 Safari/537.36',
+    'HTTP_X_FORWARDED_FOR' => '200.87.21.244',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => '',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtO7JM-r9DorTdMH3yK@QAAADU',
+    'REDIRECT_URL' => '/api/',
+    'REMOTE_ADDR' => '200.87.21.244',
+    'REMOTE_PORT' => '35981',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtO7JM-r9DorTdMH3yK@QAAADU',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556827884.6999089717864990234375,
+    'REQUEST_TIME' => 1556827884,
+    'argv' => [],
+    'argc' => 0,
+]
+[02-May-2019 16:06:31 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_COOKIE' => '_csrf=f8de1684b598fa68ea8da08ca67aef247be9cb70847797301bbb0ad76753fa4ba%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22SNbRgXiCTnHwUZWASy7vSM6xgeKqPNNw%22%3B%7D; advanced-backend=5b2dffc8d3df91b5f82cec76deba6679',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 5.0; ASUS_Z00AD Build/LRX21V)',
+    'HTTP_X_FORWARDED_FOR' => '181.115.141.107',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtb1oeTOgpsiprnOnO0swAAARs',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtb1oeTOgpsiprnOnO0swAAARs',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtb1oeTOgpsiprnOnO0swAAARs',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '181.115.141.107',
+    'REMOTE_PORT' => '44960',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtb1oeTOgpsiprnOnO0swAAARs',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556831191.0687539577484130859375,
+    'REQUEST_TIME' => 1556831191,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[02-May-2019 16:06:33 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_COOKIE' => '_csrf=f8de1684b598fa68ea8da08ca67aef247be9cb70847797301bbb0ad76753fa4ba%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22SNbRgXiCTnHwUZWASy7vSM6xgeKqPNNw%22%3B%7D; advanced-backend=5b2dffc8d3df91b5f82cec76deba6679',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 5.0; ASUS_Z00AD Build/LRX21V)',
+    'HTTP_X_FORWARDED_FOR' => '181.115.141.107',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtb2R8lS8Ohuw9Qf35RXAAAAC8',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtb2R8lS8Ohuw9Qf35RXAAAAC8',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtb2R8lS8Ohuw9Qf35RXAAAAC8',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '181.115.141.107',
+    'REMOTE_PORT' => '44992',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtb2R8lS8Ohuw9Qf35RXAAAAC8',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556831193.5001308917999267578125,
+    'REQUEST_TIME' => 1556831193,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[02-May-2019 16:06:34 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_COOKIE' => '_csrf=f8de1684b598fa68ea8da08ca67aef247be9cb70847797301bbb0ad76753fa4ba%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22SNbRgXiCTnHwUZWASy7vSM6xgeKqPNNw%22%3B%7D; advanced-backend=5b2dffc8d3df91b5f82cec76deba6679',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 5.0; ASUS_Z00AD Build/LRX21V)',
+    'HTTP_X_FORWARDED_FOR' => '181.115.141.107',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtb2oeTOgpsiprnOnO0vgAAAPk',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtb2oeTOgpsiprnOnO0vgAAAPk',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtb2oeTOgpsiprnOnO0vgAAAPk',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '181.115.141.107',
+    'REMOTE_PORT' => '45012',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtb2oeTOgpsiprnOnO0vgAAAPk',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556831194.738955974578857421875,
+    'REQUEST_TIME' => 1556831194,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[02-May-2019 16:06:40 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_COOKIE' => '_csrf=f8de1684b598fa68ea8da08ca67aef247be9cb70847797301bbb0ad76753fa4ba%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22SNbRgXiCTnHwUZWASy7vSM6xgeKqPNNw%22%3B%7D; advanced-backend=5b2dffc8d3df91b5f82cec76deba6679',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 5.0; ASUS_Z00AD Build/LRX21V)',
+    'HTTP_X_FORWARDED_FOR' => '181.115.141.107',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtb4IeTOgpsiprnOnO0yAAAAPU',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtb4IeTOgpsiprnOnO0yAAAAPU',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtb4IeTOgpsiprnOnO0yAAAAPU',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '181.115.141.107',
+    'REMOTE_PORT' => '45056',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtb4IeTOgpsiprnOnO0yAAAAPU',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556831200.492189884185791015625,
+    'REQUEST_TIME' => 1556831200,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[02-May-2019 16:06:40 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_COOKIE' => '_csrf=f8de1684b598fa68ea8da08ca67aef247be9cb70847797301bbb0ad76753fa4ba%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22SNbRgXiCTnHwUZWASy7vSM6xgeKqPNNw%22%3B%7D; advanced-backend=5b2dffc8d3df91b5f82cec76deba6679',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 5.0; ASUS_Z00AD Build/LRX21V)',
+    'HTTP_X_FORWARDED_FOR' => '181.115.141.107',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtb4B8lS8Ohuw9Qf35RaQAAABs',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtb4B8lS8Ohuw9Qf35RaQAAABs',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtb4B8lS8Ohuw9Qf35RaQAAABs',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '181.115.141.107',
+    'REMOTE_PORT' => '45054',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtb4B8lS8Ohuw9Qf35RaQAAABs',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556831200.5010349750518798828125,
+    'REQUEST_TIME' => 1556831200,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[02-May-2019 16:42:10 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_COOKIE' => '_csrf=e66604e552299e8da4b073b233132c45bd138461922b86cc7af1bf50e2dd6c12a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22VluIHeXtMOL1t7ubY1TWVkIe9qTtKqd8%22%3B%7D; advanced-backend=efff15febb1b6df73fdcbb547dc34822',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 6.0.1; 5056W Build/MMB29M)',
+    'HTTP_X_FORWARDED_FOR' => '181.188.177.242',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtkMWVDRdaESUtt@9jpdAAAAAk',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtkMWVDRdaESUtt@9jpdAAAAAk',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtkMWVDRdaESUtt@9jpdAAAAAk',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '181.188.177.242',
+    'REMOTE_PORT' => '35789',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtkMWVDRdaESUtt@9jpdAAAAAk',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556833329.9048149585723876953125,
+    'REQUEST_TIME' => 1556833329,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[02-May-2019 16:42:17 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_COOKIE' => '_csrf=e66604e552299e8da4b073b233132c45bd138461922b86cc7af1bf50e2dd6c12a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22VluIHeXtMOL1t7ubY1TWVkIe9qTtKqd8%22%3B%7D; advanced-backend=efff15febb1b6df73fdcbb547dc34822',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 6.0.1; 5056W Build/MMB29M)',
+    'HTTP_X_FORWARDED_FOR' => '181.188.177.242',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtkOTNeAS4iAwkFEziqVwAAAIQ',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtkOTNeAS4iAwkFEziqVwAAAIQ',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtkOTNeAS4iAwkFEziqVwAAAIQ',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '181.188.177.242',
+    'REMOTE_PORT' => '36079',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtkOTNeAS4iAwkFEziqVwAAAIQ',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556833337.4140799045562744140625,
+    'REQUEST_TIME' => 1556833337,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[02-May-2019 16:42:17 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_COOKIE' => '_csrf=e66604e552299e8da4b073b233132c45bd138461922b86cc7af1bf50e2dd6c12a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22VluIHeXtMOL1t7ubY1TWVkIe9qTtKqd8%22%3B%7D; advanced-backend=efff15febb1b6df73fdcbb547dc34822',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 6.0.1; 5056W Build/MMB29M)',
+    'HTTP_X_FORWARDED_FOR' => '181.188.177.242',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtkOWVDRdaESUtt@9jprgAAAB4',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XMtkOWVDRdaESUtt@9jprgAAAB4',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XMtkOWVDRdaESUtt@9jprgAAAB4',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '181.188.177.242',
+    'REMOTE_PORT' => '36093',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XMtkOWVDRdaESUtt@9jprgAAAB4',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1556833337.9118239879608154296875,
+    'REQUEST_TIME' => 1556833337,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[05-May-2019 18:31:09 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_COOKIE' => '_csrf=f9990f7701d38043213d5a718eaf844716bfe50278c907622b1efef303f40399a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22u2QJgj-l2gfL71Lb2rPdytzGxu0K1eVv%22%3B%7D; advanced-backend=4372bb05442d057468f5c7915539d526',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 5.0; ASUS_Z00AD Build/LRX21V)',
+    'HTTP_X_FORWARDED_FOR' => '181.115.141.49',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XM9yPCNr@F-4YefZdOEP9AAAAAY',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XM9yPCNr@F-4YefZdOEP9AAAAAY',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XM9yPCNr@F-4YefZdOEP9AAAAAY',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '181.115.141.49',
+    'REMOTE_PORT' => '27530',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XM9yPCNr@F-4YefZdOEP9AAAAAY',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1557099068.9409639835357666015625,
+    'REQUEST_TIME' => 1557099068,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[05-May-2019 18:31:10 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_COOKIE' => '_csrf=f9990f7701d38043213d5a718eaf844716bfe50278c907622b1efef303f40399a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22u2QJgj-l2gfL71Lb2rPdytzGxu0K1eVv%22%3B%7D; advanced-backend=4372bb05442d057468f5c7915539d526',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 5.0; ASUS_Z00AD Build/LRX21V)',
+    'HTTP_X_FORWARDED_FOR' => '181.115.141.49',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XM9yPucp5RLm2-040xRu1wAAAQ8',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XM9yPucp5RLm2-040xRu1wAAAQ8',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XM9yPucp5RLm2-040xRu1wAAAQ8',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '181.115.141.49',
+    'REMOTE_PORT' => '27548',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XM9yPucp5RLm2-040xRu1wAAAQ8',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1557099070.2183730602264404296875,
+    'REQUEST_TIME' => 1557099070,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[05-May-2019 18:31:11 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_COOKIE' => '_csrf=f9990f7701d38043213d5a718eaf844716bfe50278c907622b1efef303f40399a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22u2QJgj-l2gfL71Lb2rPdytzGxu0K1eVv%22%3B%7D; advanced-backend=4372bb05442d057468f5c7915539d526',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 5.0; ASUS_Z00AD Build/LRX21V)',
+    'HTTP_X_FORWARDED_FOR' => '181.115.141.49',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XM9yP@cp5RLm2-040xRu2QAAARM',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XM9yP@cp5RLm2-040xRu2QAAARM',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XM9yP@cp5RLm2-040xRu2QAAARM',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '181.115.141.49',
+    'REMOTE_PORT' => '27566',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XM9yP@cp5RLm2-040xRu2QAAARM',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1557099071.2913920879364013671875,
+    'REQUEST_TIME' => 1557099071,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[05-May-2019 18:31:12 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_COOKIE' => '_csrf=f9990f7701d38043213d5a718eaf844716bfe50278c907622b1efef303f40399a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22u2QJgj-l2gfL71Lb2rPdytzGxu0K1eVv%22%3B%7D; advanced-backend=4372bb05442d057468f5c7915539d526',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 5.0; ASUS_Z00AD Build/LRX21V)',
+    'HTTP_X_FORWARDED_FOR' => '181.115.141.49',
+    'HTTP_X_HTTP_PROTO' => 'HTTP/1.1',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XM9yQCNr@F-4YefZdOEP-QAAADM',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XM9yQCNr@F-4YefZdOEP-QAAADM',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XM9yQCNr@F-4YefZdOEP-QAAADM',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '181.115.141.49',
+    'REMOTE_PORT' => '27586',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'TZ' => 'America/Chicago',
+    'UNIQUE_ID' => 'XM9yQCNr@F-4YefZdOEP-QAAADM',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1557099072.5255069732666015625,
+    'REQUEST_TIME' => 1557099072,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[19-Jun-2019 15:40:58 America/Chicago] PHP Fatal error:  Class 'api\controllers\ActiveController' not found in /home4/v4y5s7t9/public_html/paginasweb/guembe/api/controllers/UbiController.php on line 7
+[19-Jun-2019 15:41:26 America/Chicago] PHP Fatal error:  Class 'api\controllers\ActiveController' not found in /home4/v4y5s7t9/public_html/paginasweb/guembe/api/controllers/UbiController.php on line 7
+[19-Jun-2019 15:42:30 America/Chicago] PHP Fatal error:  Class 'api\controllers\ActiveController' not found in /home4/v4y5s7t9/public_html/paginasweb/guembe/api/controllers/UbiController.php on line 7
+[25-Jul-2019 14:03:42 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_CONNECTION' => 'Keep-Alive',
+    'HTTP_COOKIE' => '_csrf=567401b3a54691d8111228499c8871793cae3db247e1d7256a721c9b06b4575da%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22v6dIeMm3tnyf4vGU1G9QuQXoVZXtJR6l%22%3B%7D; advanced-backend=e3b276c85ca563498461b001c9d89246',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 9; Redmi 7 MIUI/V10.3.1.0.PFLMIXM)',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XTn9DZl5OLpAZ2ZJM7PPPQAAAH0',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XTn9DZl5OLpAZ2ZJM7PPPQAAAH0',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XTn9DZl5OLpAZ2ZJM7PPPQAAAH0',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '186.121.234.253',
+    'REMOTE_PORT' => '49844',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'XTn9DZl5OLpAZ2ZJM7PPPQAAAH0',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1564081421.9230210781097412109375,
+    'REQUEST_TIME' => 1564081421,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[25-Jul-2019 14:03:42 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_CONNECTION' => 'Keep-Alive',
+    'HTTP_COOKIE' => '_csrf=567401b3a54691d8111228499c8871793cae3db247e1d7256a721c9b06b4575da%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22v6dIeMm3tnyf4vGU1G9QuQXoVZXtJR6l%22%3B%7D; advanced-backend=e3b276c85ca563498461b001c9d89246',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 9; Redmi 7 MIUI/V10.3.1.0.PFLMIXM)',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XTn9Da23L7NT-Ba0cimExAAAAho',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XTn9Da23L7NT-Ba0cimExAAAAho',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XTn9Da23L7NT-Ba0cimExAAAAho',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '186.121.234.253',
+    'REMOTE_PORT' => '49834',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'XTn9Da23L7NT-Ba0cimExAAAAho',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1564081421.9661180973052978515625,
+    'REQUEST_TIME' => 1564081421,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[25-Jul-2019 14:03:44 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_CONNECTION' => 'Keep-Alive',
+    'HTTP_COOKIE' => '_csrf=567401b3a54691d8111228499c8871793cae3db247e1d7256a721c9b06b4575da%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22v6dIeMm3tnyf4vGU1G9QuQXoVZXtJR6l%22%3B%7D; advanced-backend=e3b276c85ca563498461b001c9d89246',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 9; Redmi 7 MIUI/V10.3.1.0.PFLMIXM)',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XTn9EK23L7NT-Ba0cimEygAAAeI',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XTn9EK23L7NT-Ba0cimEygAAAeI',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XTn9EK23L7NT-Ba0cimEygAAAeI',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '186.121.234.253',
+    'REMOTE_PORT' => '49838',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'XTn9EK23L7NT-Ba0cimEygAAAeI',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1564081424.417942047119140625,
+    'REQUEST_TIME' => 1564081424,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[25-Jul-2019 14:03:44 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_CONNECTION' => 'Keep-Alive',
+    'HTTP_COOKIE' => '_csrf=567401b3a54691d8111228499c8871793cae3db247e1d7256a721c9b06b4575da%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22v6dIeMm3tnyf4vGU1G9QuQXoVZXtJR6l%22%3B%7D; advanced-backend=e3b276c85ca563498461b001c9d89246',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 9; Redmi 7 MIUI/V10.3.1.0.PFLMIXM)',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XTn9EIOkvJ8nFKgM9ATo3wAAApE',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XTn9EIOkvJ8nFKgM9ATo3wAAApE',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XTn9EIOkvJ8nFKgM9ATo3wAAApE',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '186.121.234.253',
+    'REMOTE_PORT' => '49836',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'XTn9EIOkvJ8nFKgM9ATo3wAAApE',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1564081424.5082399845123291015625,
+    'REQUEST_TIME' => 1564081424,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[25-Jul-2019 14:03:44 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_CONNECTION' => 'Keep-Alive',
+    'HTTP_COOKIE' => '_csrf=567401b3a54691d8111228499c8871793cae3db247e1d7256a721c9b06b4575da%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22v6dIeMm3tnyf4vGU1G9QuQXoVZXtJR6l%22%3B%7D; advanced-backend=e3b276c85ca563498461b001c9d89246',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 9; Redmi 7 MIUI/V10.3.1.0.PFLMIXM)',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XTn9EK23L7NT-Ba0cimEzAAAAhI',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XTn9EK23L7NT-Ba0cimEzAAAAhI',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XTn9EK23L7NT-Ba0cimEzAAAAhI',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '186.121.234.253',
+    'REMOTE_PORT' => '49846',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'XTn9EK23L7NT-Ba0cimEzAAAAhI',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1564081424.749433040618896484375,
+    'REQUEST_TIME' => 1564081424,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[25-Jul-2019 14:03:45 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_CONNECTION' => 'Keep-Alive',
+    'HTTP_COOKIE' => '_csrf=567401b3a54691d8111228499c8871793cae3db247e1d7256a721c9b06b4575da%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22v6dIeMm3tnyf4vGU1G9QuQXoVZXtJR6l%22%3B%7D; advanced-backend=e3b276c85ca563498461b001c9d89246',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 9; Redmi 7 MIUI/V10.3.1.0.PFLMIXM)',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XTn9EK23L7NT-Ba0cimEzQAAAhQ',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XTn9EK23L7NT-Ba0cimEzQAAAhQ',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XTn9EK23L7NT-Ba0cimEzQAAAhQ',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '186.121.234.253',
+    'REMOTE_PORT' => '49840',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'XTn9EK23L7NT-Ba0cimEzQAAAhQ',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1564081424.87673091888427734375,
+    'REQUEST_TIME' => 1564081424,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[25-Jul-2019 14:03:45 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_CONNECTION' => 'Keep-Alive',
+    'HTTP_COOKIE' => '_csrf=567401b3a54691d8111228499c8871793cae3db247e1d7256a721c9b06b4575da%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22v6dIeMm3tnyf4vGU1G9QuQXoVZXtJR6l%22%3B%7D; advanced-backend=e3b276c85ca563498461b001c9d89246',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 9; Redmi 7 MIUI/V10.3.1.0.PFLMIXM)',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XTn9Ea23L7NT-Ba0cimEzwAAAhw',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XTn9Ea23L7NT-Ba0cimEzwAAAhw',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XTn9Ea23L7NT-Ba0cimEzwAAAhw',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '186.121.234.253',
+    'REMOTE_PORT' => '49832',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/categorias/undefined?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'XTn9Ea23L7NT-Ba0cimEzwAAAhw',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1564081425.72255992889404296875,
+    'REQUEST_TIME' => 1564081425,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[31-Oct-2019 21:35:00 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\base\InvalidRouteException: Unable to resolve the request: galerias/index in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php:128
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('index', Array)
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(103): yii\base\Module->runAction('galerias/index', Array)
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#4 {main}
+
+Next yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php:115
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#2 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_CONNECTION' => 'keep-alive',
+    'HTTP_COOKIE' => '_csrf=2e21e49855d90db110b72e0bf013a08d7167d206f0c59daa73191e5e6a84dcdca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22xGyVJYE76BWIKl5sdlOdnxaNU5Wa-Zgm%22%3B%7D',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_POSTMAN_TOKEN' => '367e90ab-ba68-4fb8-82a1-dff3d237705d',
+    'HTTP_USER_AGENT' => 'PostmanRuntime/7.11.0',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XbuZ1GPob@VSyu-CcMDG6QAAAA4',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XbuZ1GPob@VSyu-CcMDG6QAAAA4',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XbuZ1GPob@VSyu-CcMDG6QAAAA4',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '181.188.161.117',
+    'REMOTE_PORT' => '64468',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/galerias?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'XbuZ1GPob@VSyu-CcMDG6QAAAA4',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1572575700.414906024932861328125,
+    'REQUEST_TIME' => 1572575700,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[31-Oct-2019 21:35:40 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\base\InvalidRouteException: Unable to resolve the request: multimedia/index in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php:128
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('index', Array)
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(103): yii\base\Module->runAction('multimedia/inde...', Array)
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#4 {main}
+
+Next yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php:115
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#2 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT' => '*/*',
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate',
+    'HTTP_CACHE_CONTROL' => 'no-cache',
+    'HTTP_CONNECTION' => 'keep-alive',
+    'HTTP_COOKIE' => '_csrf=2e21e49855d90db110b72e0bf013a08d7167d206f0c59daa73191e5e6a84dcdca%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22xGyVJYE76BWIKl5sdlOdnxaNU5Wa-Zgm%22%3B%7D',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_POSTMAN_TOKEN' => '881c544b-b860-49c8-9486-ebbae3687624',
+    'HTTP_USER_AGENT' => 'PostmanRuntime/7.11.0',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'XbuZ-L6n7DCsq7wfpZQIAQAAAYc',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'XbuZ-L6n7DCsq7wfpZQIAQAAAYc',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'XbuZ-L6n7DCsq7wfpZQIAQAAAYc',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '181.188.161.117',
+    'REMOTE_PORT' => '64453',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/multimedia?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'XbuZ-L6n7DCsq7wfpZQIAQAAAYc',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1572575740.8293859958648681640625,
+    'REQUEST_TIME' => 1572575740,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]
+[27-Nov-2019 06:54:49 America/Chicago] An Error occurred while handling another error:
+yii\base\ViewNotFoundException: The view file does not exist: /home4/v4y5s7t9/public_html/paginasweb/guembe/api/views/site/error.php in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php:233
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile('/home4/v4y5s7t9...', Array, Object(api\controllers\SiteController))
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(384): yii\base\View->render('error', Array, Object(api\controllers\SiteController))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(139): yii\base\Controller->render('error', Array)
+#3 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorAction.php(118): yii\web\ErrorAction->renderHtmlResponse()
+#4 [internal function]: yii\web\ErrorAction->run()
+#5 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Action.php(94): call_user_func_array(Array, Array)
+#6 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Controller.php(157): yii\base\Action->runWithParams(Array)
+#7 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Module.php(528): yii\base\Controller->runAction('error', Array)
+#8 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/ErrorHandler.php(108): yii\base\Module->runAction('site/error')
+#9 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/ErrorHandler.php(111): yii\web\ErrorHandler->renderException(Object(yii\web\NotFoundHttpException))
+#10 [internal function]: yii\base\ErrorHandler->handleException(Object(yii\web\NotFoundHttpException))
+#11 {main}
+Previous exception:
+yii\web\NotFoundHttpException: Página no encontrada. in /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Request.php:284
+Stack trace:
+#0 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/web/Application.php(82): yii\web\Request->resolve()
+#1 /home4/v4y5s7t9/public_html/paginasweb/guembe/vendor/yiisoft/yii2/base/Application.php(386): yii\web\Application->handleRequest(Object(yii\web\Request))
+#2 /home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php(17): yii\base\Application->run()
+#3 {main}
+$_SERVER = [
+    'CONTEXT_DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'CONTEXT_PREFIX' => '',
+    'DOCUMENT_ROOT' => '/home4/v4y5s7t9/public_html/paginasweb/guembe',
+    'GATEWAY_INTERFACE' => 'CGI/1.1',
+    'HTTP_ACCEPT_CHARSET' => 'UTF-8',
+    'HTTP_ACCEPT_ENCODING' => 'gzip',
+    'HTTP_CONNECTION' => 'Keep-Alive',
+    'HTTP_COOKIE' => '_csrf=1efaf1f6921f7f524903d57d1d5dcb13ae5a7b0ef38589ea499a952e9f26d166a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22rmjlpF6-v_S5bTKZmm5jMpwGEWOfXuoc%22%3B%7D; advanced-backend=f3d594f108c8b48ebd94f837708b8814',
+    'HTTP_HOST' => 'guembe.conectica.bo',
+    'HTTP_USER_AGENT' => 'Dalvik/2.1.0 (Linux; U; Android 9; Redmi 7 MIUI/V10.3.4.0.PFLMIXM)',
+    'PATH' => '/bin:/usr/bin',
+    'PHPRC' => '/opt/php71/lib',
+    'PHP_INI_SCAN_DIR' => '/opt/php71/bin/php-cgi/etc:/opt/php71/bin/php-cgi/etc/php.d:.',
+    'QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_QUERY_STRING' => 'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'REDIRECT_REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_REDIRECT_UNIQUE_ID' => 'Xd5yFV2cC8vAtRU7i5GR8AAAACo',
+    'REDIRECT_REDIRECT_STATUS' => '200',
+    'REDIRECT_REDIRECT_UNIQUE_ID' => 'Xd5yFV2cC8vAtRU7i5GR8AAAACo',
+    'REDIRECT_STATUS' => '200',
+    'REDIRECT_UNIQUE_ID' => 'Xd5yFV2cC8vAtRU7i5GR8AAAACo',
+    'REDIRECT_URL' => '/api/index.php',
+    'REMOTE_ADDR' => '186.121.251.22',
+    'REMOTE_PORT' => '45690',
+    'REQUEST_METHOD' => 'GET',
+    'REQUEST_SCHEME' => 'http',
+    'REQUEST_URI' => '/api/entidadesqr/NaN?access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    'SCRIPT_FILENAME' => '/home4/v4y5s7t9/public_html/paginasweb/guembe/api/web/index.php',
+    'SCRIPT_NAME' => '/api/web/index.php',
+    'SERVER_ADDR' => '108.167.157.211',
+    'SERVER_ADMIN' => 'webmaster@guembe.conectica.bo',
+    'SERVER_NAME' => 'guembe.conectica.bo',
+    'SERVER_PORT' => '80',
+    'SERVER_PROTOCOL' => 'HTTP/1.1',
+    'SERVER_SIGNATURE' => '<address>Apache Server at guembe.conectica.bo Port 80</address>
+',
+    'SERVER_SOFTWARE' => 'Apache',
+    'UNIQUE_ID' => 'Xd5yFV2cC8vAtRU7i5GR8AAAACo',
+    'PHP_SELF' => '/api/web/index.php',
+    'REQUEST_TIME_FLOAT' => 1574859285.703259944915771484375,
+    'REQUEST_TIME' => 1574859285,
+    'argv' => [
+        'access-token=675f754f4b394d4156796b6b54456e375f7a55616a6632794f57674137704f47313535353531343636315f31353535353134363631',
+    ],
+    'argc' => 1,
+]

@@ -1,0 +1,156 @@
+.sidebar-collapse.sidebar-mini .main-sidebar .nav-sidebar .nav-link {
+  width: 3rem; }
+  .sidebar-collapse.sidebar-mini .main-sidebar .nav-sidebar .nav-link .text-menu {
+    display: none; }
+.sidebar-collapse.sidebar-mini .main-sidebar .nav-sidebar nav ul li .text-menu {
+  display: none; }
+.sidebar-collapse.sidebar-mini .main-sidebar .nav-sidebar:hover .nav-link {
+  width: 100%; }
+
+.sidebar-collapse.sidebar-mini .main-sidebar .nav-sidebar .nav-link, .sidebar-collapse.sidebar-mini-md .main-sidebar .nav-sidebar .nav-link, .sidebar-collapse.sidebar-mini-xs .main-sidebar .nav-sidebar .nav-link {
+  width: 3rem; }
+
+.nav-sidebar .nav-header {
+  font-weight: bold;
+  color: #fff; }
+
+.content-wrapper .content {
+  padding-top: 12px;
+  padding-left: 15px; }
+  .content-wrapper .content .fa-file-csv {
+    color: #218838; }
+
+.form-search {
+  border-top: 1px solid #ccc;
+  padding-top: 8px;
+  padding-bottom: 8px; }
+  .form-search .col-btn {
+    padding-top: 30px; }
+
+.form-control {
+  padding: 0.25rem 0.4rem; }
+
+.form-control.is-valid, .form-control.is-invalid {
+  background-size: calc(0.3em + 0.45rem) calc(0.3em + 0.45rem) !important;
+  padding-right: 1.1rem !important;
+  background-position: right calc(0.375em + 0.0rem) center; }
+
+.grid-view {
+  overflow-x: auto;
+  width: 100%; }
+  .grid-view table tr th:last-child {
+    white-space: nowrap;
+    max-width: 100px;
+    width: 90px !important; }
+  .grid-view table tr td .fa-trash-alt, .grid-view table tr td .fa-trash {
+    color: #e8081d; }
+  .grid-view table tr td .fa-file-excel, .grid-view table tr td .fa-edit {
+    color: #218838; }
+  .grid-view table tr td .fa-file-pdf {
+    color: #c82333; }
+  .grid-view table tr td .fa-check-circle {
+    color: #218838; }
+  .grid-view table tr td .fa-check-circle.expired {
+    color: #28ec5482; }
+
+.list-view {
+  overflow-x: auto;
+  width: 100%; }
+  .list-view .card .card-body {
+    padding: 0.5rem; }
+    .list-view .card .card-body .fa-trash-alt, .list-view .card .card-body .fa-trash {
+      color: #e8081d; }
+    .list-view .card .card-body .fa-file-excel, .list-view .card .card-body .fa-edit {
+      color: #218838; }
+    .list-view .card .card-body .fa-file-pdf {
+      color: #c82333; }
+    .list-view .card .card-body .fa-check-circle {
+      color: #218838; }
+    .list-view .card .card-body .fa-check-circle.expired {
+      color: #28ec5482; }
+
+.table th, .table td {
+  padding: 0.5rem 0.5rem; }
+
+select.is-valid {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none; }
+
+select.is-invalid {
+  background-image: none !important; }
+
+.custom-file-label::after {
+  content: "Examinar"; }
+
+.orderItems {
+  width: 100%;
+  overflow-x: auto; }
+
+#loadingBox {
+  background-color: rgba(172, 209, 221, 0.5);
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 1052;
+  display: none; }
+
+#toastMessage, .toastMessage {
+  position: fixed;
+  bottom: 22px;
+  right: 5%;
+  width: 300px; }
+
+.toastMessage .fade:not(.show) {
+  opacity: 1; }
+
+@keyframes spinner {
+  to {
+    transform: rotate(360deg); } }
+.spinner:before {
+  content: '';
+  box-sizing: border-box;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 100px;
+  height: 100px;
+  margin-top: -15px;
+  margin-left: -15px;
+  border-radius: 50%;
+  border: 5px solid #ccc;
+  border-top-color: #07d;
+  animation: spinner .6s linear infinite; }
+
+#gridAjaxAppProduct .grid-view .table tr td:nth-child(5) {
+  white-space: nowrap; }
+
+.sectionPages {
+  padding: 5px;
+  margin-bottom: 8px;
+  border: 1px dashed #444343;
+  border-radius: 5px; }
+  .sectionPages > button {
+    float: right;
+    position: relative;
+    z-index: 1000;
+    margin-top: -38px; }
+  .sectionPages .contentSection {
+    margin-top: 15px;
+    padding: 0.25rem 0.4rem;
+    border-radius: 3px;
+    border: 1px solid #ced4da; }
+
+@media (max-width: 575px) {
+  .gridViewList h1 {
+    font-size: 22px; }
+
+  .btn {
+    padding: 0.45rem 0.35rem;
+    font-size: .8rem;
+    line-height: 0.7;
+    border-radius: 0.18rem; } }
+
+/*# sourceMappingURL=dashboard.css.map */
