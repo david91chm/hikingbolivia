@@ -14,6 +14,7 @@ return [
     'bootstrap' => ['log'],
 	'homeUrl' => '/hikingbolivia/admin',
 	'language'=>'es',
+    'sourceLanguage' => 'en-US',
     'modules' => [
         'cms' => [
             'class' => 'backend\modules\cms\Cms',
@@ -46,12 +47,14 @@ return [
             'errorAction' => 'site/error',
         ],
         'urlManager' => [
+            'class' => 'common\models\LangUrlManager',
             'enablePrettyUrl' => true,
             'showScriptName' => false,
             'enableStrictParsing' => false,
 
             //'urlFormat'=>'path',
             //'caseSensitive'=>false,
+            'queryParam' => 'lang',
             'rules' => [
 				//'/<url>' => 'site/page',
 				/*'<controller:\w+>/<id:\d+>' => '<controller>/view',
@@ -59,8 +62,22 @@ return [
 				'<controller:\w+>/<action:\w+>' => '<controller>/<action>',*/
                 '<controller:\w+>/<id:\d+>'=>'<controller>/view',
                 '<controller:\w+>/<action:\w+>/<id:\d+>'=>'<controller>/<action>',
+                
                 '<controller:\w+>/<action:\w+>'=>'<controller>/<action>',
                 'usr-profile/<action:\w+>/<id:\d+>'=>'usr-profile/<action>/<id>',
+                //'defaults' => ['status' => 'a']
+                /*[
+                    'class' => 'yii\rest\UrlRule',
+                    'controller' => '<controller:\w+>',
+                    'pluralize' => false,
+                    'tokens' => [
+                        '{lang}' => '<id:[a-z\\-]+>'
+                    ],
+                    'extraPatterns'=>[
+                        'GET {lang}'=>'<id:[a-z\\-]+>',
+                    ]
+                ],*/
+                
                 //'usr-profile/<id:\d+>'=>'usr-profile/view',
                 //'usr-profile/update/<id:\d+>'=>'usr-profile/update',
             ],

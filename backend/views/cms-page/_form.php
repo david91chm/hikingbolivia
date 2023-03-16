@@ -21,24 +21,19 @@ unset($translations["es"]);
     <?php $form = ActiveForm::begin(['options'=>['class'=>'card-body1']]); ?>
 	<div class="row">
 		<div class="col-md-12">
-			<div class="col-md-12">
-            <?php if(isset($model->package)){ ?>
-            <div class="btn-group" role="group" aria-label="Basic example">
-            	<a href="<?= Url::to(['update', 'id'=>$model->packageId]) ?>" class="btn btn-outline-primary">Español</a>
-              <?php foreach ($translations as $code=>$name) { ?>
-              <a href="<?= Url::to(['language', 'id'=>$model->packageId, 'lang'=>$code]) ?>" class="btn btn-outline-primary <?= $model->language==$code?'active':'' ?>"><?= $name ?></a>
-              <?php } ?>
+			<div class="col-md-12">            
+                Traducciones:
+                <div class="dropdown">
+                  <button class="btn btn-outline-primary dropdown-toggle <?= $model->isNewRecord?'disabled':'' ?>" type="button" data-toggle="dropdown" aria-expanded="false">
+                    <img src="<?= Yii::$app->urlMedia->baseUrl."/images/lang-es.png" ?>" width="20"> Español
+                  </button>
+                  <div class="dropdown-menu">
+                    <?php foreach ($translations as $code=>$lang) { ?>
+                  	<a href="<?= Url::to(['language', 'id'=>$model->id, 'lang'=>$code]) ?>" class="dropdown-item"><img src="<?= Yii::$app->urlMedia->baseUrl."/images/".$lang["icon"] ?>" width="20"> <?= $lang["name"] ?></a>
+                  	<?php } ?>
+                  </div>
+                </div>
             </div>
-            <?php }
-            else{ ?>
-            <div class="btn-group" role="group" aria-label="Basic example">
-            	<a type="button" class="btn btn-outline-primary active">Español</a>
-              <?php foreach ($translations as $code=>$name) { ?>
-              <a href="<?= Url::to(['language', 'id'=>$model->id, 'lang'=>$code]) ?>" class="btn btn-outline-primary"><?= $name ?></a>
-              <?php } ?>
-            </div>
-            <?php } ?>
-        </div>
 		</div>
 		<div class="col-md-5">
 			<h3>Datos de la página</h3>
@@ -52,11 +47,11 @@ unset($translations["es"]);
 		<div class="col-md-5">
 			<h3>Posicionamiento SEO</h3>
 			<?php //!$model->pageId?$form->field($model, 'url', ['options'=>['class'=>'col-md-52 pr-42']])->textInput(['maxlength' => true]):'<label>Enlace</label><p class="form-control '.($model->pageId?'disabled':'').'" style="display: flex;white-space: nowrap;overflow: hidden;" >'.$model->package->url.'</p>' ?>
-			<?= $form->field($model, 'url', ['options'=>['class'=>'col-md-52 pr-42']])->textInput(['id'=>$model->pageId?'cmspackage-url-'.$model->language:'cmspage-url', 'maxlength' => true, 'disabled'=>$model->pageId?true:false]) ?>
+			<?= $form->field($model, 'url', ['options'=>['class'=>'col-md-52 pr-42']])->textInput(['maxlength' => true]) ?>
 			
-        	<?= $form->field($model, 'description', ['options'=>['class'=>'col-md-52 pr-42']])->textarea(['rows' => 2, 'disabled'=>$model->pageId?true:false, 'value' => $model->pageId?$model->package->description:$model->description]) ?>
+        	<?= $form->field($model, 'description', ['options'=>['class'=>'col-md-52 pr-42']])->textarea(['rows' => 2]) ?>
     
-        	<?= $form->field($model, 'keywords', ['options'=>['class'=>'col-md-52 pr-42']])->textarea(['rows' => 2, 'placeholder'=>'hiking bolivia, turismo, huayna potosí', 'disabled'=>$model->pageId?true:false, 'value' => $model->pageId?$model->package->keywords:$model->keywords]) ?>
+        	<?= $form->field($model, 'keywords', ['options'=>['class'=>'col-md-52 pr-42']])->textarea(['rows' => 2, 'placeholder'=>'hiking bolivia, turismo, huayna potosí']) ?>
 		</div>
     </div>
 
@@ -76,7 +71,7 @@ unset($translations["es"]);
                 <input type="text" class="form-control itemTitle" name="sections[title][]" value="<?= $item->title ?>" placeholder="Título">
                 <input type="hidden" class="form-control" name="sections[content][]" value="<?= htmlspecialchars($item->content) ?>">
                 <button class="btn btn-light deleteItem" type="button"><i class="fas fa-trash-alt text-danger"></i></button>
-                <div class="contentSection" contenteditable="true" oninput="getContent(event)">
+                <div class="contentSection" id="editor<?= $item->id ?>" contenteditable="true" oninput="getContent(event)">
                 	<?= $item->content ?> 
                 </div>
             </div>
@@ -88,7 +83,7 @@ unset($translations["es"]);
             <input type="text" placeholder="Título" class="form-control itemTitle" name="sections[title][]">
             <input type="hidden" placeholder="content" class="form-control" name="sections[content][]" value="<?= '<p>Nuevo Contenido</p>' ?>">
             <button class="btn btn-light deleteItem" type="button" ><i class="fas fa-trash-alt text-danger"></i></button>
-            <div class="contentSection" contenteditable="true" oninput="getContent(event)">
+            <div class="contentSection" id="editor<?= 0 ?>" contenteditable="true" oninput="getContent(event)">
             	Nuevo Contenido 
             </div>
         </div>

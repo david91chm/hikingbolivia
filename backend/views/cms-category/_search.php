@@ -24,7 +24,7 @@ use yii\bootstrap4\ActiveForm;
 
     <?= $form->field($model, 'url') ?>
 
-    <?= $form->field($model, 'translations') ?>
+    <?= $form->field($model, 'language') ?>
 
     <?= $form->field($model, 'description') ?>
 

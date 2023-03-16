@@ -10,7 +10,7 @@ use Yii;
  * @property int $id
  * @property string $title
  * @property string $url
- * @property string|null $translations
+ * @property string|null $language
  * @property string|null $description
  * @property int|null $categoryId
  * @property int|null $sorterAt
@@ -29,13 +29,16 @@ class CmsCategory extends \yii\db\ActiveRecord{
 	/**
 	* {@inheritdoc}
 	*/
+	public $imageFile;
 	public function rules(){
 		return [
 			[['title', 'url'], 'required'],
-            [['translations', 'description'], 'string'],
-		    [['url'], 'unique'],
+            [['description'], 'string'],
+		    [['language'], 'string', 'max'=>2],
+		    [['title'], 'unique'],
             [['categoryId', 'sorterAt', 'visible'], 'integer'],
             [['title', 'url'], 'string', 'max' => 150],
+		    [['imageFile'], 'file', 'skipOnEmpty' => true, 'extensions' => 'png, jpg, jpeg'],
         ];
 	}
 
@@ -47,7 +50,7 @@ class CmsCategory extends \yii\db\ActiveRecord{
 			'id' => 'ID',
 			'title' => 'Título',
 			'url' => 'Enlace',
-			'translations' => 'Traducciones',
+			'language' => 'Idioma',
 			'description' => 'Descripción',
 			'categoryId' => 'Categoría',
 			'sorterAt' => 'Ordernar',

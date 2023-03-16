@@ -31,10 +31,10 @@ $this->params['breadcrumbs'][] = $this->title;
     <?php Pjax::begin(['id'=>'gridAjaxCmsMenu']); ?>
     <div class="row">
 		<div class="col-md-7">
-			<label>Menú padre: <?= $menu->title ?></label>
+			<label>Menú padre: <?= $menu?$menu->title:'Menú principal' ?></label>
 		</div>
 		<div class="col-md-5 text-right">
-			<?= Html::a('<i class="fa fa-plus"></i> Nuevo', ['create', 'menuId'=>$menu->id], ['class' => 'btn btn-success', 'id'=>'openModal', 'title'=>'Crear nuevo']) ?>
+			<?= Html::a('<i class="fa fa-plus"></i> Nuevo', ['create', 'menuId'=>$menu?$menu->id:null], ['class' => 'btn btn-success', 'id'=>'openModal', 'title'=>'Crear nuevo']) ?>
 			<br/>
 		</div>
 	</div>

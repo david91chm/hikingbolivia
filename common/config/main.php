@@ -13,9 +13,9 @@ return [
 			'enablePrettyUrl' => true,
 			'showScriptName' => false,
 		],
-		'urlAccount' => [
+		'urlApi' => [
 			'class' => 'yii\web\UrlManager',
-			'baseUrl' => '/hikingbolivia/account',
+			'baseUrl' => '/hikingbolivia/api',
 			'enablePrettyUrl' => true,
 			'showScriptName' => false,
 		],

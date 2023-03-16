@@ -159,6 +159,7 @@ class UrlRule extends BaseObject implements UrlRuleInterface
      * @var array list of parameters used in the route.
      */
     private $_routeParams = [];
+    //public $lang;
 
 
     /**

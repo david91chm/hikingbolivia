@@ -27,7 +27,8 @@ class CmsBlock extends \yii\db\ActiveRecord{
 	public function rules(){
 		return [
 			[['name', 'content', 'language'], 'required'],
-            [['content'], 'string'],
+            [['name'], 'unique'],
+		    [['content'], 'string'],
             [['blockId'], 'integer'],
             [['name'], 'string', 'max' => 30],
             [['language'], 'string', 'max' => 2],
@@ -40,11 +41,26 @@ class CmsBlock extends \yii\db\ActiveRecord{
 	public function attributeLabels(){
 		return [
 			'id' => 'ID',
-			'name' => 'Name',
-			'content' => 'Content',
-			'language' => 'Language',
-			'blockId' => 'Block ID',
+			'name' => 'Bloque ID',
+			'content' => 'Contenido',
+			'language' => 'Idioma',
+			'blockId' => 'Block Translate',
 		];
+	}
+	
+	public function getTemplates(){
+	    return [
+	        'home' => 'Inicio',
+	        'footer' => 'Pie de página',
+	        'category' => 'Categoría',
+	        'package' => 'Paquete',
+	        'contacts' => 'Contactos',
+	        //'gallery' => 'Galería'
+	    ];
+	}
+	public function getTemplateId($id){
+	    $list = $this->getTemplates();
+	    return isset($list[$id])?$list[$id]:'Inicio';
 	}
 	/*
 	* Sorted Items CmsBlock

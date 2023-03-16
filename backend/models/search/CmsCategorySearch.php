@@ -16,7 +16,7 @@ class CmsCategorySearch extends CmsCategory{
     public function rules(){
 		return [
 			[['id', 'categoryId', 'sorterAt', 'visible'], 'integer'],
-            [['title', 'url', 'translations', 'description'], 'safe'],
+            [['title', 'url', 'language', 'description'], 'safe'],
 		];
 	}
 
@@ -62,7 +62,7 @@ class CmsCategorySearch extends CmsCategory{
 
 			$query->andFilterWhere(['like', 'title', $this->title])
             ->andFilterWhere(['like', 'url', $this->url])
-            ->andFilterWhere(['like', 'translations', $this->translations])
+            ->andFilterWhere(['like', 'language', $this->language])
             ->andFilterWhere(['like', 'description', $this->description]);
 
 		return $dataProvider;

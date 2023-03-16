@@ -16,7 +16,7 @@ class CmsMenuSearch extends CmsMenu{
     public function rules(){
 		return [
 			[['id', 'menuId', 'sorterAt', 'visible'], 'integer'],
-            [['title', 'typeLink', 'linkUrl', 'target', 'translations', 'extraAttr'], 'safe'],
+            [['title', 'typeLink', 'linkUrl', 'target', 'language', 'extraAttr'], 'safe'],
 		];
 	}
 
@@ -64,7 +64,7 @@ class CmsMenuSearch extends CmsMenu{
             ->andFilterWhere(['like', 'typeLink', $this->typeLink])
             ->andFilterWhere(['like', 'linkUrl', $this->linkUrl])
             ->andFilterWhere(['like', 'target', $this->target])
-            ->andFilterWhere(['like', 'translations', $this->translations])
+            ->andFilterWhere(['like', 'language', $this->language])
             ->andFilterWhere(['like', 'extraAttr', $this->extraAttr]);
 
 		return $dataProvider;

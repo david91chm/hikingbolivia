@@ -9,6 +9,8 @@ use yii\web\Controller;
 use yii\web\NotFoundHttpException;
 use yii\filters\VerbFilter;
 use backend\models\CmsConfigWebsite;
+use backend\models\UploadFile;
+use GuzzleHttp\Psr7\UploadedFile;
 /**
  * CmsCategoryController implements the CRUD actions for CmsCategory model.
  */
@@ -54,6 +56,7 @@ class CmsCategoryController extends Controller
 	public function actionIndex(){
 		$searchModel = new CmsCategorySearch();
 		$dataProvider = $searchModel->search(Yii::$app->request->queryParams);
+		$dataProvider->query->andWhere('categoryId IS NULL');
 
 		return $this->render('index', [
 			'searchModel' => $searchModel,
@@ -79,15 +82,36 @@ class CmsCategoryController extends Controller
 	* @return mixed
 	*/
 	public function actionCreate(){
+	   Yii::$app->language = "es";
+	    //print Yii::$app->language;
 		$model = new CmsCategory();
+		$model->banner = "banner-img.jpg";
         $model->visible = 1;
+        $model->language = Yii::$app->language;
         
-        $config = CmsConfigWebsite::findOne(['active'=>1]);
-		if ($model->load(Yii::$app->request->post())) {
-			if($model->save())
-				return $model->id;
+        if ($model->load(Yii::$app->request->post())) {
+		    $model->imageFile = \yii\web\UploadedFile::getInstance($model, 'imageFile');
+		    if($model->imageFile){
+		        $model->banner = "cat_".date("YmdHis")."_".$model->imageFile->baseName . '.' . $model->imageFile->extension;
+		    }
+		    //$model->translations = json_encode($model->translations);
+		    if($model->save()){
+		        if($model->imageFile){
+		            $pathFile = Yii::getAlias('@media').'/uploads/';
+		            $model->imageFile->saveAs($pathFile . $model->banner);
+		            if(strpos($model->imageFile->type, "image")!==false){
+		                $uploadFile = new UploadFile();
+		                $uploadFile->setResizeImage($pathFile, $model->banner, "m");
+		                $uploadFile->setResizeImage($pathFile, $model->banner, "s");
+		                $uploadFile->setResizeImage($pathFile, $model->banner, "xl");
+		                $uploadFile->setResizeImage($pathFile, $model->banner, "l");
+		            }
+		        }
+		        return $model->id;
+		    }
         }
 
+        $config = CmsConfigWebsite::findOne(['active'=>1]);
         return $this->renderPartial('_form', [
 			'model' => $model,
             'config' => $config
@@ -105,9 +129,24 @@ class CmsCategoryController extends Controller
 		$model = $this->findModel($id);
 
 		if ($model->load(Yii::$app->request->post())) {
-		    $model->translations = json_encode($model->translations);
-			if($model->save())
-				return $model->id;
+		    $model->imageFile = \yii\web\UploadedFile::getInstance($model, 'imageFile');
+		    if($model->imageFile){
+		        $model->banner = "cat_".date("YmdHis")."_".$model->imageFile->baseName . '.' . $model->imageFile->extension;
+		    }
+		    if($model->save()){
+		        if($model->imageFile){
+		            $pathFile = Yii::getAlias('@media').'/uploads/';
+		            $model->imageFile->saveAs($pathFile . $model->banner);
+		            if(strpos($model->imageFile->type, "image")!==false){
+		                $uploadFile = new UploadFile();
+		                $uploadFile->setResizeImage($pathFile, $model->banner, "m");
+		                $uploadFile->setResizeImage($pathFile, $model->banner, "s");
+		                $uploadFile->setResizeImage($pathFile, $model->banner, "xl");
+		                $uploadFile->setResizeImage($pathFile, $model->banner, "l");
+		            }
+		        }
+		        return $model->id;
+		    }
 			//print_r($model->getErrors());
 		}
 		
@@ -118,7 +157,38 @@ class CmsCategoryController extends Controller
 		    'config' => $config
 		]);
 	}
-
+	
+	public function actionLanguage($id, $lang){
+	    $model = new CmsCategory();
+	    //$content = new CmsPackageContent();
+	    if($langModel = $model->findOne(['categoryId' => $id, 'language'=>$lang])){
+	        $model = $langModel;
+	    }
+	    else{
+	        $model = $model->findOne($id);
+	        $model->id = null;
+	        $model->isNewRecord = true;
+	        $model->categoryId = $id;
+	        $model->title = "Traducción(".$lang.") - ".$model->title;
+	        $model->language = $lang;
+	        $model->save();
+	    }
+	    
+	    if ($model->load(Yii::$app->request->post())) {
+	        if($model->save()){
+	            return $model->id;
+	        }
+	        //print_r($model->getErrors());
+	    }
+	    
+	    $config = CmsConfigWebsite::findOne(['active'=>1]);
+	    
+	    return $this->renderPartial('_form-language', [
+	        'model' => $model,
+	        'config' => $config
+	    ]);
+	}
+	
 	/**
 	* Deletes an existing CmsCategory model.
 	* If deletion is successful, the browser will be redirected to the 'index' page.
@@ -126,6 +196,17 @@ class CmsCategoryController extends Controller
 	* @return mixed
 	* @throws NotFoundHttpException if the model cannot be found
 	*/
+	public function actionOrganize(){
+	    $searchModel = new CmsCategorySearch();
+	    $dataProvider = $searchModel->search(Yii::$app->request->queryParams);
+	    $dataProvider->pagination->pageSize=null;
+	    
+	    return $this->render('organize', [
+	        'searchModel' => $searchModel,
+	        'listItem' => $dataProvider->getModels(),
+	    ]);
+	}
+	
 	public function actionDelete($id){
 		$this->findModel($id)->delete();
 		return 1;

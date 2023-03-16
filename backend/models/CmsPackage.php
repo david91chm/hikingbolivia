@@ -28,12 +28,16 @@ use Yii;
  * @property CmsCategory $category
  * @property CmsPackage $package
  * @property CmsPackage[] $packages
- * @property CmsPackageContent[] $contents
+ * @property CmsPackageContent[] $days
+ * @property CmsPackageContent[] $indications
+ * @property CmsPackageContent[] $aditionals
+ * @property CmsGallery[] $galleries
 */
 class CmsPackage extends \yii\db\ActiveRecord{
 	/**
 	* {@inheritdoc}
 	*/
+    public $galleryImages;
 	public static function tableName(){
 		return 'cms_package';
 	}
@@ -46,7 +50,7 @@ class CmsPackage extends \yii\db\ActiveRecord{
 			[['title', 'description', 'createAt', 'categoryId'], 'required'],
             [['description', 'keywords', 'promotions', 'gps'], 'string'],
             [['author', 'publish', 'categoryId', 'sorterAt', 'packageId'], 'integer'],
-            [['createAt', 'updateAt'], 'safe'],
+            [['createAt', 'updateAt', 'galleryImages'], 'safe'],
             [['price'], 'number'],
             [['title'], 'string', 'max' => 200],
             [['url'], 'string', 'max' => 250],
@@ -54,6 +58,7 @@ class CmsPackage extends \yii\db\ActiveRecord{
             [['language'], 'string', 'max' => 2],
             [['categoryId'], 'exist', 'skipOnError' => true, 'targetClass' => CmsCategory::className(), 'targetAttribute' => ['categoryId' => 'id']],
             [['packageId'], 'exist', 'skipOnError' => true, 'targetClass' => CmsPackage::className(), 'targetAttribute' => ['packageId' => 'id']],
+		    //[['galleryImages'], 'file', 'skipOnEmpty' => true, 'extensions' => 'png, jpg, jpeg'],
         ];
 	}
 
@@ -113,8 +118,18 @@ class CmsPackage extends \yii\db\ActiveRecord{
 	*
 	* @return \yii\db\ActiveQuery
 	*/
-	public function getContents(){
-		return $this->hasMany(CmsPackageContent::className(), ['packageId' => 'id']);
+	public function getDays(){
+		return $this->hasMany(CmsPackageContent::className(), ['packageId' => 'id'])->andWhere(['typeContent'=>0]);
+	}
+	public function getIndications(){
+	    return $this->hasMany(CmsPackageContent::className(), ['packageId' => 'id'])->andWhere(['typeContent'=>1]);
+	}
+	public function getAditionals(){
+	    return $this->hasMany(CmsPackageContent::className(), ['packageId' => 'id'])->andWhere(['typeContent'=>2]);
+	}
+	
+	public function getGalleries(){
+	    return $this->hasMany(CmsPackageGallery::className(), ['packageId' => 'id']);
 	}
 	/*
 	* Sorted Items CmsPackage

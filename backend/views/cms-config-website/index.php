@@ -44,8 +44,8 @@ $this->params['breadcrumbs'][] = $this->title;
 			'logo',
 			'favicon',
 			//'extraAttr:ntext',
-			'domain',
-			//'pathFiles',
+			'description',
+		    //'keywords',
 			'watermark',
 			//'translations:ntext',
 			[

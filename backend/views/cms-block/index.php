@@ -8,7 +8,7 @@ use yii\widgets\Pjax;
 /* @var $dataProvider yii\data\ActiveDataProvider */
 $this->registerJsFile(Yii::$app->request->BaseUrl."/js/crud/CmsBlock.js",['depends' => [\yii\web\JqueryAsset::className()]]);
 
-$this->title = 'Cms Blocks';
+$this->title = 'Bloques';
 $this->params['breadcrumbs'][] = $this->title;
 ?>
 <div class="cms-block-index gridViewList">
@@ -39,13 +39,16 @@ $this->params['breadcrumbs'][] = $this->title;
 		'columns' => [
 			['class' => 'yii\grid\SerialColumn'],
 
-			'id',
+			//'id',
 			'name',
-			'content:ntext',
+			'content:raw',
 			'language',
-			'blockId',
+			//'blockId',
 
-			['class' => 'common\widgets\MyActionColumn'],
+			[
+			    'class' => 'common\widgets\MyActionColumn',
+			    'template' => '{update}'
+			],
 		],
 		'pager' => [
 			'linkContainerOptions' => ['class' => ['page-item']],

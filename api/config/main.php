@@ -16,9 +16,12 @@ return [
         /*'v1' => [
             'class' => 'api\modules\V1',
         ],*/
-		'v1' => [
+		/*'v1' => [
             'class' => 'api\modules\v2\ApiV2',
-        ],
+        ],*/
+	    'v1' => [
+	        'class' => 'api\modules\v1\Cms',
+	    ],
     ],
     'homeUrl' => '/hikingbolivia/api',
     'language' => 'es',
@@ -39,11 +42,11 @@ return [
         'user' => [
             'identityClass' => 'common\models\User',
             'enableAutoLogin' => true,
-            'identityCookie' => ['name' => '_identity-backend', 'httpOnly' => true],
+            'identityCookie' => ['name' => '_identity-api', 'httpOnly' => true],
         ],
         'session' => [
             // this is the name of the session cookie used for login on the backend
-            'name' => 'advanced-backend',
+            'name' => 'advanced-api',
         ],
         'log' => [
             'traceLevel' => YII_DEBUG ? 3 : 0,
@@ -72,73 +75,68 @@ return [
                 ],
                 [
                     'class' => 'yii\rest\UrlRule',
-                    'controller' => 'actionfiltro',
-                    'pluralize' => false
-                ],
-                [
-                    'class' => 'yii\rest\UrlRule',
-                    'controller' => 'filtrodata',
-                    'pluralize' => false
-                ],
-                [
-                    'class' => 'yii\rest\UrlRule',
-                    'controller' => 'v1/business',
+                    'controller' => 'v1/web-site',
                     'pluralize' => false,
-                    'tokens' => [
-                        '{id}' => '<id:[a-zA-Z0-9\\-]+>'
+                    'extraPatterns'=>[
+                        'GET home'=>'home',
+                        'GET contact'=>'contact',
+                        'POST contact-form'=>'contact-form'
                     ]
-                ],
-				[
-                    'class' => 'yii\rest\UrlRule',
-                    'controller' => 'v1/business',
-                    'pluralize' => false,
-                    'tokens' => [
-                        '{id}' => '<id:[a-zA-Z0-9\\-]+>'
-                    ]
-                ],
-                [
-                    'class' => 'yii\rest\UrlRule',
-                    'controller' => 'v1/promo',
-                    'pluralize' => false
-                ],
-                [
-                    'class' => 'yii\rest\UrlRule',
-                    'controller' => 'v1/product',
-                    'pluralize' => false
                 ],
                 [
                     'class' => 'yii\rest\UrlRule',
                     'controller' => 'v1/category',
-                    'pluralize' => false
-                ],
-                [
-                    'class' => 'yii\rest\UrlRule',
-                    'controller' => 'v1/order',
-                    'pluralize' => false
-                ],
-                [
-                    'class' => 'yii\rest\UrlRule',
-                    'controller' => 'v1/notification',
                     'pluralize' => false,
-					'extraPatterns' => [
-                        'POST suscription' => 'suscription'
+                    'tokens' => [
+                        '{id}' => '<id:[a-zA-Z0-9\\-]+>'
+                    ],
+                    'extraPatterns'=>[
+                        'GET list'=>'list'
                     ]
                 ],
                 [
                     'class' => 'yii\rest\UrlRule',
-                    'controller' => 'v1/account',
+                    'controller' => 'v1/package',
                     'pluralize' => false,
-                    'extraPatterns' => [
-                        'POST fb-login' => 'fb-login'
+                    'tokens' => [
+                        '{id}' => '<id:[a-zA-Z0-9\\-]+>'
+                    ],
+                    'extraPatterns'=>[
+                        'GET list'=>'list'
                     ]
                 ],
-                
-                
                 [
                     'class' => 'yii\rest\UrlRule',
-                    'controller' => 'v1/usr-profile',
+                    'controller' => 'v1/page',
+                    'pluralize' => false,
+                    'tokens' => [
+                        '{id}' => '<id:[a-zA-Z0-9\\-]+>'
+                    ],
+                    'extraPatterns'=>[
+                        'GET list'=>'list'
+                    ]
+                ],
+                [
+                    'class' => 'yii\rest\UrlRule',
+                    'controller' => 'v1/gallery',
+                    'pluralize' => false,
+                    'extraPatterns'=>[
+                        'GET list'=>'list'
+                    ]
+                ],
+                [
+                    'class' => 'yii\rest\UrlRule',
+                    'controller' => 'v1/reservation',
                     'pluralize' => false
                 ],
+                /*[
+                    'class' => 'yii\rest\UrlRule',
+                    'controller' => 'v1/web-site',
+                    'pluralize' => false,
+                    'tokens' => [
+                        '{id}' => '<id:[a-zA-Z0-9\\-]+>'
+                    ]
+                ],*/
             ],
         ],
         /*

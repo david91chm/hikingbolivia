@@ -41,11 +41,17 @@ $this->params['breadcrumbs'][] = $this->title;
 
 			//'id',
 			'title',
-			'url:url',
+			//'url:url',
 			//'description:ntext',
 			//'keywords:ntext',
 			//'robots',
-			'language',
+			//'language',
+		    [
+		        'attribute'=>'categoryId',
+		        'value' => function($model) {
+		          return $model->category->title;
+		        }
+		    ],
 			//'author',
 			[
 			    'attribute' => 'publish',
@@ -57,7 +63,6 @@ $this->params['breadcrumbs'][] = $this->title;
 			//'createAt',
 			//'updateAt',
 			//'price',
-			//'categoryId',
 			//'sorterAt',
 			//'promotions:ntext',
 			//'gps:ntext',

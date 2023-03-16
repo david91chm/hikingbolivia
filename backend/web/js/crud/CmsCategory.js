@@ -73,6 +73,12 @@ $(document).on("click", ".delItem", function(evt){
 	});
 });
 
+/********************* Modal language ************************/
+$(document).on("click", ".language .btn-outline-primary", function(evt){
+	evt.preventDefault();
+	var myWindow = $("#myModalForm");
+	myWindow.find(".modal-body").load($(this).attr("href"));
+});
 /********************* Modal view ************************/
 $(document).on("click", ".link_view", function(evt){
 	evt.preventDefault();
@@ -86,6 +92,49 @@ $(document).on("click", ".link_view", function(evt){
 $(document).on("keyup", "#cmscategory-title", function(evt){
 	$("#cmscategory-url").val(makeSlug($(this).val()));
 });
+
+$(document).on("change", "#cmscategory-imagefile", function(){
+	if ($(this)[0].files && $(this)[0].files[0]) {
+        var reader = new FileReader();
+        reader.onload = function (e) {
+            $('#imageView').attr('src', e.target.result);
+        }
+        reader.readAsDataURL($(this)[0].files[0]);
+    }
+});
+
+/*********************** Ordenar tabla ************************/
+var fixHelperModified = function(e, tr) {
+		var $originals = tr.children();
+		var $helper = tr.clone();
+		$helper.children().each(function(index) {
+			$(this).width($originals.eq(index).width())
+		});
+		return $helper;
+	},
+		updateIndex = function(e, ui) {
+			$('td.index', ui.item.parent()).each(function (i) {
+				$(this).html(i+1);
+			});
+			$('input[type=text]', ui.item.parent()).each(function (i) {
+				$(this).val(i + 1);
+			});
+		};
+
+	$("#gridAjaxCmsCategory > .grid-view > table > tbody").sortable({
+		helper: fixHelperModified,
+		stop: updateIndex
+	}).disableSelection();
+	
+		$("tbody").sortable({
+		distance: 5,
+		delay: 100,
+		opacity: 0.6,
+		cursor: 'move',
+		update: function() {}
+			});
+
+
 
 function makeSlug(text) {
 	var a = 'àáäâèéëêìíïîòóöôùúüûñçßÿœæŕśńṕẃǵǹḿǘẍźḧ·/_,:;';

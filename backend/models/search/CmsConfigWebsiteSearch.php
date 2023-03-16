@@ -16,7 +16,7 @@ class CmsConfigWebsiteSearch extends CmsConfigWebsite{
     public function rules(){
 		return [
 			[['id', 'active'], 'integer'],
-            [['name', 'logo', 'favicon', 'extraAttr', 'domain', 'pathFiles', 'watermark', 'translations'], 'safe'],
+            [['name', 'logo', 'favicon', 'extraAttr', 'description', 'keywords', 'watermark', 'translations'], 'safe'],
 		];
 	}
 
@@ -62,8 +62,8 @@ class CmsConfigWebsiteSearch extends CmsConfigWebsite{
             ->andFilterWhere(['like', 'logo', $this->logo])
             ->andFilterWhere(['like', 'favicon', $this->favicon])
             ->andFilterWhere(['like', 'extraAttr', $this->extraAttr])
-            ->andFilterWhere(['like', 'domain', $this->domain])
-            ->andFilterWhere(['like', 'pathFiles', $this->pathFiles])
+            ->andFilterWhere(['like', 'description', $this->description])
+            ->andFilterWhere(['like', 'keywords', $this->keywords])
             ->andFilterWhere(['like', 'watermark', $this->watermark])
             ->andFilterWhere(['like', 'translations', $this->translations]);
 

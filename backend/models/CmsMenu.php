@@ -15,7 +15,7 @@ use Yii;
  * @property int|null $menuId
  * @property int|null $sorterAt
  * @property int|null $visible
- * @property string|null $translations
+ * @property string|null $language
  * @property string|null $extraAttr
  *
  * @property CmsMenu $menu
@@ -36,7 +36,7 @@ class CmsMenu extends \yii\db\ActiveRecord{
 		return [
 			[['title', 'typeLink', 'target'], 'required'],
             [['menuId', 'sorterAt', 'visible'], 'integer'],
-            [['translations', 'extraAttr'], 'string'],
+            [['language', 'extraAttr'], 'string'],
             [['title'], 'string', 'max' => 200],
             [['typeLink', 'target'], 'string', 'max' => 15],
             [['linkUrl'], 'string', 'max' => 100],
@@ -57,7 +57,7 @@ class CmsMenu extends \yii\db\ActiveRecord{
 			'menuId' => 'Menú padre',
 			'sorterAt' => 'Ordenar',
 			'visible' => 'Visible',
-			'translations' => 'Traducciones',
+			'language' => 'Idioma',
 			'extraAttr' => 'Extra Atributos',
 		];
 	}
@@ -92,8 +92,8 @@ class CmsMenu extends \yii\db\ActiveRecord{
 	*
 	* @return \yii\db\ActiveQuery
 	*/
-	public function getCmsMenus(){
-		return $this->hasMany(CmsMenu::className(), ['menuId' => 'id']);
+	public function getMenus(){
+	    return $this->hasMany(CmsMenu::className(), ['menuId' => 'id'])->select(["id", "typeLink", "linkUrl", "target", "menuId", "visible", "language", "translate_menu(id, '".Yii::$app->language."', title) AS title"])->andWhere(['language'=>'es']);
 	}
 	/*
 	* Sorted Items CmsMenu

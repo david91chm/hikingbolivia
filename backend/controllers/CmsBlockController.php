@@ -82,7 +82,7 @@ class CmsBlockController extends Controller
 
 		if ($model->load(Yii::$app->request->post())) {
 			if($model->save())
-				return $model->id;
+				return $this->redirect(['index']);
         }
 
         return $this->renderPartial('_form', [
@@ -102,10 +102,10 @@ class CmsBlockController extends Controller
 
 		if ($model->load(Yii::$app->request->post())) {
 			if($model->save())
-				return $model->id;
+			    return $this->redirect(['index']);
 		}
 
-		return $this->renderPartial('_form', [
+		return $this->render('_form', [
 			'model' => $model,
 		]);
 	}

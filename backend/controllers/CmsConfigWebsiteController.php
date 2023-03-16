@@ -96,7 +96,7 @@ class CmsConfigWebsiteController extends Controller
 		    $model->translations = json_encode($model->translations);
 		    $languages = [];
 		    foreach ($model->translations as $lang) {
-		        $languages[$lang] = $model->languages[$lang]["name"];
+		        $languages[$lang] = $model->languages[$lang];
 		    }
 		    $model->translations = json_encode($languages);
 		    if ($model->uploadSave()) {
@@ -126,7 +126,8 @@ class CmsConfigWebsiteController extends Controller
 		    //print_r($model->translations); exit();
 		    $languages = [];
 		    foreach ($model->translations as $lang) {
-		        $languages[$lang] = $model->languages[$lang]["name"];
+		        //$languages[$lang] = $model->languages[$lang]["name"];
+		        $languages[$lang] = $model->languages[$lang];
 		    }
 		    //print_r($languages); exit();
 		    $model->translations = json_encode($languages);

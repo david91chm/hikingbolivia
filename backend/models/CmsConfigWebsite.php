@@ -11,9 +11,9 @@ use Yii;
  * @property string $name
  * @property string $logo
  * @property string $favicon
- * @property string|null $extraAttr
- * @property string|null $domain
- * @property string|null $pathFiles
+ * @property string|null $langDefault
+ * @property string|null $description
+ * @property string|null $keywords
  * @property string|null $watermark
  * @property string|null $translations
  * @property int|null $active
@@ -22,7 +22,7 @@ class CmsConfigWebsite extends \yii\db\ActiveRecord{
 	/**
 	* {@inheritdoc}
 	*/
-    public $languages = [ 'es' => [ 'code'=>'es', 'name' => 'Español', 'value' => true ], 'en' => [ 'code'=>'es', 'name' => 'English', 'value' => false], 'de' => [ 'code'=>'de', 'name' => 'Deucht', 'value' => false], 'fr'=>[ 'code'=>'fr', 'name'=>'Français', 'value'=>false]];
+    public $languages = [ 'es' => [ 'icon'=>'lang-es.png', 'name' => 'Español', 'value' => true ], 'en' => [ 'icon'=>'lang-us.png', 'name' => 'English', 'value' => false], 'de' => [ 'icon'=>'lang-de.png', 'name' => 'Deutsch', 'value' => false], 'fr'=>[ 'icon'=>'lang-fr.png', 'name'=>'Français', 'value'=>false], 'pt' => [ 'icon'=>'lang-br.png', 'name' => 'Português', 'value' => true ], 'ru' => [ 'icon'=>'lang-ru.png', 'name' => 'Русский', 'value' => true ], 'cn' => [ 'icon'=>'lang-cn.png', 'name' => '普通話', 'value' => true ]];
 	public static function tableName(){
 		return 'cms_config_website';
 	}
@@ -34,11 +34,11 @@ class CmsConfigWebsite extends \yii\db\ActiveRecord{
 	public function rules(){
 		return [
 			[['name', 'logo', 'favicon'], 'required'],
-            [['extraAttr', 'translations'], 'string'],
+            [['langDefault', 'translations'], 'string'],
             [['active'], 'integer'],
             [['name', 'logo', 'favicon', 'watermark'], 'string', 'max' => 100],
-            [['domain'], 'string', 'max' => 150],
-            [['pathFiles'], 'string', 'max' => 30],
+            [['description', 'keywords'], 'string', 'max' => 250],
+		    //[['keywords'], 'string', 'max' => 30],
 		    [['imageLogo', 'imageWatermark'], 'file', 'skipOnEmpty' => $this->isNewRecord?false:true, 'extensions' => 'png, jpg, jpeg'],
 		    [['imageFavicon'], 'file', 'skipOnEmpty' => $this->isNewRecord?false:true],
         ];
@@ -79,12 +79,12 @@ class CmsConfigWebsite extends \yii\db\ActiveRecord{
 	public function attributeLabels(){
 		return [
 			'id' => 'ID',
-			'name' => 'Nombre',
+			'name' => 'Nombre Sitio Web',
 			'logo' => 'Logo',
 			'favicon' => 'Favicon',
-			'extraAttr' => 'Extra Attributos',
-			'domain' => 'Dominio',
-			'pathFiles' => 'Dir. de archivos',
+			'langDefault' => 'Idioma por defecto',
+			'description' => 'Descripción (SEO)',
+			'keywords' => 'Palabras claves (SEO)',
 			'watermark' => 'Marca de agua',
 			'translations' => 'Traducciones',
 			'active' => 'Activo',

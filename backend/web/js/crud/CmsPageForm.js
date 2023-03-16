@@ -52,7 +52,7 @@ function makeSlug(text) {
 		.replace(/^-+/, '')
 		.replace(/-+$/, '');
 }
-
+CKEDITOR.config.allowedContent = true;
 CKEDITOR.config.filebrowserUploadUrl= '/api/v1/upload-file';
 CKEDITOR.config.filebrowserImageUploadUrl= '/api/v1/upload-file';
 /*CKEDITOR.config.toolbarGroups = [
@@ -70,22 +70,9 @@ CKEDITOR.config.filebrowserImageUploadUrl= '/api/v1/upload-file';
 		{ name: 'others', groups: [ 'others' ] },
 		{ name: 'about', groups: [ 'about' ] }
 	];*/
-
 CKEDITOR.config.removeButtons = 'Save,NewPage,ExportPdf,Preview,Print,Cut,Copy,Paste,PasteText,PasteFromWord,Find,Replace,SelectAll,Scayt,Form,Checkbox,Radio,TextField,Textarea,Select,Button,ImageButton,HiddenField,Templates,Undo,Redo';
 CKEDITOR.config.removePlugins = 'easyimage, cloudservices';
 
-/*document.querySelector(".contentSection").addEventListener("input", function() {
-    console.log("input event fired");
-}, false);*/
-
-/*const elem = document.querySelector(".contentSection");
-  elem.onkeyup = (event) => {
-    console.log("si", event.target.innerHTML);
-  };
-  elem.onblur = (event) => {
-    console.log("si", event.target.innerHTML);
-  }
-*/
 function getContent(event){
 	//console.log(event.target.innerHTML);
 	//var sectionItem = $(this).parent().data("section");
@@ -100,9 +87,14 @@ function getContent(event){
 $(document).on('focus', '[contenteditable]', e => {
 	console.log("focus: ", e.target.innerHTML);
 })
-$(document).on('blur', '[contenteditable]', e => {
-	$(event.target).prev().prev().val(e.target.innerHTML);
-	console.log($(event.target).prev().prev(), e.target.innerHTML);
+$(document).on('blur', '[contenteditable]', function(e, data) {
+	var dataHtml = CKEDITOR.instances[e.target.id].getData();
+	$(event.target).prev().prev().val(dataHtml);
+	//alert($(".cke_iframe").length);
+	//console.log("Saliendo: ",$(event.target).prev().prev(), e);
+	console.log("Saliendo: ", e.target.id);
+	//alert(dataHtml);
+	//var data = CKEDITOR.instances[$(e.target)].getData();
 })
 
 $(document).on("click", "#addItemSection", function(){

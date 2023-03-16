@@ -21,7 +21,8 @@
         "yiisoft/yii2-bootstrap4": "^2.0",
 		"endroid/qr-code": "^4.2",
         "kartik-v/yii2-mpdf": "dev-master",
-		"phpoffice/phpexcel": "*"
+		"phpoffice/phpexcel": "*",
+        "yiisoft/yii2-jui": "^2.0"
     },
     "require-dev": {
         "yiisoft/yii2-debug": "~2.1.0",

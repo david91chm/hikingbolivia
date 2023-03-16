@@ -176,6 +176,7 @@ $btnLogout = Html::beginForm(['/site/logout'], 'post')
       <nav class="mt-2">
         <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
           <!-- Add icons to the links using the .nav-icon class with font-awesome or any other icon font library -->
+          <li class="nav-header">CONTENIDO</li>
           <li class="nav-item">
             <a href="<?= Url::to(['/cms-category']) ?>" class="nav-link">
               <i class="nav-icon fas fa-th"></i>
@@ -184,35 +185,75 @@ $btnLogout = Html::beginForm(['/site/logout'], 'post')
           </li>
           <li class="nav-item">
             <a href="<?= Url::to(['/cms-package']) ?>" class="nav-link">
-              <i class="nav-icon fas fa-tachometer-alt"></i> 
-              <p>Paquetes</p>
+              <i class="nav-icon fas fa-box"></i> 
+              <p>Paquetes/Destinos</p>
             </a>
           </li>
-          <li class="nav-header">CONTENIDO</li>
           <li class="nav-item">
             <a href="<?= Url::to(['/cms-page']) ?>" class="nav-link">
-              <i class="far fa-circle nav-icon"></i>
+              <i class=" nav-icon fas fa-pager"></i>
               <p>Páginas</p>
             </a>
           </li>
           <li class="nav-item">
-            <a href="<?= Url::to(['/cms-menu']) ?>" class="nav-link">
-              <i class="nav-icon fas fa-th"></i>
-              <p>Menú</p>
-            </a>
-          </li>
-          <li class="nav-item">
-            <a href="<?= Url::to(['/cms-slider']) ?>" class="nav-link">
-              <i class="nav-icon far fa-image"></i>
+            <a href="<?= Url::to(['/cms-gallery', 'typeContent'=>'homePage']) ?>" class="nav-link">
+              <i class=" nav-icon fas fa-pager"></i>
               <p>Galería</p>
             </a>
           </li>
+          <li class="nav-item">
+            <a href="<?= Url::to(['/cms-block']) ?>" class="nav-link">
+              <i class="nav-icon fas fa-cubes"></i>
+              <p>Bloques</p>
+            </a>
+          </li>
+          <!--li class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="nav-icon far fa-images"></i>
+              <p>
+                Galería
+                <i class="fas fa-angle-left right"></i>
+              </p>
+            </a>
+            <ul class="nav nav-treeview" style="display: none;">
+              <li class="nav-item">
+                <a href="<?= Url::to(['/cms-gallery', 'typeContent'=>'homePage']) ?>" class="nav-link">
+                  <i class="far fa-image nav-icon"></i>
+                  <p>Página inicio</p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="<?= Url::to(['/cms-gallery', 'typeContent'=>'package']) ?>" class="nav-link">
+                  <i class="far fa-image nav-icon"></i>
+                  <p>Paquete/destino</p>
+                </a>
+              </li>
+            </ul>
+          </li-->
           
           <li class="nav-header">CONFIGURACIONES</li>
           <li class="nav-item">
             <a href="<?= Url::to(['/cms-config-website/update', 'id'=>1]) ?>" class="nav-link">
               <i class="nav-icon fas fa-cog"></i>
               <p>Sitio Web</p>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="<?= Url::to(['/cms-menu']) ?>" class="nav-link">
+              <i class="nav-icon fas fa-bars"></i>
+              <p>Menú</p>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="<?= Url::to(['/cms-config-template']) ?>" class="nav-link">
+              <i class="nav-icon fas fa-bars"></i>
+              <p>Plantilla Inicio</p>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="<?= Url::to(['/cms-translations-text']) ?>" class="nav-link">
+              <i class="nav-icon fas fa-globe"></i>
+              <p>Traducciones</p>
             </a>
           </li>
           <li class="nav-item">
@@ -262,7 +303,7 @@ $btnLogout = Html::beginForm(['/site/logout'], 'post')
     <div class="float-right d-none d-sm-block">
       <b>Version</b> 1.1.0
     </div>
-    <strong>Copyright &copy; 2014-2021 <a href="https://adminlte.io">AdminLTE.io</a>.</strong> All rights reserved.
+    <strong>Copyright &copy; 2022 <a href="#">MegApp</a>.</strong> Todos los derechos reservados.
   </footer>
 
   <!-- Control Sidebar -->

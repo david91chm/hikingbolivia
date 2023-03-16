@@ -122,3 +122,99 @@ $(document).on("click", "#addItemSection", function(){
 	CKEDITOR.inline( itemId );
 	console.log(el.find(".contentSection"));
 });
+
+/********************* Add Photo ************************/
+var countFile = 0;
+$(document).on("change", "#addFilesImages", function(evt){
+	console.log($(this)[0].files);
+	$("#galleryContent .row .newAddItem").remove();
+	if ($(this)[0].files && $(this)[0].files[0]) {
+		for (var i = 0; i < $(this)[0].files.length; i++) {
+			countFile = i;
+			//alert($(this)[0].files[i].name);
+			var file = $(this)[0].files[i];
+			var fileItem = this;
+			var reader = new FileReader();
+			var read = reader.onload = function (e) {
+				var itemHtml = '';
+				itemHtml += '<div class="col-md-3 newAddItem">';
+					itemHtml += '<div class="card" style="width: 100%;">';
+						itemHtml += '<img src="'+e.target.result+'" class="card-img-top mx-auto d-block" alt="..." style="width: auto; max-width: 100%; max-height: 100px; min-height: 100px;" />';
+						itemHtml += '<div class="card-body" style="padding: 0.5rem;">';
+							itemHtml += '<p class="card-text text-right">';
+								itemHtml += '<a class="deleteItemPhoto" href="#" title="Eliminar" aria-label="Eliminar" data-pjax="0"><span class="fa fa-trash"></span></a>';
+							itemHtml += '</p>';
+						itemHtml += '</div>';
+					itemHtml += '</div>';
+				itemHtml += '</div>';
+				var elmAdd = $(itemHtml);
+				$('#galleryContent .row').append(elmAdd);
+				//$('#imageView').attr('src', e.target.result);
+				//alert($(this)[0].files[i].name);
+			}
+			//console.log("item: ", read);
+			reader.readAsDataURL(file);
+			//itemHtml = '';
+		}
+		countFile = 0;
+    }
+	/*if ($(this)[0].files && $(this)[0].files[0]) {
+		var reader = new FileReader();
+		reader.onload = function (e) {
+			$('#imageView').attr('src', e.target.result);
+		}
+		reader.readAsDataURL($(this)[0].files[0]);
+	}*/
+});
+
+$(document).on("click", "#galleryContent .row .deleteItemPhoto", function(evt){
+	evt.preventDefault();
+	const dt = new DataTransfer();
+	//alert($(this).index($(this)));
+	console.log("len:", $(this).parents(".row").find(".newAddItem").length);
+	//alert($(this).parents("#galleryContent").find(".newAddItem").index($(this)));
+	var itemIndexFile = $(this).parents(".row").find(".newAddItem").index($(this).parents(".newAddItem"));
+	//alert(itemIndexFile);
+	var itemFiles = $("#addFilesImages")[0].files;
+	var itemCount = 0;
+	for (let file of itemFiles) {
+		if(itemIndexFile!=itemCount){
+			dt.items.add(file);
+		}
+		itemCount++;
+	}
+	$("#addFilesImages")[0].files = dt.files;
+	console.log("Eliminado: ", $("#addFilesImages")[0].files);
+	$(this).parents(".newAddItem").remove();
+	//console.log($("#addFilesImages")[0].files, fileListArr);
+	//$('.result').text('Clicked button #' + $(this).index());
+});
+
+///////////////////////// view image /////////////////////
+$(document).on("click", "#galleryContent .link_view", function(evt){
+	evt.preventDefault();
+	var img = $(this).parents(".galleryItem").find("img").clone();
+	img.attr("style", "width:100%; height:100%; max-width:100%; max-height: 100%;");
+	//console.log(img[0].outerHTML);
+	var myModal = $("#modalViewGallery");
+	
+	//myModal.find(".delete").val($(this).attr("href")).attr("data-id", $(this).parents(".galleryItem").data("id"));
+	myModal.find(".modal-body").html(img);
+	myModal.modal("show");
+});
+///////////////////////// delete image /////////////////////
+$(document).on("click", "#galleryContent .link_delete", function(evt){
+	evt.preventDefault();
+	var myModal = $("#modalDeleteGallery");
+	myModal.find(".delete").val($(this).attr("href")).attr("data-id", $(this).parents(".galleryItem").data("id"));
+	myModal.modal("show");
+});
+$(document).on("click", ".delete", function(){
+	var elm = $(this);
+	$.post($(this).val(), function(resp){
+		if(resp==0){
+			$(".galleryid_"+elm.data("id")).remove();
+			$("#modalDeleteGallery").modal("hide");
+		}
+	})
+});

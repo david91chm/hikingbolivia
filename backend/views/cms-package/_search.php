@@ -18,15 +18,7 @@ use yii\bootstrap4\ActiveForm;
         ],
     ]); ?>
 
-    <?= $form->field($model, 'id') ?>
-
     <?= $form->field($model, 'title') ?>
-
-    <?= $form->field($model, 'url') ?>
-
-    <?= $form->field($model, 'description') ?>
-
-    <?= $form->field($model, 'keywords') ?>
 
     <?php // echo $form->field($model, 'robots') ?>
 

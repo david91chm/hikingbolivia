@@ -72,7 +72,12 @@ $(document).on("click", ".delItem", function(evt){
 		}
 	});
 });
-
+/********************* Modal language ************************/
+$(document).on("click", ".language .btn-outline-primary", function(evt){
+	evt.preventDefault();
+	var myWindow = $("#myModalForm");
+	myWindow.find(".modal-body").load($(this).attr("href"));
+});
 /********************* Modal view ************************/
 $(document).on("click", ".link_view", function(evt){
 	evt.preventDefault();

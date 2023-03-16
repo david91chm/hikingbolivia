@@ -52,13 +52,17 @@ class CmsMenuController extends Controller
 	*/
 	public function actionIndex($menuId =  null){
 		$searchModel = new CmsMenuSearch();
-		$menu = $searchModel->findOne(1);
+		$menu = null;
 		//print_r($menu); exit();
 		$dataProvider = $searchModel->search(Yii::$app->request->queryParams);
 		if($menuId){
 		    $dataProvider->query->andWhere(['menuId'=>$menuId]);
 		    $menu = $searchModel->findOne($menuId);
 		}
+		else{
+		    $dataProvider->query->andWhere('menuId IS NULL');
+		}
+		$dataProvider->query->andWhere(['language' => Yii::$app->language]);
 
 		return $this->render('index', [
 			'searchModel' => $searchModel,
@@ -90,15 +94,23 @@ class CmsMenuController extends Controller
 		$model->visible = 1;
 
 		if ($model->load(Yii::$app->request->post())) {
+		    //print $model->menuId."----"; exit();
 			if($model->save())
 				return $model->id;
         }
         
-        $menuParents = $model->find()->andWhere('menuId IS NULL')->all();
+        $menuParents = [];
+        //$menuParents = [];
+        if($model->menuId){
+            $menu = $model->findOne($menuId);
+            $menuParents = $model->find()->andWhere(['menuId'=>$menu->menuId])->all();
+        }
 
+        $config = \backend\models\CmsConfigWebsite::findOne(['active'=>1]);
         return $this->renderPartial('_form', [
 			'model' => $model,
-            'menuParents' => $menuParents
+            'menuParents' => $menuParents,
+            'config' => $config
 		]);
 	}
 
@@ -118,12 +130,47 @@ class CmsMenuController extends Controller
 		}
         $menuParents = [];
 		if($model->menuId){
-		    $model->find()->andWhere(['menuId'=>$model->menuId])->all();
+		    $menu = $model->findOne($model->menuId);
+		    $menuParents = $model->find()->andWhere(['menuId'=>$menu->menuId])->all();
 		}
+		
+		$config = \backend\models\CmsConfigWebsite::findOne(['active'=>1]);
 		return $this->renderPartial('_form', [
 			'model' => $model,
-		    'menuParents' => $menuParents
+		    'menuParents' => $menuParents,
+		    'config' => $config
 		]);
+	}
+	
+	public function actionLanguage($id, $lang){
+	    $model = new CmsMenu();
+	    //$content = new CmsPackageContent();
+	    if($langModel = $model->findOne(['menuId' => $id, 'language'=>$lang])){
+	        $model = $langModel;
+	    }
+	    else{
+	        $model = $model->findOne($id);
+	        $model->id = null;
+	        $model->isNewRecord = true;
+	        $model->menuId = $id;
+	        $model->title = "Traducción(".$lang.") - ".$model->title;
+	        $model->language = $lang;
+	        $model->save();
+	    }
+	    
+	    if ($model->load(Yii::$app->request->post())) {
+	        if($model->save()){
+	            return $model->id;
+	        }
+	        //print_r($model->getErrors());
+	    }
+	    
+	    $config = \backend\models\CmsConfigWebsite::findOne(['active'=>1]);
+	    
+	    return $this->renderPartial('_form-language', [
+	        'model' => $model,
+	        'config' => $config
+	    ]);
 	}
 
 	/**
@@ -153,7 +200,7 @@ class CmsMenuController extends Controller
 	
 	public function actionCategories() {
 	    Yii::$app->response->format = \yii\web\Response::FORMAT_JSON;
-	    $pages = \backend\models\CmsCategory::find()->all();
+	    $pages = \backend\models\CmsCategory::find()->andWhere('categoryId IS NULL')->all();
 	    return $pages;
 	}
 	

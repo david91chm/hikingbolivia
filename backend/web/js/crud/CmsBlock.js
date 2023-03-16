@@ -7,7 +7,7 @@ $("#openModal").click(function(evt){
 	myWindow.modal("show");
 });
 /********************* Modal update ************************/
-$(document).on("click", ".link_update", function(evt){
+$(document).on("click", ".link_update1", function(evt){
 	evt.preventDefault();
 	var myWindow = $("#myModalForm");
 	myWindow.find(".modal-title").text("Modificar");

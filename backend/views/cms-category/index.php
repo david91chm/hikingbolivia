@@ -6,6 +6,7 @@ use yii\widgets\Pjax;
 /* @var $this yii\web\View */
 /* @var $searchModel backend\models\search\CmsCategorySearch */
 /* @var $dataProvider yii\data\ActiveDataProvider */
+//\yii\jui\JuiAsset::register($this);
 $this->registerJsFile(Yii::$app->request->BaseUrl."/js/crud/CmsCategory.js",['depends' => [\yii\web\JqueryAsset::className()]]);
 
 $this->title = 'Categorías';
@@ -19,14 +20,15 @@ $this->params['breadcrumbs'][] = $this->title;
 		<div class="col-md-5 text-right">
 			<br/>
 			<?= Html::a('<i class="fa fa-plus"></i> Nuevo', ['create'], ['class' => 'btn btn-success', 'id'=>'openModal', 'title'=>'Crear nuevo']) ?>
-						<div class="btn-group">
+			<?php //Html::a('<i class="fas fa-sort-alt"></i> Ordenar', ['organize'], ['class' => 'btn btn-primary', 'title'=>'Ordenar']) ?>
+			<!--div class="btn-group">
 				<button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
 					<i class="fa fa-search"></i> Buscar <span class="caret"></span>
 				</button>
 				<div class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenuButton" style="padding: 5px 8px; min-width: 270px;">
 					<?= $this->render('_search', [ 'model' => $searchModel ]) ?>
 				</div>
-			</div>
+			</div-->
 		</div>
 	</div>
 
@@ -38,21 +40,22 @@ $this->params['breadcrumbs'][] = $this->title;
         //'filterModel' => $searchModel,
 		'columns' => [
 			['class' => 'yii\grid\SerialColumn'],
-
+		    [
+		        'attribute'=>'banner',
+		        'value'=>function($model) {
+		            return \yii\helpers\Html::img(Yii::$app->urlMedia->baseUrl."/uploads/m/".$model->banner, ['width'=>70]);
+		        },
+		        'format'=>'raw',
+		    ],
 			'title',
 			//'url:url',
+		    'description',
 			[
-			    'attribute'=>'translations',
+			    'attribute'=>'language',
 			    'value'=>function($model) {
-			         $translations = json_decode($model->translations, true);
-			         $text = [];
-			         foreach ($translations as $code=>$name) {
-			             array_push($text, $code.": ".$name);
-			         }
-			         return implode(",", $text);
+			         return $model->language;
 			    }
 			],
-			//'description:ntext',
 			//'categoryId',
 			//'sorterAt',
 			[

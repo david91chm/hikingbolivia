@@ -121,6 +121,8 @@ class CmsPageController extends Controller
 
 		if ($model->load(Yii::$app->request->post())) {
 		    if($model->save()){
+		        $sql = "UPDATE cms_page SET url=:url, publish=:publish WHERE pageId=:pageId";
+		        Yii::$app->db->createCommand($sql, [':url'=>$model->url, ':publish'=>$model->publish, ':pageId'=>$model->id])->execute();
 		        $deleteItems = [];
 		        $sections = isset($_POST["sections"])?$_POST["sections"]:[];
 		        //print_r($sections); exit();
@@ -157,6 +159,64 @@ class CmsPageController extends Controller
 	}
 	
 	public function actionLanguage($id, $lang){
+	    $model = new CmsPage();
+	    //$content = new CmsPackageContent();
+	    if($langModel = $model->findOne(['pageId' => $id, 'language'=>$lang])){
+	        $model = $langModel;
+	    }
+	    else{
+	        $model = $model->findOne($id);
+	        $contents = $model->contents;
+	        $model->id = null;
+	        $model->isNewRecord = true;
+	        $model->pageId = $id;
+	        $model->language = $lang;
+	        $model->save();
+	        foreach ($contents as $item) {
+	            $item->id = null;
+	            $item->isNewRecord = true;
+	            $item->pageId = $model->id;
+	            $item->language = $lang;
+	            $item->save();
+	        }
+	    }
+	    
+	    
+	    if ($model->load(Yii::$app->request->post())) {
+	        if($model->save()){
+	            $deleteItems = [];
+	            $sections = isset($_POST["sections"])?$_POST["sections"]:[];
+	            foreach ($sections["id"] as $key=>$contentId) {
+	                $content = new CmsPageContent();
+	                if($contentId){
+	                    $content = $content->findOne($contentId);
+	                }
+	                else{
+	                    $content->language = $model->language;
+	                }
+	                $content->title = $sections["title"][$key];
+	                $content->content = $sections["content"][$key];
+	                $content->pageId = $model->id;
+	                $content->save();
+	                array_push($deleteItems, $content->id);
+	            }
+	            $delIdItems = implode(",", $deleteItems);
+	            $sql = "DELETE FROM cms_page_content WHERE pageId = ".$model->id." AND id NOT IN (".$delIdItems.")";
+	            Yii::$app->db->createCommand($sql)->execute();
+	            
+	            return $this->redirect(['language', 'id'=>$model->pageId, 'lang'=>$model->language]);
+	        }
+	    }
+	    
+	    $config = CmsConfigWebsite::findOne(['active'=>1]);
+	    
+	    return $this->render('_form-language', [
+	        'model' => $model,
+	        'config' => $config
+	    ]);
+	}
+	
+	public function actionLanguage1($id, $lang){
 	    $model = new CmsPage();
 	    //$content = new CmsPackageContent();
 	    if($langModel = $model->findOne(['pageId' => $id, 'language'=>$lang])){

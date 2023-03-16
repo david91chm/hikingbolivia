@@ -10,7 +10,7 @@ use Yii;
  * @property int $id
  * @property string $title
  * @property string $content
- * @property string|null $attrData
+ * @property string|null $typeContent
  * @property string|null $language
  * @property int|null $packageId
  * @property int|null $sorterAt
@@ -29,8 +29,8 @@ class CmsPackageContent extends \yii\db\ActiveRecord{
 	public function rules(){
 		return [
 			[['content'], 'required'],
-            [['content', 'attrData'], 'string'],
-            [['packageId', 'sorterAt'], 'integer'],
+            [['content'], 'string'],
+            [['packageId', 'sorterAt', 'typeContent'], 'integer'],
             [['title'], 'string', 'max' => 200],
             [['language'], 'string', 'max' => 2],
         ];
@@ -44,10 +44,10 @@ class CmsPackageContent extends \yii\db\ActiveRecord{
 			'id' => 'ID',
 			'title' => 'Title',
 			'content' => 'Content',
-			'attrData' => 'Attr Data',
-			'language' => 'Language',
-			'packageId' => 'Package ID',
-			'sorterAt' => 'Sorter At',
+			'typeContent' => 'Tipo Contenido',
+			'language' => 'Idioma',
+			'packageId' => 'Paquete ID',
+			'sorterAt' => 'Ordenar',
 		];
 	}
 	/*

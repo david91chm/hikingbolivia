@@ -16,6 +16,18 @@ $menuParentsOptions = \yii\helpers\ArrayHelper::map($menuParents, "id", "title")
     <?php $form = ActiveForm::begin(); ?>
 
 	<div class="row">
+		<div class="col-md-12">
+    		<label>Traducciones: </label>
+    		<?php $languages = json_decode($config->translations, true); unset($languages->es);?>
+    		<div class="btn-group language">
+              <?php foreach ($languages as $key=>$lang) { ?>
+              <a href="<?= $key==$model->language?'#': \yii\helpers\Url::to(['language', 'id'=>$model->id, 'lang'=>$key]) ?>" class="btn <?= $key==$model->language?'btn-primary':'btn-outline-primary' ?> <?= $key==$model->isNewRecord?'disabled':'' ?> ">
+              	<img src="<?= Yii::$app->urlMedia->baseUrl."/images/".$lang["icon"] ?>" width="20"> 
+              	<?= $lang["name"] ?>
+              </a>
+    		<?php } ?>
+            </div>
+    	</div>
 		<div class="col-md-5">
 			<?= $form->field($model, 'typeLink')->dropDownList($model->listTypeContent, ['prompt' => '...', 'disabled'=>$model->id==1?true:false]) ?>
 		</div>
@@ -59,16 +71,13 @@ $menuParentsOptions = \yii\helpers\ArrayHelper::map($menuParents, "id", "title")
 			<?= $form->field($model, 'target')->dropDownList($model->listTarget) ?>
 		</div>
 		<div class="col-md-5">
-			<?= $form->field($model, 'menuId')->dropDownList($menuParentsOptions, ['prompt'=>'Menú principal']) ?>
+			<?= $form->field($model, 'menuId')->dropDownList($menuParentsOptions, ['prompt'=>count($menuParentsOptions)>0?null:'Menú principal']) ?>
 		</div>
 		<div class="col-md-2">
 			<label>&nbsp;</label>
 			<?= $form->field($model, 'visible')->checkbox() ?>
 		</div>
 	</div>
-
-    <?= $form->field($model, 'translations')->textarea(['rows' => 1]) ?>
-
     <!--div class="form-group">
         <?= Html::submitButton('Save', ['class' => 'btn btn-success']) ?>
     </div-->
