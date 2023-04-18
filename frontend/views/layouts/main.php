@@ -1,139 +1,160 @@
 <?php
 
-/* @var $this \yii\web\View */
-/* @var $content string */
+/** @var \yii\web\View $this */
+/** @var string $content */
 
-use yii\helpers\Html;
-use yii\helpers\Url;
-use yii\bootstrap4\Nav;
-use yii\bootstrap4\NavBar;
-use yii\bootstrap4\Breadcrumbs;
 use frontend\assets\AppAsset;
 use common\widgets\Alert;
+use yii\helpers\Html;
+use yii\widgets\Breadcrumbs;
+use api\modules\v1\models\CmsMenuApi;
 
 AppAsset::register($this);
+$lang = Yii::$app->language;
+$menu = new CmsMenuApi()    ;
+$homeMenu = $menu->findOne(1);
+$menuItems = $menu->find();
+$menuItems->alias("m");
+$menuItems->select(["id", "m.typeLink", "m.linkUrl", "m.target", "m.menuId", "m.visible", "m.language", "translate_menu(id, '".$lang."', title) AS title"]);
+//$home = CmsMenu::findOne(1);
+$menuItems ->andWhere(['menuId'=>$homeMenu->id, 'visible' => 1, 'language'=>'es']);
 ?>
 <?php $this->beginPage() ?>
 <!DOCTYPE html>
 <html lang="<?= Yii::$app->language ?>">
 <head>
     <meta charset="<?= Yii::$app->charset ?>">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <?php $this->registerCsrfMetaTags() ?>
     <title><?= Html::encode($this->title) ?></title>
     <?php $this->head() ?>
-    <link href="<?= Yii::$app->urlMedia->BaseUrl ?>/fa-icons/css/all.css" rel="stylesheet">
+    <link href="<?= Yii::$app->urlMedia->baseUrl ?>/fa-icons/css/all.min.css" rel="stylesheet">
 </head>
 <body>
 <?php $this->beginBody() ?>
 
-<div class="wrap">
-    <?php
-	$listMenu = \backend\models\CmsCategory::getMenuList();
-	$homeMenu = \backend\models\CmsMenu::findOne(1);
-    ?>
-	<nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
-	<div class="container">
-		<a class="navbar-brand" href="#">Navbar</a>
-		<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault" aria-controls="navbarsExampleDefault" aria-expanded="false" aria-label="Toggle navigation">
-			<span class="navbar-toggler-icon"></span>
-		</button>
-		<div class="collapse navbar-collapse" id="navbarsExampleDefault">
-			<ul class="navbar-nav mr-auto">
-				<li class="nav-item active">
-					<a class="nav-link" href="<?= $homeMenu->url ?>">Home <span class="sr-only">(current)</span></a>
-				</li>
-				<?php
-				foreach($listMenu as $key=>$item){
+<header>
+    <nav id="w0" class="navbar navbar-expand-md navbar-dark fixed-top navbar">
+        <div class="container-fluid">
+        <button type="button" id="sidebarCollapse" class="btn">
+                <i class="fas fa-bars fa-3x text-white"></i> 
+            </button>
+            <!--button type="button" class="navbar-toggler1" data-toggle="collapse" data-target="#w0-collapse" aria-controls="w0-collapse" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button-->
+            <img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/logo-hiking.png" width="120">
+            <!--button type="button" class="navbar-toggler1" ><span class="navbar-toggler-icon"></span></button-->
+            <a class="navbar-brand1 float-right" href="/hikingbolivia">
+            	Language <img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/lang-us.png" width="30">
+            </a>
+            
+            <!--div id="w0-collapse" class="collapse navbar-collapse">
+                <ul id="w1" class="navbar-nav me-auto mb-2 mb-md-0 nav">
+                    <li class="nav-item">
+                    	<a class="nav-link active" href="/hikingbolivia/site/index">Home</a>
+                    </li>
+                	<li class="nav-item">
+                		<a class="nav-link" href="/hikingbolivia/site/login">Login</a>
+                	</li>
+                </ul>
+                <div class="d-flex">
+                	<a class="btn btn-link login text-decoration-none" href="/hikingbolivia/site/login">Login</a>
+            	</div>
+            </div-->
+        </div>
+	</nav>
+</header>
+<div id="sidebar" class="sidenav active">
+  <a class="closebtn">&times;</a>
+  <ul class="navbar-nav nav">
+  <?php
+                foreach($menuItems->all() as $key=>$item){
 					$url = "#";
-					if($item["typeLink"]==1){
-						//$url = Yii::$app->urlFront->createUrl(['/site/page', 'url'=>$item["page_id"]]);
-						$url = $item["page_id"]?\yii\helpers\Url::to(['site/page', 'url'=>$item["page_id"]]):'#';
+					if($item["typeLink"]=='page'){
+						$url = $item["linkUrl"]?\yii\helpers\Url::to(['site/page', 'url'=>$item["linkUrl"]]):'#';
 					}
-					if($item["typeLink"]==2){
-						$url = $item["url"];
+					if($item["typeLink"]=='static'){
+					    $url = $item["linkUrl"]?\yii\helpers\Url::to([$item["linkUrl"]]):'#';
 					}
-					/*array_push($menuItems, [
-						'label' => $item["title"],
-						'url' => $url,
-						'options' => ['class' => 'special'],
-						'linkOptions' => ['target' => $item["openMenu"]]  ,
-						//'template' => '<a href="{url}" target="'.$item["openMenu"].'">+{label}</a>'
-					]);*/ ?>
+					if($item["typeLink"]=='category'){
+					    $url = $item["linkUrl"]?\yii\helpers\Url::to(['site/category', 'url'=>$item["linkUrl"]]):'#';
+					}
+					if($item["typeLink"]=='package'){
+					    $url = $item["linkUrl"]?\yii\helpers\Url::to(['site/package', 'url'=>$item["linkUrl"]]):'#';
+					}
+					if($item["typeLink"]=='link'){
+					    $url = $item["linkUrl"]?$item["linkUrl"]:'#';
+					}
+					/*if($item["typeLink"]==2){
+						$url = $item["linkUrl"];
+					}*/
+					?>
 					<li class="nav-item">
-						<a class="nav-link" href="<?= $url ?>" target="<?= $item["openMenu"] ?>"><?= $item["title"] ?></a>
+						<?php
+						if (count($item->menus)>0) { ?>
+						    <a class="nav-link" href="<?= $url ?>" data-toggle="collapse" data-target="#submenu<?= $item->id ?>"><?= $item["title"] ?></a>
+						    <ul id="submenu<?= $item->id ?>" class="collapse show">
+						    	<?php foreach ($item->menus as $sitem) {
+						    	    $surl = "#";
+						    	    if($sitem["typeLink"]=='page'){
+						    	        $surl = $sitem["linkUrl"]?\yii\helpers\Url::to(['site/page', 'url'=>$sitem["linkUrl"]]):'#';
+						    	    }
+						    	    if($sitem["typeLink"]=='static'){
+						    	        $surl = $sitem["linkUrl"]?\yii\helpers\Url::to([$sitem["linkUrl"]]):'#';
+						    	    }
+						    	    if($sitem["typeLink"]=='category'){
+						    	        $surl = $sitem["linkUrl"]?\yii\helpers\Url::to(['site/category', 'url'=>$sitem["linkUrl"]]):'#';
+						    	    }
+						    	    if($sitem["typeLink"]=='package'){
+						    	        $surl = $sitem["linkUrl"]?\yii\helpers\Url::to(['site/package', 'url'=>$sitem["linkUrl"]]):'#';
+						    	    }
+						    	    if($sitem["typeLink"]=='link'){
+						    	        $surl = $sitem["linkUrl"]?$sitem["linkUrl"]:'#';
+						    	    }
+						    	    ?>
+						    	    <li>
+						    	    	<a class="nav-link" href="<?= $surl ?>" target="<?= $sitem["target"] ?>"><?= $sitem["title"] ?></a>
+						    	    </li>
+						    	<?php } ?>
+						    </ul>
+						<?php }
+						else{ ?>
+						<a class="nav-link" href="<?= $url ?>" target="<?= $item["target"] ?>"><?= $item["title"] ?></a>
+						<?php } ?>
 					</li>
 				<?php }
 				?>
-				<!--li class="nav-item dropdown">
-					<a class="nav-link dropdown-toggle" href="#" id="dropdown01" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Dropdown</a>
-					<div class="dropdown-menu" aria-labelledby="dropdown01">
-						<a class="dropdown-item" href="#">Action</a>
-						<a class="dropdown-item" href="#">Another action</a>
-						<a class="dropdown-item" href="#">Something else here</a>
-					</div>
-				</li-->
-				<?php
-				if (Yii::$app->user->isGuest) { ?>
-					<li class="nav-item">
-						<a class="nav-link" href="<?= Url::to(['/site/signup']) ?>">Reg��strate</a>
-					</li>
-					<li class="nav-item">
-						<a class="nav-link" href="<?= Url::to(['/site/login']) ?>" target="<?= $item["openMenu"] ?>">Iniciar Sesi��n</a>
-					</li>
-					<?php
-				}
-				else {
-					echo '<li>'
-						. Html::beginForm(['/site/logout'], 'post')
-						. Html::submitButton(
-							'Logout (' . Yii::$app->user->identity->username . ')',
-							['class' => 'btn btn-link logout']
-						)
-						. Html::endForm()
-						. '+</li>';
-				}
-				?>
-			</ul>
-			<form class="form-inline my-2 my-lg-0">
-				<input class="form-control mr-sm-2" type="text" placeholder="Search" aria-label="Search" />
-				<button class="btn btn-secondary my-2 my-sm-0" type="submit">Search</button>
-			</form>
-		</div>
-		</div>
-	</nav>
-
-
-    <?= Breadcrumbs::widget([
-		'links' => isset($this->params['breadcrumbs']) ? $this->params['breadcrumbs'] : [],
-	]) ?>
-	<?= Alert::widget() ?>
-	<?= $content ?>
+  	<!--li class="nav-item">
+  		<a href="#">Weather</a>
+  	</li>
+  	<li class="nav-item">
+  		<a href="">Trekking</a>
+  	</li>
+  	<li>
+  		<a href="">Clasic Tour</a>
+  	</li>
+  	<li class="nav-item">
+  		<a href="">About Us</a>
+  	</li-->
+  </ul>
 </div>
 
-<footer class="footer">
-<?php
-?>
-    <div class="container">
-		<div class="row">
-			<div class="col-md-3">
-			</div>
-			<div class="col-md-3">
-			</div>
-			<div class="col-md-3">
-			</div>
-			<div class="col-md-3">
-				
-			</div>
-		</div>
-        <p class="pull-left">&copy; <?= Html::encode(Yii::$app->name) ?> <?= date('Y') ?></p>
+<main role="main" class="flex-shrink-0">
+    <div class="container-fluid p-0">
+        <?= Breadcrumbs::widget([
+            'links' => isset($this->params['breadcrumbs']) ? $this->params['breadcrumbs'] : [],
+        ]) ?>
+        <?= Alert::widget() ?>
+        <?= $content ?>
+    </div>
+</main>
 
-        <p class="pull-right"><?= Yii::powered() ?></p>
+<footer class="footer mt-auto py-3 text-muted">
+    <div class="container">
+        <p class="float-start">&copy; <?= Html::encode(Yii::$app->name) ?> <?= date('Y') ?></p>
+        <p class="float-end"><?= Yii::powered() ?></p>
     </div>
 </footer>
 
 <?php $this->endBody() ?>
 </body>
 </html>
-<?php $this->endPage() ?>
+<?php $this->endPage();

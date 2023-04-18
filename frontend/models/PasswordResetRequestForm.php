@@ -1,4 +1,5 @@
 <?php
+
 namespace frontend\models;
 
 use Yii;
@@ -25,7 +26,7 @@ class PasswordResetRequestForm extends Model
             ['email', 'exist',
                 'targetClass' => '\common\models\User',
                 'filter' => ['status' => User::STATUS_ACTIVE],
-                'message' => 'No hay usuario con esta dirección de correo electrónico.'
+                'message' => 'There is no user with this email address.'
             ],
         ];
     }
@@ -53,18 +54,8 @@ class PasswordResetRequestForm extends Model
                 return false;
             }
         }
-        $content = Yii::$app->controller->renderPartial('@common/mail/passwordResetToken-html', ['user'=>$user]);
-        $send = Yii::$app->mailer->compose()
-        ->setFrom(['soporte@megapp10.com'=>'Soporte MegApp'])
-        ->setTo($user->email)
-        ->setSubject('Restablecer contraseña para MegApp')
-        //->setTextBody('Plain text content. YII2 Application')
-        ->setHtmlBody($content)
-        //->setHtmlBody('<b>HTML content <i>Ram Pukar</i></b>')
-        ->send();
 
-        return $send;
-        /*Yii::$app
+        return Yii::$app
             ->mailer
             ->compose(
                 ['html' => 'passwordResetToken-html', 'text' => 'passwordResetToken-text'],
@@ -73,6 +64,6 @@ class PasswordResetRequestForm extends Model
             ->setFrom([Yii::$app->params['supportEmail'] => Yii::$app->name . ' robot'])
             ->setTo($this->email)
             ->setSubject('Password reset for ' . Yii::$app->name)
-            ->send()*/;
+            ->send();
     }
 }

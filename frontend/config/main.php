@@ -11,12 +11,13 @@ return [
     'basePath' => dirname(__DIR__),
     'bootstrap' => ['log'],
     'controllerNamespace' => 'frontend\controllers',
-	'homeUrl'=>'/Mega-App',
+	'homeUrl'=>'/hikingbolivia',
     'language'=>'es',
+    //'layout' => 'main-web',
     'components' => [
         'request' => [
             'csrfParam' => '_csrf-frontend',
-			'baseUrl'=>'/Mega-App',
+			'baseUrl'=>'/hikingbolivia',
         ],
         'user' => [
             'identityClass' => 'common\models\User',
@@ -49,8 +50,11 @@ return [
 			//'suffix' => '.html',
             'rules' => [
 				//'/<url>' => 'site/page',
-                '/<name>' => 'site/business',
-				//'<controller:\w+>/<action:\w+>/<url:\w+>' => 'site/page',
+                //'/<name>' => 'site/business',
+                'page/<url:[\w-]+>' => 'site/page',
+                'category/<url:[\w-]+>' => 'site/category',
+                'package/<url:[\w-]+>' => 'site/package',
+				'<controller:\w+>/<action:\w+>/<url:\w+>' => 'site/page',
 				'<controller:\w+>/<id:\d+>'=>'<controller>/view',
 				'<controller:\w+>/<action:\w+>/<id:\d+>'=>'<controller>/<action>',
 				'<controller:\w+>/<action:\w+>'=>'<controller>/<action>',
@@ -59,3 +63,15 @@ return [
     ],
     'params' => $params,
 ];
+/*
+ class UrlManager extends \yii\web\UrlManager {
+
+    public function createUrl($params) {
+        if (empty($params['lang'])) {
+            $params['lang'] = 'en';
+        }
+
+        return parent::createUrl($params);
+    }
+}
+ * */

@@ -1,6 +1,5 @@
 <?php
 
-
 namespace frontend\models;
 
 use Yii;
@@ -27,7 +26,7 @@ class ResendVerificationEmailForm extends Model
             ['email', 'exist',
                 'targetClass' => '\common\models\User',
                 'filter' => ['status' => User::STATUS_INACTIVE],
-                'message' => 'No hay ningún usuario con esta dirección de correo electrónico.'
+                'message' => 'There is no user with this email address.'
             ],
         ];
     }
@@ -56,7 +55,7 @@ class ResendVerificationEmailForm extends Model
             )
             ->setFrom([Yii::$app->params['supportEmail'] => Yii::$app->name . ' robot'])
             ->setTo($this->email)
-            ->setSubject('Registro de cuenta en ' . Yii::$app->name)
+            ->setSubject('Account registration at ' . Yii::$app->name)
             ->send();
     }
 }
