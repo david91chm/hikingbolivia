@@ -26,7 +26,7 @@ $menuItems ->andWhere(['menuId'=>$homeMenu->id, 'visible' => 1, 'language'=>'es'
     <meta charset="<?= Yii::$app->charset ?>">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <?php $this->registerCsrfMetaTags() ?>
-    <title><?= Html::encode($this->title) ?></title>
+    <title>Hiking Bolivia - <?= Html::encode($this->title) ?></title>
     <?php $this->head() ?>
     <link href="<?= Yii::$app->urlMedia->baseUrl ?>/fa-icons/css/all.min.css" rel="stylesheet">
 </head>
@@ -91,7 +91,7 @@ $menuItems ->andWhere(['menuId'=>$homeMenu->id, 'visible' => 1, 'language'=>'es'
 						<?php
 						if (count($item->menus)>0) { ?>
 						    <a class="nav-link" href="<?= $url ?>" data-toggle="collapse" data-target="#submenu<?= $item->id ?>"><?= $item["title"] ?></a>
-						    <ul id="submenu<?= $item->id ?>" class="collapse show">
+						    <ul id="submenu<?= $item->id ?>" class="submenu collapse show">
 						    	<?php foreach ($item->menus as $sitem) {
 						    	    $surl = "#";
 						    	    if($sitem["typeLink"]=='page'){
