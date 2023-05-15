@@ -64,7 +64,10 @@ class CmsCategory extends \yii\db\ActiveRecord{
 	* @return \yii\db\ActiveQuery
 	*/
 	public function getPackages(){
-		return $this->hasMany(CmsPackage::className(), ['categoryId' => 'id']);
+		return $this->hasMany(CmsPackage::className(), ['categoryId' => 'id'])->from('category_packages');
+	}
+	public function getCategory(){
+	    return $this->hasOne(CmsCategory::className(), ['id' => 'categoryId']);
 	}
 	/*
 	* Sorted Items CmsCategory

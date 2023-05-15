@@ -30,6 +30,7 @@ class SiteController extends Controller
     //public $layout = "main-web";
     public function behaviors()
     {
+        Yii::$app->language = Yii::$app->request->get("lang", "es");
         return [
             'access' => [
                 'class' => AccessControl::class,
@@ -88,7 +89,17 @@ class SiteController extends Controller
     }
     public function actionCategory($url){
         $category = CmsCategoryApi::findOne(['url'=>$url, 'visible'=>1]);
-        return $this->render('category', ['model'=>$category]);
+        if(Yii::$app->language=="es"){
+        }
+        else{
+        }
+        $sqlc = "SELECT * FROM `cms_category` WHERE `url` = :url AND visible = 1 AND language = :lang";
+        $model = Yii::$app->db->createCommand($sqlc, [':url'=>$url, ':lang'=>Yii::$app->language])->queryOne();
+        $model = (object) $model;
+        
+        $sqlp = "SELECT * FROM `category_packages` WHERE `categoryId`=:catId AND language = :lang";
+        $packages = Yii::$app->db->createCommand($sqlp, [':catId'=>Yii::$app->language=="es"?$model->id:$model->categoryId, ':lang'=>Yii::$app->language])->queryAll();
+        return $this->render('category', ['model'=>$category, 'category1'=>$model, 'packages' => $packages]);
     }
     public function actionPackage($url){
         $package = CmsPackageApi::findOne(['url'=>$url, 'publish'=>1]);

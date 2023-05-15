@@ -173,8 +173,9 @@ class CmsCategoryController extends Controller
 	        $model->language = $lang;
 	        $model->save();
 	    }
-	    
+	    $model->url = $model->category->url;
 	    if ($model->load(Yii::$app->request->post())) {
+	        $model->url = $model->category->url;
 	        if($model->save()){
 	            return $model->id;
 	        }

@@ -2,7 +2,10 @@
 	font-family: Montserrat-Regular;
 	src: url("/hikingbolivia/media/fonts/Montserrat/Montserrat-Regular.ttf");
 }
-
+body{
+	background-color: #333;
+	color: #fff;
+}
 .container-fluid{
 	padding-right: 0px;
 	padding-left: 0px;
@@ -30,6 +33,7 @@
 				border-bottom: 2px solid #fff;
 				color: #fff;
 				font-family: Montserrat-Regular;
+				text-transform: uppercase;
 			}
 			a.nav-link:hover {
 				color: #e00616;
@@ -73,8 +77,28 @@ a[data-toggle="collapse"] {
   margin-left: 50px;
 }
 
-
-
+.site-section-cover{
+	.container{
+		height: 100%;
+		>div{
+			height: 100%;
+			display: table;
+			>div{
+				height: 100%;
+				display: table-cell;
+				vertical-align: bottom;
+				h1{
+					color: #fff;
+				}
+			}
+		}
+	}
+}
+main {
+	.myContent{
+		padding-top: 7rem !important;
+	}
+}
 @media screen and (max-height: 450px) {
   .sidenav {padding-top: 15px;}
   .sidenav a {font-size: 18px;}
