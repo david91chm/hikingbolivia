@@ -1,4 +1,6 @@
 <?php
+use yii\helpers\Url;
+
 /** @var yii\web\View $this */
 /** @var backend\models\CmsCategory $model */
 $this->title = $model->title;
@@ -22,7 +24,7 @@ foreach ($packages as $item) {
         <p><?= $item->description ?></p>
       </div>
     </div>
-	<a href="#" class="btn btn-danger float-right">Ver mas</a>
+	<a href="<?= Url::to(['site/package', 'url'=>$item->url]) ?>" class="btn btn-danger float-right">Ver mas</a>
   </div>
 </div>
 </div>

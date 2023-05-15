@@ -103,7 +103,22 @@ class SiteController extends Controller
     }
     public function actionPackage($url){
         $package = CmsPackageApi::findOne(['url'=>$url, 'publish'=>1]);
-        return $this->render('package', ['model'=>$package]);
+        $sql = "SELECT * FROM `cms_package_gallery` WHERE `packageId`= :id";
+        $galleryList = Yii::$app->db->createCommand($sql, [":id"=>$package->id])->queryAll(\PDO::FETCH_OBJ);
+        $days = \backend\models\CmsPackageContent::find()->andWhere(['typeContent'=>0, 'packageId'=>$package->id])->all();
+        $indications = \backend\models\CmsPackageContent::find()->andWhere(['typeContent'=>1, 'packageId'=>$package->id])->all();
+        $aditionals = \backend\models\CmsPackageContent::find()->andWhere(['typeContent'=>2, 'packageId'=>$package->id])->all();
+        $sql = "SELECT * FROM `cms_package` WHERE `categoryId`=$package->categoryId AND language='$package->language' AND id!=$package->id LIMIT 5";
+        $others = \Yii::$app->db->createCommand($sql)->queryAll(\PDO::FETCH_OBJ);
+        
+        return $this->render('package', [
+            'model'=>$package,
+            'galleryList' => $galleryList,
+            'days'=>$days,
+            'indications' => $indications,
+            'aditionals' => $aditionals,
+            'others' => $others
+        ]);
     }
 
     /**

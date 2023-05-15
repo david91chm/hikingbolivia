@@ -138,7 +138,7 @@ $menuItems ->andWhere(['menuId'=>$homeMenu->id, 'visible' => 1, 'language'=>'es'
 </div>
 
 <main role="main" class="flex-shrink-0">
-    <div class="container-fluid">
+    <div class="container-fluid111">
         <?= Breadcrumbs::widget([
             'links' => isset($this->params['breadcrumbs']) ? $this->params['breadcrumbs'] : [],
         ]) ?>
@@ -147,11 +147,47 @@ $menuItems ->andWhere(['menuId'=>$homeMenu->id, 'visible' => 1, 'language'=>'es'
     </div>
 </main>
 
-<footer class="footer mt-auto py-3 text-muted">
+<style>
+footer{
+	background:#ff0000;
+	padding-top:50px;
+	padding-bottom:50px;
+}
+.my-aut{
+	margin-top: auto;
+    margin-bottom: auto;
+}
+.social-btns a{
+	color:#000000;
+	font-size:20px;
+}
+.icon{
+	font-size:50px;
+}
+
+</style>
+<footer class="">
     <div class="container">
-        <p class="float-start">&copy; <?= Html::encode(Yii::$app->name) ?> <?= date('Y') ?></p>
-        <p class="float-end"><?= Yii::powered() ?></p>
+        
+			<div class="row justify-content-center">
+				<div class="col-3 my-aut text-center">
+				  <div class="social-btns text-center">
+				   <a type="button" class=" btn-lg"><i class="icon fab fa-instagram "></i></a>
+				   <a type="button" class=" btn-lg"><i class="icon fab fa-facebook-f"></i></a>
+				   <a type="button" class=" btn-lg"><i class="icon fab fa-whatsapp"></i></a>
+				  </div>
+				</div>
+				<div class="col-3 my-aut text-center">
+				  <img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/icon.png" width="120">
+				</div>
+				<div class="col-3 my-aut text-center">
+				  <img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/icon-2.png" width="120">
+				</div>
+			
+			</div>
+        
     </div>
+
 </footer>
 
 <?php $this->endBody() ?>
