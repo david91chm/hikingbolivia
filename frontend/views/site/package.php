@@ -4,6 +4,7 @@
 use yii\helpers\Url;
 
 $this->title = $model->title;
+$this->registerJsFile(Yii::$app->request->BaseUrl."/js/aos.js",['depends' => [\yii\web\JqueryAsset::className()]]);
 $this->registerJsFile(Yii::$app->request->BaseUrl."/js/owl.carousel.min.js",['depends' => [\yii\web\JqueryAsset::className()]]);
 $this->registerJsFile(Yii::$app->request->BaseUrl."/js/home.js",['depends' => [\yii\web\JqueryAsset::className()]]);
 $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.carousel.min.css",['depends' => [\yii\web\JqueryAsset::className()]]);
@@ -11,17 +12,18 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
 ?>
 <div class="container pt-7">
     <div class="row">
-    	<div class="col-12 col-md-6">
-    		<h1><?= $this->title ?></h1>
+    	<div class="col-12 col-md-4">
+    		<h1 class="ft-1-3"><?= $this->title ?></h1>
     		<p><?= $model->description ?></p>
     		<div class="row text-center">
     			<div class="col-md-4">
                     <div id="TT_FCdgbxtBdKrapFsK7AV1EEkk1WnK1pplLtkdEcy5q1j" class="text-center">El tiempo - Tutiempo.net</div>
                     <script type="text/javascript" src="https://www.tutiempo.net/s-widget/l_FCdgbxtBdKrapFsK7AV1EEkk1WnK1pplLtkdEcy5q1j"></script>
+                    
                 </div>
                 <div class="col-md-4 text-center">
                 	<i class="far fa-light fa-clock fa-3x text-danger"></i><br>
-                	Duración 2 dias
+                	Duración <?= $model->ndays ?> dias
                 </div>
                 <div class="col-md-4 text-center">
                 	<i class="fas fa-sharp fa-regular fa-3x fa-stopwatch text-danger"></i><br>
@@ -29,17 +31,17 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
                 </div>
                 <div class="col-md-12">
                 	<hr>
-                	<label class="text-center d-block mb-0">Compartir</label>
+                	<label class="text-center font-weight-bold d-block mb-0">Compartir</label>
                     <div class="links_rrss text-center">
-                        <a target="_blank" href="https://www.facebook.com/sharer.php?u=https://hikingbolivia.megapp10.com/package/piramide-blanca-5230-m-17159-ft-escalada-2-dias"><i class="fab fa-facebook-f"></i></a>
-                        <a target="_blank" href="https://api.whatsapp.com/send?text=https://hikingbolivia.megapp10.com/package/piramide-blanca-5230-m-17159-ft-escalada-2-dias"><i class="fab fa-whatsapp"></i></a>
-                        <a target="_blank" href="https://twitter.com/intent/tweet?url=https://hikingbolivia.megapp10.com/package/piramide-blanca-5230-m-17159-ft-escalada-2-dias"><i class="fab fa-twitter"></i></a>
-                        <a target="_blank" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https://hikingbolivia.megapp10.com/package/piramide-blanca-5230-m-17159-ft-escalada-2-dias"><i class="fab fa-linkedin-in"></i></a>
+                        <a target="_blank" href="https://www.facebook.com/sharer.php?u=<?= Yii::$app->urlManager->createAbsoluteUrl(['site/package', 'url'=>$model->url]) ?>"><i class="fab fa-facebook-f"></i></a>
+                        <a target="_blank" href="https://api.whatsapp.com/send?text=<?= Yii::$app->urlManager->createAbsoluteUrl(['site/package', 'url'=>$model->url]) ?>"><i class="fab fa-whatsapp"></i></a>
+                        <a target="_blank" href="https://twitter.com/intent/tweet?url=<?= Yii::$app->urlManager->createAbsoluteUrl(['site/package', 'url'=>$model->url]) ?>"><i class="fab fa-twitter"></i></a>
+                        <a target="_blank" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=<?= Yii::$app->urlManager->createAbsoluteUrl(['site/package', 'url'=>$model->url]) ?>"><i class="fab fa-linkedin-in"></i></a>
                     </div>
                 </div>
     		</div>
     	</div>
-    	<div class="col-12 col-md-6">
+    	<div class="col-12 col-md-8">
     		<div class="owl-carousel slide-one-item">
     			<?php foreach ($galleryList as $gItem) { ?>
               <div class="site-section-cover overlay img-bg-section-pkg rounded" style="background-image: url('<?= Yii::$app->urlMedia->baseUrl."/uploads/s/".$gItem->fileName ?>'); " >
@@ -59,16 +61,29 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
     </div>
     	</div>
     </div>
+    <hr>
     <div class="row">
     	<div class="col-md-8">
     	<div class="row d-flex">
     		<?php foreach ($days as $item) { ?>
             <div class="col-12 col-md-12 mt-1">
               <div class="card bg-transparent">
-                  <div class="card-header">
-                      <?= $item->title ?>
+                  <div class="card-header p-2" style="background-color: rgba(0,0,0,.3)">
+                      <span class="text-danger font-weight-bold"><?= $item->title ?></span>
                   </div>
-                <div class="card-body">
+                <div class="card-body text-justify p-2">
+                  <?= $item->content ?>
+                </div>
+              </div>
+            </div>
+            <?php } ?>
+            <?php foreach ($indications as $item) { ?>
+            <div class="col-12 col-md-6 mt-1">
+              <div class="card bg-transparent">
+                  <div class="card-header p-1" style="background-color: rgba(0,0,0,.3)">
+                      <span class="text-danger font-weight-bold"><?= $item->title ?></span>
+                  </div>
+                <div class="card-body text-justify p-1">
                   <?= $item->content ?>
                 </div>
               </div>
@@ -130,7 +145,7 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
           </div>
           <div class="flex-grow-1 ms-3">
             <h5><?= $item->title ?></h5>
-            <p><?= $item->description ?> <a href="<?= Url::to(['site/package', ''=>$item->url]) ?>" class="btn btn-danger btn-sm" style="float: right;">Ver más</a></p>
+            <p><?= $item->description ?> <a href="<?= Url::to(['site/package', 'url'=>$item->url]) ?>" class="btn btn-danger btn-sm" style="float: right;">Ver más</a></p>
           </div>
         </div>
        	<?php } ?>

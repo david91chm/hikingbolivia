@@ -1,5 +1,7 @@
 <?php
 
+use yii\helpers\Url;
+
 /** @var yii\web\View $this */
 
 $this->title = 'Inicio';
@@ -35,100 +37,63 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
 	</div>
   </div>
 </div>
-<style>
-.servicios{
-	margin-top:15em;	
-	margin-bottom:10em;	
-}
-.caja2{
-	padding-top:5em;
-}
 
-.div1 {
-  position: relative;
-}
+<section class="container">
 
-.div1 .div2 {
-  position: absolute;  
-  top: 0;  
-  left: 0;
-  opacity: 0;
-  transition: .5s;
+<div class="row">
 
-}
-
-.div1:hover .div2 {
-  opacity: 1;
-}
-
-</style>
-<div class="container servicios">
-  <div class="row justify-content-center">
-    <div class="col-3 imagen">
-		<div class="div1">
-		  <div class="images">
-			<img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/img1.png" width="80%">
-		  </div>
-		  <div class="div2">
-			<img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/img1.png" width="80%">
-		  </div>
-		</div>
+<?php
+foreach ($trekkingList as $item) { ?>
+    <div class="col-12 col-md-6">
+    <div class="card mt-3 box-card-item" style="width: ;">
+  <div class="card-body">
+    <div class="media">
+    	
+      <img src="<?= $item->getImgBanner($item->id) ?>" class="align-self-center mr-3" alt="..." width="150">
+      <div class="media-body">
+        <h5 class="mt-0"><?= $item->title ?></h5>
+        <p><?= $item->description ?></p>
+      </div>
     </div>
-    <div class="col-3">
-		<div class="div1">
-		  <div class="images">
-			<img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/img3.png" width="80%">
-		  </div>
-		  <div class="div2">
-			<img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/img3-2.png" width="80%">
-		  </div>
-		</div>
-    </div>
-	<div class="col-3">
-		<div class="div1">
-		  <div class="images">
-			<img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/img2.png" width="80%">
-		  </div>
-		  <div class="div2">
-			<img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/img2.png" width="80%">
-		  </div>
-		</div>
-    </div>
-  </div>
-  <div class="row justify-content-center caja2">
-    <div class="col-3">
-		<center>
-		<div class="div1">
-		  <div class="images">
-			<img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/img4.png" width="80%">
-		  </div>
-		  <div class="div2">
-			<img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/img4.png" width="80%">
-		  </div>
-		</div>
-		</center>
-    </div>
-    <div class="col-3">
-		<center>
-		<div class="div1">
-		  <div class="images">
-			<img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/img5.png" width="80%">
-		  </div>
-		  <div class="div2">
-			<img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/img5.png" width="80%">
-		  </div>
-		</div>
-		</center>
-    </div>
+	<a href="<?= Url::to(['site/package', 'url'=>$item->url]) ?>" class="btn btn-danger float-right">Ver mas</a>
   </div>
 </div>
+</div>
+<?php }
+?>
+</div>
+
+</section>
+
+<section class="container" id="classic-tour">
+<div class="row">
+<div class="col-12">
+	<h2 class="pt-3 text-center">Giras clásicas</h2>
+</div>
+<?php
+foreach ($categoryList as $item) { ?>
+    <div class="col-6 col-md-4">
+    	    <div class="card mt-4 box-item-cat" style="width: ;">
+  <div class="card-body">
+  <div class="boxImage p-4 text-center" style="background-image: url('<?= $item->getImgBanner() ?>')">
+    <h3 class="mt-0"><?= $item->title ?></h3>
+    <p><?= $item->description ?></p>
+	<!--a href="<?= Url::to(['site/package', 'url'=>$item->url]) ?>" class="btn btn-danger float-right">Ver mas</a-->
+	</div>
+  </div>
+</div>
+    </div>
+<?php } ?>
+</div>
+</section>
+
 <div class="container">
 	<div class="row">
-		<div class="col-md-12 pt-3">
+		<div class="col-md-12 pt-3 text-center">
 		<hr style="border-top: 1px solid #4f4f4f">
-			<?xml version="1.0" encoding="utf-8"?>
+		<h2>Montañas en Bolivia</h2> 
 <!-- Generator: Adobe Illustrator 25.2.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg class="pb-3" width="80%" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+<svg class="pb-3" width="360" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
 	 viewBox="0 0 1000 1132" style="enable-background:new 0 0 1000 1132;" xml:space="preserve">
 <style type="text/css">
 	.st0{fill:none;stroke:#FF0000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
@@ -187,7 +152,7 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
 	l0.7-0.7l0.4-1.2l-1.7-9.4l-0.2-3.6l0.5-4.1v-0.9l-0.3-0.7l-0.9-0.6l-1.7-0.8l-1.2-0.9l-0.7-0.9l-0.4-1v-0.8l-0.5-3.1l0.2-0.8
 	l0.7-0.6l0.9-0.2l0.3,0.1l0.4,1l0.6,0.5l1,0.1l1.3,0.7l0.5,0.1l2.4-0.1l1.1,0.3l0.6,0.6l0.6,1.3l0.9,0.6l0.9-0.2l2.3-1.1l0.9-0.2
 	l1.1,0.5l6.2,2.1l1.9,0.8l1.2,0.2L354.6,739.5L354.6,739.5z"/>
-<path id="BOL1293" class="st0" d="M661.4,320.8l-0.1,0.1l-43.7,25.4l-72.3,41.9l-45.7,26.4l-28.2,8.3l-3.9,1.8l1.9,8l0.1,9.8
+<path id="BOL1293" class="st1" d="M661.4,320.8l-0.1,0.1l-43.7,25.4l-72.3,41.9l-45.7,26.4l-28.2,8.3l-3.9,1.8l1.9,8l0.1,9.8
 	l0.4,4.4l-0.1,2.4l-0.3,1.6l-0.5,1.2l-0.4,2.1l0.9,4l0.6,1.4l2.6,4.1l3,8.5l8.6,13.4l0.8,0.8l0.8,0.6l2,0.7l1.1,0.7l1,1.4l0.5,1.1
 	l0.4,4.1l0.6,1.2l3.8,4l0.9,0.6l0.9,0.2h1l0.8,0.5l2.5,2.1l0.9,0.5l2.6,1.2l0.6,0.4l0.7,0.7l0.9,1.1l1,2.1l1.7,2.2l0.4,0.8l0.2,0.9
 	l0.1,2.1l0.2,1.3l0.4,1.6l0.8,1.1l2.1,2.4l0.8,0.6l1,0.4l2.9,0.8l1.6,0.7l-0.2,0.3h-1.7l-107.7-5.7h-1l-1.2-0.6l-8,1.7l-31.2,3.8
@@ -231,7 +196,7 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
 	l0.8,0.2l1.9,2.3l0.8,0.3l0.7-0.2l0.5,0.1l0.2,1.2v5.7l0.3,1.4l0.8,1.2l1.7,1.3l3.7,4l1.1,0.6l0.1,0.3l1.2,2l0.5,0.3l1.8,0.9
 	l1.4,0.9l4,3.9l0.8,0.6l1.6,0.9l0.6,0.6l0.3,0.6l1.7,5.6l1,0.9l1.8,0.3l1.6-0.4l1.7-0.5l1.6-0.3l1.6,0.6l1.6-0.9l1.8-0.7l2.1-0.5
 	l5.8-0.5L661.4,320.8L661.4,320.8z"/>
-<path id="BOL1936" class="st0" d="M58.6,550.7l-1.6-0.9l-2.3,0.7l-2.7-0.8l-0.9-0.1l-0.9,0.3l-1.5,1.3l-1,0.4h-1.3l0.7-1.2l0.2-1.2
+<path id="BOL1936" class="st1" d="M58.6,550.7l-1.6-0.9l-2.3,0.7l-2.7-0.8l-0.9-0.1l-0.9,0.3l-1.5,1.3l-1,0.4h-1.3l0.7-1.2l0.2-1.2
 	l-1-0.6l-1.8-0.2l0.3-0.6l2.3-1.5l0.9-1.1l0.2-1.1l0.1-1l0.5-0.9l-0.5-1.1l-3.2-2.5l-1-1.5l1.6-0.7l0.1,0.2l1.9,1.5l2.8,1.2l3.7,2.1
 	l1.7,1.6l0.8,1.9l0.6,1.1l1.4,0.7l3,0.8l5.2,4.5l1.2,0.7l0.3,0.3l-0.5,0.6l-0.8,0.6l-1,0.3l-1-0.1l-0.5-0.2l-0.2-0.4l-3.1-2.9
 	l-1.7-1.2l-0.8,0.4L58.6,550.7L58.6,550.7z M225,226.4l-0.6,1.5l-0.2,1.6l0.1,5.2l0.1,1l0.7,1.3l-0.1,1.4l-1,1.7l-2.2,3l1.3,3.6

@@ -1,34 +1,31 @@
 <?php
-use yii\helpers\Url;
+use yii\widgets\Pjax;
+use yii\widgets\ListView;
 
 /** @var yii\web\View $this */
 /** @var backend\models\CmsCategory $model */
 $this->title = $model->title;
+$this->registerJsFile(Yii::$app->request->BaseUrl."/js/aos.js",['depends' => [\yii\web\JqueryAsset::className()]]);
 ?>
 <div class="myContent">
 <h1><?= $model->title ?></h1>
 <pre><?php //print_r($packages) ?></pre>
 <div class="row">
-
-<?php
-foreach ($packages as $item) {
-    $item = (object) $item; ?>
-    <div class="col-6">
-    <div class="card mt-2 bg-transparent" style="width: ;">
-  <div class="card-body">
-    <div class="media">
-    	
-      <img src="<?= Yii::$app->urlMedia->baseUrl."/uploads/s/".$item->banner ?>" class="align-self-center mr-3" alt="..." width="150">
-      <div class="media-body">
-        <h5 class="mt-0"><?= $item->title ?></h5>
-        <p><?= $item->description ?></p>
-      </div>
-    </div>
-	<a href="<?= Url::to(['site/package', 'url'=>$item->url]) ?>" class="btn btn-danger float-right">Ver mas</a>
-  </div>
-</div>
-</div>
-<?php }
-?>
+<?php Pjax::begin(['id' => 'producto-grid']); ?>
+				
+		<?= ListView::widget([
+				'id'=>'portfolio-grid',
+				'options'=>['class'=>'list-view row thumbnails'],
+				'layout'=>'{items} <div class="col-md-12">{pager}</div>',
+		    'dataProvider' => $providerPackages,
+				'itemOptions' => ['class' => 'col-12 col-md-6'],
+				/*'itemView' => function ($model, $key, $index, $widget) {
+					return Yii::$app->controller->renderPartial('_itemView', ['prod'=>$model]);
+				},*/
+				'itemView'=> function($model) {
+					return $this->render('category-view', ['item'=>$model]);
+				},
+			]) ?>
+		<?php Pjax::end(); ?>
 </div>
 </div>

@@ -18,6 +18,10 @@ use frontend\models\ContactForm;
 use api\modules\v1\models\CmsPageApi;
 use api\modules\v1\models\CmsCategoryApi;
 use api\modules\v1\models\CmsPackageApi;
+use backend\models\CmsPackage;
+use yii\data\ActiveDataProvider;
+use backend\models\CmsCategory;
+use backend\models\search\CmsPackageSearch;
 
 /**
  * Site controller
@@ -78,9 +82,36 @@ class SiteController extends Controller
      *
      * @return mixed
      */
-    public function actionIndex()
-    {
-        return $this->render('index');
+    public function actionIndex(){
+        $queryPkg = CmsPackage::find();
+        $trekkingList = new ActiveDataProvider([
+            'query' => $queryPkg,
+            'pagination' => [
+                'pageSize' => 4,
+            ],
+        ]);
+        $queryPkg->andWhere('packageId IS NULL');
+        $queryPkg->andFilterWhere([
+            'publish' => 1,
+            'categoryId' => 1
+        ]);
+        
+        $queryCtg = CmsCategory::find();
+        $categoryList = new ActiveDataProvider([
+            'query' => $queryCtg,
+            'pagination' => [
+                //'pageSize' => 4,
+            ],
+        ]);
+        $queryCtg->andWhere('categoryId IS NULL');
+        $queryCtg->andFilterWhere([
+            'visible' => 1,
+        ]);
+        
+        return $this->render('index',[
+            'trekkingList' => $trekkingList->getModels(),
+            'categoryList' => $categoryList->getModels()
+        ]);
     }
     
     public function actionPage($url){
@@ -97,9 +128,14 @@ class SiteController extends Controller
         $model = Yii::$app->db->createCommand($sqlc, [':url'=>$url, ':lang'=>Yii::$app->language])->queryOne();
         $model = (object) $model;
         
+        $searchModel = new CmsPackageSearch();
+        $providerPackages = $searchModel->search(Yii::$app->request->queryParams);
+        $providerPackages->pagination->pageSize = 8;
+        $providerPackages->query->andWhere('packageId IS NULL');
+        
         $sqlp = "SELECT * FROM `category_packages` WHERE `categoryId`=:catId AND language = :lang";
         $packages = Yii::$app->db->createCommand($sqlp, [':catId'=>Yii::$app->language=="es"?$model->id:$model->categoryId, ':lang'=>Yii::$app->language])->queryAll();
-        return $this->render('category', ['model'=>$category, 'category1'=>$model, 'packages' => $packages]);
+        return $this->render('category', ['model'=>$category, 'category1'=>$model, 'packages' => $packages, 'providerPackages'=>$providerPackages]);
     }
     public function actionPackage($url){
         $package = CmsPackageApi::findOne(['url'=>$url, 'publish'=>1]);

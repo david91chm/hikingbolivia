@@ -131,6 +131,15 @@ class CmsPackage extends \yii\db\ActiveRecord{
 	public function getGalleries(){
 	    return $this->hasMany(CmsPackageGallery::className(), ['packageId' => 'id']);
 	}
+	
+	public function getImgBanner($id, $size = "m") {
+	    $sql = "SELECT `bannerPackage`(:idpkg)";
+	    $img = Yii::$app->db->createCommand($sql, [':idpkg'=>$id])->queryScalar();
+	    if($img){
+	        return Yii::$app->urlMedia->baseUrl."/uploads/".$size."/".$img;
+	    }
+	    return Yii::$app->urlMedia->baseUrl."/images/blank-img.jpg";
+	}
 	/*
 	* Sorted Items CmsPackage
 	*/

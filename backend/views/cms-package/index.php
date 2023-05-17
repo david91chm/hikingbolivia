@@ -45,7 +45,7 @@ $this->params['breadcrumbs'][] = $this->title;
 			//'description:ntext',
 			//'keywords:ntext',
 			//'robots',
-			//'language',
+			'language',
 		    [
 		        'attribute'=>'categoryId',
 		        'value' => function($model) {

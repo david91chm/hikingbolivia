@@ -8,6 +8,7 @@ use common\widgets\Alert;
 use yii\helpers\Html;
 use yii\widgets\Breadcrumbs;
 use api\modules\v1\models\CmsMenuApi;
+use yii\helpers\Url;
 
 AppAsset::register($this);
 $lang = Yii::$app->language;
@@ -15,9 +16,10 @@ $menu = new CmsMenuApi()    ;
 $homeMenu = $menu->findOne(1);
 $menuItems = $menu->find();
 $menuItems->alias("m");
-$menuItems->select(["id", "m.typeLink", "m.linkUrl", "m.target", "m.menuId", "m.visible", "m.language", "translate_menu(id, '".$lang."', title) AS title"]);
+$menuItems->select(["id", "m.typeLink", "m.linkUrl", "m.target", "m.menuId", "m.visible", "icon", "m.language", "translate_menu(id, '".$lang."', title) AS title"]);
 //$home = CmsMenu::findOne(1);
 $menuItems ->andWhere(['menuId'=>$homeMenu->id, 'visible' => 1, 'language'=>'es']);
+$menuItems->orderBy(['sorterAt'=>SORT_ASC])
 ?>
 <?php $this->beginPage() ?>
 <!DOCTYPE html>
@@ -40,9 +42,11 @@ $menuItems ->andWhere(['menuId'=>$homeMenu->id, 'visible' => 1, 'language'=>'es'
                 <i class="fas fa-bars fa-3x text-white"></i> 
             </button>
             <!--button type="button" class="navbar-toggler1" data-toggle="collapse" data-target="#w0-collapse" aria-controls="w0-collapse" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button-->
-            <img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/logo-hiking.png" width="120">
+            <a class="navbar-brand1 float-right" href="<?= Url::home() ?>">
+            	<img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/logo-hiking.png" width="120">
+            </a>
             <!--button type="button" class="navbar-toggler1" ><span class="navbar-toggler-icon"></span></button-->
-            <a class="navbar-brand1 float-right" href="/hikingbolivia">
+            <a class="navbar-brand1 float-right" href="/">
             	Language <img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/lang-us.png" width="30">
             </a>
             
@@ -89,7 +93,7 @@ $menuItems ->andWhere(['menuId'=>$homeMenu->id, 'visible' => 1, 'language'=>'es'
 					?>
 					<li class="nav-item">
 						<?php
-						if (count($item->menus)>0) { ?>
+						if (count($item->menus)>0 && $item->typeLink=="dropdown") { ?>
 						    <a class="nav-link" href="<?= $url ?>" data-toggle="collapse" data-target="#submenu<?= $item->id ?>"><?= $item["title"] ?></a>
 						    <ul id="submenu<?= $item->id ?>" class="submenu collapse show">
 						    	<?php foreach ($item->menus as $sitem) {
@@ -111,13 +115,20 @@ $menuItems ->andWhere(['menuId'=>$homeMenu->id, 'visible' => 1, 'language'=>'es'
 						    	    }
 						    	    ?>
 						    	    <li>
-						    	    	<a class="nav-link" href="<?= $surl ?>" target="<?= $sitem["target"] ?>"><?= $sitem["title"] ?></a>
+						    	    	<a class="nav-link" href="<?= $surl ?>" target="<?= $sitem["target"] ?>">
+						    	    		
+						    	    		<?= $sitem["title"] ?>
+						    	    	</a>
 						    	    </li>
 						    	<?php } ?>
 						    </ul>
 						<?php }
 						else{ ?>
-						<a class="nav-link" href="<?= $url ?>" target="<?= $item["target"] ?>"><?= $item["title"] ?></a>
+						<a class="nav-link text-center" href="<?= $url ?>" target="<?= $item["target"] ?>">
+							<img src="<?= $item->getIcon() ?>" class="align-self-center" alt="..." width="45">
+						    <br>
+							<?= $item["title"] ?>
+						</a>
 						<?php } ?>
 					</li>
 				<?php }

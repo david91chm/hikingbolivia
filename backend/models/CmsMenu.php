@@ -15,6 +15,7 @@ use Yii;
  * @property int|null $menuId
  * @property int|null $sorterAt
  * @property int|null $visible
+ * @property string $icon
  * @property string|null $language
  * @property string|null $extraAttr
  *
@@ -36,7 +37,7 @@ class CmsMenu extends \yii\db\ActiveRecord{
 		return [
 			[['title', 'typeLink', 'target'], 'required'],
             [['menuId', 'sorterAt', 'visible'], 'integer'],
-            [['language', 'extraAttr'], 'string'],
+            [['language', 'extraAttr', 'icon'], 'string'],
             [['title'], 'string', 'max' => 200],
             [['typeLink', 'target'], 'string', 'max' => 15],
             [['linkUrl'], 'string', 'max' => 100],
@@ -59,6 +60,7 @@ class CmsMenu extends \yii\db\ActiveRecord{
 			'visible' => 'Visible',
 			'language' => 'Idioma',
 			'extraAttr' => 'Extra Atributos',
+		    'icon' => 'Ícono'
 		];
 	}
 	
@@ -94,6 +96,13 @@ class CmsMenu extends \yii\db\ActiveRecord{
 	*/
 	public function getMenus(){
 	    return $this->hasMany(CmsMenu::className(), ['menuId' => 'id'])->select(["id", "typeLink", "linkUrl", "target", "menuId", "visible", "language", "translate_menu(id, '".Yii::$app->language."', title) AS title"])->andWhere(['language'=>'es']);
+	}
+	
+	public function getIcon($size = "m") {
+	    //if($this->icon!=""){
+	        return Yii::$app->urlMedia->baseUrl."/images/".$this->icon;
+	    //}
+	    return Yii::$app->urlMedia->baseUrl."/images/icon-check.png";
 	}
 	/*
 	* Sorted Items CmsMenu

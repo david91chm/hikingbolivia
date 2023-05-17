@@ -16,7 +16,7 @@ class CmsMenuApi extends CmsMenu{
     public function rules(){
 		return [
 			[['id', 'menuId', 'sorterAt', 'visible'], 'integer'],
-            [['title', 'typeLink', 'linkUrl', 'target', 'translations', 'extraAttr'], 'safe'],
+            [['title', 'typeLink', 'linkUrl', 'target', 'translations', 'extraAttr', 'icon'], 'safe'],
 		];
 	}
 

@@ -91,6 +91,7 @@ class CmsMenuController extends Controller
 	public function actionCreate($menuId = null){
 		$model = new CmsMenu();
 		$model->menuId = $menuId;
+		$model->language = Yii::$app->language;
 		$model->visible = 1;
 
 		if ($model->load(Yii::$app->request->post())) {

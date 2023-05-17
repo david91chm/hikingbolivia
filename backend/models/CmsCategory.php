@@ -10,6 +10,7 @@ use Yii;
  * @property int $id
  * @property string $title
  * @property string $url
+ * @property string $banner
  * @property string|null $language
  * @property string|null $description
  * @property int|null $categoryId
@@ -68,6 +69,13 @@ class CmsCategory extends \yii\db\ActiveRecord{
 	}
 	public function getCategory(){
 	    return $this->hasOne(CmsCategory::className(), ['id' => 'categoryId']);
+	}
+	
+	public function getImgBanner($size = "m") {
+	    if($this->banner){
+	        return Yii::$app->urlMedia->baseUrl."/uploads/".$size."/".$this->banner;
+	    }
+	    return Yii::$app->urlMedia->baseUrl."/images/blank-img.jpg";
 	}
 	/*
 	* Sorted Items CmsCategory
