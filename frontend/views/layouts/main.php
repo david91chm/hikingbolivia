@@ -159,11 +159,6 @@ $menuItems->orderBy(['sorterAt'=>SORT_ASC])
 </main>
 
 <style>
-footer{
-	background:#ff0000;
-	padding-top:50px;
-	padding-bottom:50px;
-}
 .my-aut{
 	margin-top: auto;
     margin-bottom: auto;
@@ -177,9 +172,8 @@ footer{
 }
 
 </style>
-<footer class="">
+<footer class=" p-4">
     <div class="container">
-        
 			<div class="row justify-content-center">
 				<div class="col-3 my-aut text-center">
 				  <div class="social-btns text-center">

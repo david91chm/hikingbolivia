@@ -124,6 +124,9 @@ main .myContent {
 .card-header {
   /*text-shadow: 0.5px 0.5px 0.2px #fff;*/
 }
+footer {
+  background: #ff0000;
+}
 @media screen and (max-height: 450px) {
   .sidenav {
     padding-top: 15px;

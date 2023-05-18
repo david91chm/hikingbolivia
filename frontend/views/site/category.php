@@ -32,7 +32,11 @@ $this->registerJsFile(Yii::$app->request->BaseUrl."/js/aos.js",['depends' => [\y
 				        'class' => 'pagination',
 				    ],
 				    'linkContainerOptions' => ['class' => 'page-item'],
-				    'linkOptions' => ['class' => 'page-link']
+				    'linkOptions' => ['class' => 'page-link'],
+				    //'linkLastOptions' => 'mydisable',
+				    //'lastPageLabel' => 'last',
+				    //'nextPageCssClass' => 'next-1',
+				    //'lastPageLabelOptions'=>['class'=>'dsdd']
 				],
 			]) ?>
 		<?php Pjax::end(); ?>
