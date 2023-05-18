@@ -25,6 +25,15 @@ $this->registerJsFile(Yii::$app->request->BaseUrl."/js/aos.js",['depends' => [\y
 				'itemView'=> function($model) {
 					return $this->render('category-view', ['item'=>$model]);
 				},
+				'pager' => [
+				    'maxButtonCount' => 5,
+				    'options' => [
+				        //'tag' => 'ul',
+				        'class' => 'pagination',
+				    ],
+				    'linkContainerOptions' => ['class' => 'page-item'],
+				    'linkOptions' => ['class' => 'page-link']
+				],
 			]) ?>
 		<?php Pjax::end(); ?>
 </div>

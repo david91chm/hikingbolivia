@@ -173,7 +173,7 @@ footer{
 	font-size:20px;
 }
 .icon{
-	font-size:50px;
+	font-size:40px;
 }
 
 </style>
@@ -198,7 +198,7 @@ footer{
 			</div>
         
     </div>
-
+	<p class="text-center pt-3">© 2022. Todos los derechos reservados por Hiking Bolivia. Desarrollado por <a href="#">MegApp</a></p>
 </footer>
 
 <?php $this->endBody() ?>
