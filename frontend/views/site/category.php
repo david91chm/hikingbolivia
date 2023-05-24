@@ -16,7 +16,7 @@ $this->registerJsFile(Yii::$app->request->BaseUrl."/js/aos.js",['depends' => [\y
 		<?= ListView::widget([
 				'id'=>'portfolio-grid',
 				'options'=>['class'=>'list-view row thumbnails'],
-				'layout'=>'{items} <div class="col-md-12">{pager}</div>',
+				'layout'=>'{items} <div class="col-md-12 mt-3">{pager}</div>',
 		    'dataProvider' => $providerPackages,
 				'itemOptions' => ['class' => 'col-12 col-md-6'],
 				/*'itemView' => function ($model, $key, $index, $widget) {

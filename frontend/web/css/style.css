@@ -61,11 +61,35 @@ a[data-toggle="collapse"] {
     transform: translateY(-50%);
 }*/
 @media (max-width: 768px) {
+  body p {
+    font-size: 0.7rem;
+  }
+  body .btn {
+    font-size: 0.7rem;
+  }
   #sidebar {
     margin-left: -250px;
   }
   #sidebar.active {
     margin-left: 0;
+  }
+  .box-item-cat .boxImage {
+    height: 150px !important;
+  }
+  .box-item-cat .boxImage h3 {
+    font-size: 1rem !important;
+  }
+  .box-item-cat .boxImage .float-none .fa-3x {
+    font-size: 2em;
+  }
+  .box-card-item .card-body {
+    padding: 0.5rem;
+  }
+  .box-card-item h5 {
+    font-size: 0.8rem !important;
+  }
+  .box-card-item img {
+    width: 70px !important;
   }
 }
 .sidenav .closebtn {
@@ -157,23 +181,26 @@ footer {
   font-size: 1.5rem;
   color: #fff;
 }
-.boxImage {
-  background-color: #fff;
-  overflow: hidden;
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center center;
-  position: relative;
-  display: block;
-  width: 80px;
-  height: 60px;
-  border-radius: 5px !important;
-  border: 1px solid #ddd;
-  margin-right: 10px;
-}
+/*.boxImage{
+    background-color: #fff;
+    overflow: hidden;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    position: relative;
+    display: block;
+    width: 80px;
+    height: 60px;
+    border-radius: 5px !important;
+    border: 1px solid #ddd;
+	margin-right: 10px;
+}*/
 .box-card-item {
   background-color: rgba(0, 0, 0, 0.2) !important;
   box-shadow: 1px 1px 10px #151515;
+}
+.box-card-item img {
+  width: 150px;
 }
 .box-item-cat {
   /*background-color: #E30513;*/
@@ -206,8 +233,12 @@ footer {
   font-weight: bold;
   color: #f00;
 }
+.box-item-cat .boxImage .float-none {
+  display: none;
+}
 .box-item-cat:hover {
   box-shadow: #000;
+  cursor: pointer;
 }
 .box-item-cat:hover .boxImage {
   -webkit-transition: .3s all ease;
@@ -236,4 +267,12 @@ footer {
   -ms-transition: height 0s 500ms, opacity 300ms ease-in-out;
   -o-transition: height 0s 500ms, opacity 300ms ease-in-out;
   transition: height 0s 500ms, opacity 300ms ease-in-out;
+}
+.box-item-cat:hover .card-body .float-none {
+  display: block;
+  color: #f00;
+  position: absolute;
+  left: 45%;
+  top: 40%;
+  right: auto;
 }

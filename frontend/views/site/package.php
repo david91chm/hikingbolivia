@@ -12,7 +12,7 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
 ?>
 <div class="container pt-7">
     <div class="row">
-    	<div class="col-12 col-md-4">
+    	<div class="col-12 col-md-12">
     		<h1 class="ft-1-3"><?= $this->title ?></h1>
     		<p><?= $model->description ?></p>
     		<div class="row text-center">
@@ -41,7 +41,7 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
                 </div>
     		</div>
     	</div>
-    	<div class="col-12 col-md-8">
+    	<div class="col-12 col-md-12">
     		<div class="owl-carousel slide-one-item">
     			<?php foreach ($galleryList as $gItem) { ?>
               <div class="site-section-cover overlay img-bg-section-pkg rounded" style="background-image: url('<?= Yii::$app->urlMedia->baseUrl."/uploads/s/".$gItem->fileName ?>'); " >
