@@ -38,17 +38,32 @@ $menuItems->orderBy(['sorterAt'=>SORT_ASC])
 <header>
     <nav id="w0" class="navbar navbar-expand-md navbar-dark fixed-top navbar">
         <div class="container-fluid">
-        <button type="button" id="sidebarCollapse" class="btn">
+			<button type="button" id="sidebarCollapse" class="btn">
                 <i class="fas fa-bars fa-3x text-white"></i> 
             </button>
             <!--button type="button" class="navbar-toggler1" data-toggle="collapse" data-target="#w0-collapse" aria-controls="w0-collapse" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button-->
-            <a class="navbar-brand1 float-right" href="<?= Url::home() ?>">
-            	<img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/logo-hiking.png" width="120">
+            <a class="navbar-brand " href="<?= Url::home() ?>">
+            	<img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/logo-hiking.png">
             </a>
             <!--button type="button" class="navbar-toggler1" ><span class="navbar-toggler-icon"></span></button-->
-            <a class="navbar-brand1 float-right" href="/">
-            	Language <img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/lang-us.png" width="30">
-            </a>
+			<div class="buttons-right">
+    			<div class="social-btn-nav text-right">
+    				<a href="https://www.youtube.com/channel/UCI7APY_VD7KgcVhPDfQamDg" target="_blank" class="btn btn-secondary"><i class="icon-nav fab fa-youtube"></i></a>
+    				<!--a href="#" class="btn btn-secondary"><i class="icon-nav fab fa-instagram"></i></a-->
+    				<a href="https://www.facebook.com/hikingboliviatours/" class="btn btn-secondary" target="_blank"><i class="icon-nav fab fa-facebook-square"></i></a>
+    				<a href="https://api.whatsapp.com/send?phone=59171508169&text=Hi Hiking Bolivia" target="_blank" class="btn btn-secondary"><i class="icon-nav fab fa-whatsapp"></i></a>
+    				<a href="#" class="btn btn-secondary" target="_blank"><i class="icon-nav fas fa-map"></i></a>
+    				<!--a class=" btn-lg1"><img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/bo.svg" class="icon-nav map" width="20px"></a-->
+    				<a href="#" class="btn btn-secondary" target="_blank"><i class="icon-nav fas fa-cloud-sun"></i></a>
+    			</div>
+                <div class="btn-language text-right">
+                	<div class="btn-group" role="group" aria-label="Basic example">
+                      <a href="#" type="button" class="btn btn-secondary"><img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/lang-us.png"></a><a href="#" type="button" class="btn btn-secondary"><img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/lang-es.png"></a>
+                    </div>
+                </div>
+			
+			</div>
+			
             
             <!--div id="w0-collapse" class="collapse navbar-collapse">
                 <ul id="w1" class="navbar-nav me-auto mb-2 mb-md-0 nav">
@@ -66,7 +81,7 @@ $menuItems->orderBy(['sorterAt'=>SORT_ASC])
         </div>
 	</nav>
 </header>
-<div id="sidebar" class="sidenav active">
+<div id="sidebar" class="sidenav">
   <a class="closebtn">&times;</a>
   <ul class="navbar-nav nav">
   <?php
@@ -157,36 +172,35 @@ $menuItems->orderBy(['sorterAt'=>SORT_ASC])
         <?= $content ?>
     </div>
 </main>
-
-<style>
-.my-aut{
-	margin-top: auto;
-    margin-bottom: auto;
-}
-.social-btns a{
-	color:#000000;
-	font-size:20px;
-}
-.icon{
-	font-size:40px;
-}
-
-</style>
-<footer class=" p-4">
+<footer class="p-4">
     <div class="container">
 			<div class="row justify-content-center">
-				<div class="col-3 my-aut text-center">
+				<div class="col-6 col-md-4 my-aut text-center">
 				  <div class="social-btns text-center">
-				   <a type="button" class=" btn-lg"><i class="icon fab fa-instagram "></i></a>
-				   <a type="button" class=" btn-lg"><i class="icon fab fa-facebook-f"></i></a>
-				   <a type="button" class=" btn-lg"><i class="icon fab fa-whatsapp"></i></a>
+				   <div class="social-btns text-center">
+						<h4><a href="https://goo.gl/maps/zx1vp5GkYvWZHcwq5" target="_blank" class=" btn-lg"><i class="icon fas fa-map-marked"></i></a> <strong>Dirección</strong></h4>
+                        <div><strong>Calle:</strong> Sagarnaga #383 Z. Rosario</div>
+                        <div><strong>Telf.:</strong> (+591) 2-2458018 Cel.: (+591) 71516336, (+591) 71508169</div>
+                        <div><strong>E-mails:</strong> info@hikingbolivia.com; hikingbolivia@gmail.com</div>
+				   </div>
+				  
+				   <!--<a type="button" class=" btn-lg"><i class="icon fab fa-facebook-f"></i></a>
+				   <a type="button" class=" btn-lg"><i class="icon fab fa-whatsapp"></i></a>-->
 				  </div>
 				</div>
-				<div class="col-3 my-aut text-center">
-				  <img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/icon.png" width="120">
+				<div class="col-3 col-md-4 my-aut text-center">
+				  <a href="">
+				  <img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/icon-comentarios.png" width="100">
+				  </a>
 				</div>
-				<div class="col-3 my-aut text-center">
-				  <img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/icon-2.png" width="120">
+				<div class="col-3 col-md-4">
+				  <div class="social-btns text-right">
+				   <a href="https://www.youtube.com/channel/UCI7APY_VD7KgcVhPDfQamDg" target="_blank" class="btn"><i class="icon fab fa-youtube fa-2x"></i></a>
+				   <!--a type="button" class="btn"><i class="icon fab fa-instagram fa-2x"></i></a-->
+				   <a href="https://www.facebook.com/hikingboliviatours/" target="_blank" class="btn"><i class="icon fab fa-facebook-f fa-2x"></i></a>
+				   <a href="https://api.whatsapp.com/send?phone=59171508169&text=Hi Hiking Bolivia" target="_blank" class="btn"><i class="icon fab fa-whatsapp fa-2x"></i></a>
+				  </div>
+				  <!--img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/icon-2.png" width="120"-->
 				</div>
 			
 			</div>

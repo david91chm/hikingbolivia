@@ -53,8 +53,14 @@ body{
 	}
 }
 
-#sidebar.active {
+/*#sidebar.active {
     margin-left: -250px;
+}*/
+#sidebar {
+	margin-left: -250px;
+}
+#sidebar.active {
+	margin-left: 0;
 }
 a[data-toggle="collapse"] {
     position: relative;
@@ -75,13 +81,55 @@ a[data-toggle="collapse"] {
 		.btn{
 			font-size: 0.7rem;
 		}
+		.myContent {
+		  padding-left: 1rem !important;
+		  padding-right: 1rem !important;
+		}
 	}
-    #sidebar {
-        margin-left: -250px;
-    }
-    #sidebar.active {
-        margin-left: 0;
-    }
+	header{
+		nav{
+			.navbar-brand{
+				margin-right: 0rem;
+				img{
+					width: 70px !important;
+				}
+			}
+		}
+		.buttons-right{
+			/*position: absolute;
+			display: inline-block;
+			right: 20px;
+			width: 50px;
+			top: 100px;*/
+			/*.btn {
+				border-radius:0px;
+				width: 35px;
+				padding: 0rem 0.1rem !important;
+			}
+			.btn:first-child {
+				border-radius: 0.25rem 0.25rem 0px 0px;
+			}
+			.btn:last-child {
+				border-radius:0px 0px 0.25rem 0.25rem;
+			}*/
+			.social-btn-nav{
+				display: none;
+			}
+			.btn-language{
+				.btn-group{
+					display: block;
+					img{
+						width: 22px !important;
+					}
+				}
+			}
+		}
+	}
+	#sidebar {
+		max-width: 180px !important;
+		min-width: 180px !important;
+		width: 180px !important;
+	}
 	.box-item-cat{
 		.boxImage{
 			height: 150px !important;
@@ -133,8 +181,8 @@ a[data-toggle="collapse"] {
 		}
 	}
 }
-.pt-7{
-	padding-top: 7rem !important;
+.mt-7{
+	margin-top: 7rem !important;
 }
 .text-danger{
 	color: #ff0000 !important;
@@ -161,11 +209,79 @@ main {
 		padding-bottom: 5rem;
 	}
 }
+		.buttons-attr{
+			margin-left: 15px;
+			position: absolute;
+			float: left;
+			left: 0px;
+			top: 0px;
+			width: 160px;
+			z-index: 100;
+			min-height: 50px;
+			height: auto;
+			background: rgba(0,0,0,.8);
+			border-radius: 5px;
+			padding: 15px;
+		}
 .card-header{
 	/*text-shadow: 0.5px 0.5px 0.2px #fff;*/
 }
+header{
+	nav{
+		.navbar-brand{
+			img{
+				width: 120px;
+			}
+		}
+	}
+	.buttons-right{
+		margin-top: -20px;
+		.social-btn-nav{
+			padding-bottom: 10px;
+			a{
+				color: #f00;
+				font-size: 20px;
+				padding: 0rem 0.3rem !important;
+				background-color: rgba(0,0,0,.8) !important;
+				border: 1px solid #151515;
+			}
+			a:hover i{
+				color:#fff;
+				transition: transform .2s;
+				transform: scale(1.2); /* (150% zoom - Note: if the zoom is too large, it will go outside of the viewport) */
+			}
+		}
+		.btn-language{
+			a.btn{
+				padding: 0.1rem !important;
+				background-color: rgba(0,0,0,.2) !important;
+				border: 1px solid #151515;
+				img{
+					border:1px solid #fff;
+					width: 30px;
+					margin: 5px;
+				}
+			}
+		}
+		.map{
+			margin-top:-10px;
+		}
+	}
+}
 footer{
 	background:#ff0000;
+	color: #000;
+	h1, h2, h3, h4, h5{
+		color: #000;
+	}
+	.social-btns{
+		a{
+			color: #000;
+		}
+	}
+	p{
+		color: #fff;
+	}
 }
 @media screen and (max-height: 450px) {
   .sidenav {padding-top: 15px;}

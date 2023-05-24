@@ -10,59 +10,55 @@ $this->registerJsFile(Yii::$app->request->BaseUrl."/js/home.js",['depends' => [\
 $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.carousel.min.css",['depends' => [\yii\web\JqueryAsset::className()]]);
 $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.css",['depends' => [\yii\web\JqueryAsset::className()]]);
 ?>
-<div class="container pt-7">
+<hr>
+<div class="container p-3 mt-7" style="box-shadow: 0px 0px 49px #00000054;">
     <div class="row">
     	<div class="col-12 col-md-12">
-    		<h1 class="ft-1-3"><?= $this->title ?></h1>
-    		<p><?= $model->description ?></p>
-    		<div class="row text-center">
-    			<div class="col-md-4">
-                    <div id="TT_FCdgbxtBdKrapFsK7AV1EEkk1WnK1pplLtkdEcy5q1j" class="text-center">El tiempo - Tutiempo.net</div>
-                    <script type="text/javascript" src="https://www.tutiempo.net/s-widget/l_FCdgbxtBdKrapFsK7AV1EEkk1WnK1pplLtkdEcy5q1j"></script>
-                    
-                </div>
-                <div class="col-md-4 text-center">
-                	<i class="far fa-light fa-clock fa-3x text-danger"></i><br>
-                	Duración <?= $model->ndays ?> dias
-                </div>
-                <div class="col-md-4 text-center">
-                	<i class="fas fa-sharp fa-regular fa-3x fa-stopwatch text-danger"></i><br>
-                	Temporada Mayo
-                </div>
-                <div class="col-md-12">
-                	<hr>
-                	<label class="text-center font-weight-bold d-block mb-0">Compartir</label>
-                    <div class="links_rrss text-center">
-                        <a target="_blank" href="https://www.facebook.com/sharer.php?u=<?= Yii::$app->urlManager->createAbsoluteUrl(['site/package', 'url'=>$model->url]) ?>"><i class="fab fa-facebook-f"></i></a>
-                        <a target="_blank" href="https://api.whatsapp.com/send?text=<?= Yii::$app->urlManager->createAbsoluteUrl(['site/package', 'url'=>$model->url]) ?>"><i class="fab fa-whatsapp"></i></a>
-                        <a target="_blank" href="https://twitter.com/intent/tweet?url=<?= Yii::$app->urlManager->createAbsoluteUrl(['site/package', 'url'=>$model->url]) ?>"><i class="fab fa-twitter"></i></a>
-                        <a target="_blank" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=<?= Yii::$app->urlManager->createAbsoluteUrl(['site/package', 'url'=>$model->url]) ?>"><i class="fab fa-linkedin-in"></i></a>
-                    </div>
-                </div>
-    		</div>
+    		
+    		<h1 class="ft-1-3"><?= $this->title ?></h1>    		
     	</div>
     	<div class="col-12 col-md-12">
+    		<div class="buttons-attr">
+    			<div class="row text-center">
+        			<div class="col-md-12">
+                        <div id="TT_FCdgbxtBdKrapFsK7AV1EEkk1WnK1pplLtkdEcy5q1j" class="text-center">El tiempo - Tutiempo.net</div>
+                        <script type="text/javascript" src="https://www.tutiempo.net/s-widget/l_FCdgbxtBdKrapFsK7AV1EEkk1WnK1pplLtkdEcy5q1j"></script>
+                        
+                    </div>
+                    <div class="col-md-12 text-center">
+                    	<i class="far fa-light fa-clock fa-3x text-danger"></i><br>
+                    	Duración <?= $model->ndays ?> dias
+                    </div>
+                    <div class="col-md-12 text-center">
+                    	<i class="fas fa-sharp fa-regular fa-3x fa-stopwatch text-danger"></i><br>
+                    	Temporada Mayo
+                    </div>
+                    <div class="col-md-12">
+                    </div>
+        		</div>
+    		</div>
     		<div class="owl-carousel slide-one-item">
     			<?php foreach ($galleryList as $gItem) { ?>
-              <div class="site-section-cover overlay img-bg-section-pkg rounded" style="background-image: url('<?= Yii::$app->urlMedia->baseUrl."/uploads/s/".$gItem->fileName ?>'); " >
-                <div class="container">
-                  <div class="row align-items-center justify-content-center text-center">
-                    <div class="col-md-12 col-lg-7">
-                      <h1 data-aos="fade-up" data-aos-delay=""><b>Welcome</b><br>to this high <br>adventure</h1>  
-                      <p class="mb-5" data-aos="fade-up" data-aos-delay="100">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae, cumque vitae animi.</p>
-                      <p data-aos="fade-up" data-aos-delay="200"><a href="#" class="btn btn-outline-white border-w-2 btn-md">Get in touch</a></p>
-                    </div>
-                  </div>
-                </div>
-        
-              </div>
-           <?php } ?>
-
-    </div>
+                      <div class="site-section-cover overlay img-bg-section-pkg rounded" style="background-image: url('<?= Yii::$app->urlMedia->baseUrl."/uploads/s/".$gItem->fileName ?>'); " >
+                        <div class="container">
+                          <div class="row align-items-center justify-content-center text-center">
+                            <!--div class="col-md-12 col-lg-7">
+                              <h1 data-aos="fade-up" data-aos-delay=""><b>Welcome</b><br>to this high <br>adventure</h1>  
+                              <p class="mb-5" data-aos="fade-up" data-aos-delay="100"><?= $gItem->caption ?></p>
+                            </div-->
+                          </div>
+                        </div>
+                
+                      </div>
+                   <?php } ?>
+            </div>
     	</div>
     </div>
     <hr>
     <div class="row">
+    	<div class="col-md-12">
+    		<p><?= $model->description ?></p>
+    	</div>
     	<div class="col-md-8">
     	<div class="row d-flex">
     		<?php foreach ($days as $item) { ?>
@@ -93,6 +89,14 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
     	
     	</div>
     	<div class="col-md-4">
+    		<label class="text-center font-weight-bold d-block mb-0">Compartir</label>
+                    <div class="links_rrss text-center">
+                        <a target="_blank" href="https://www.facebook.com/sharer.php?u=<?= Yii::$app->urlManager->createAbsoluteUrl(['site/package', 'url'=>$model->url]) ?>"><i class="fab fa-facebook-f"></i></a>
+                        <a target="_blank" href="https://api.whatsapp.com/send?text=<?= Yii::$app->urlManager->createAbsoluteUrl(['site/package', 'url'=>$model->url]) ?>"><i class="fab fa-whatsapp"></i></a>
+                        <a target="_blank" href="https://twitter.com/intent/tweet?url=<?= Yii::$app->urlManager->createAbsoluteUrl(['site/package', 'url'=>$model->url]) ?>"><i class="fab fa-twitter"></i></a>
+                        <a target="_blank" href="https://www.linkedin.com/shareArticle?mini=true&amp;url=<?= Yii::$app->urlManager->createAbsoluteUrl(['site/package', 'url'=>$model->url]) ?>"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+    	
     		<h4 class="text-center mt-3">Consultas y reservas</h4>
         <form [formGroup]="form" (ngSubmit)="sendReservation($event)">
           <div class="form-group">
@@ -135,7 +139,7 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
     </div>
     <hr style="border-top: 1px solid #4f4f4f">
     <div class="row">
-    	<div>
+    	<div class="col-md-12">
     	<h4>Otros paquetes</h4>
     	<?php foreach ($others as $item) { ?>
         <div class="d-flex " style="border-bottom: 1px solid #4f4f4f; margin-bottom: 10px;">

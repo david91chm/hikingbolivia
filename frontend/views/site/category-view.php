@@ -6,7 +6,7 @@
       <div class="media-body">
         <h5 class="mt-0"><?= $item->title ?></h5>
         <p class="mb-0"><?= $item->description ?></p>
-        <a href="<?= yii\helpers\Url::to(['site/category', 'url'=>$item->url]) ?>" class="btn btn-danger float-right">Ver más</a>
+        <a href="<?= yii\helpers\Url::to(['site/package', 'url'=>$item->url]) ?>" class="btn btn-danger float-right">Ver más</a>
       </div>
     </div>
   </div>
