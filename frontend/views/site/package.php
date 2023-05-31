@@ -38,7 +38,9 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
         		</div>
     		</div>
     		<div class="owl-carousel slide-one-item">
-    			<?php foreach ($galleryList as $gItem) { ?>
+    			<?php
+    			if (count($galleryList)>0) {
+    			    foreach ($galleryList as $gItem) { ?>
                       <div class="site-section-cover overlay img-bg-section-pkg rounded" style="background-image: url('<?= Yii::$app->urlMedia->baseUrl."/uploads/s/".$gItem->fileName ?>'); " >
                         <div class="container">
                           <div class="row align-items-center justify-content-center text-center">
@@ -50,7 +52,22 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
                         </div>
                 
                       </div>
-                   <?php } ?>
+                   <?php }
+    			}
+    			else{ ?>
+    			<div class="site-section-cover overlay img-bg-section-pkg rounded" style="background-image: url('<?= Yii::$app->urlMedia->baseUrl."/images/banner-img.jpg" ?>'); " >
+                        <div class="container">
+                          <div class="row align-items-center justify-content-center text-center">
+                            <!--div class="col-md-12 col-lg-7">
+                              <h1 data-aos="fade-up" data-aos-delay=""><b>Welcome</b><br>to this high <br>adventure</h1>  
+                              <p class="mb-5" data-aos="fade-up" data-aos-delay="100">-</p>
+                            </div-->
+                          </div>
+                        </div>
+                
+                      </div>
+    			
+    			<?php } ?>
             </div>
     	</div>
     </div>

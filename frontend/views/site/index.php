@@ -44,15 +44,15 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
 
 <?php
 foreach ($trekkingList as $item) { ?>
-    <div class="col-12 col-md-6">
+    <div class="col-12 col-md-6 " data-aos="zoom-in">
     <div class="card mt-3 box-card-item" style="width: ;">
   <div class="card-body p-md-1">
     <div class="media">
     	
-      <img src="<?= $item->getImgBanner($item->id) ?>" class="rounded align-self-center mr-3" alt="..." width="150">
+      <img src=" <?= Yii::$app->urlMedia->baseUrl."/images/no_bg-c.png" ?>" class="rounded align-self-center mr-3" alt="<?= $item->title ?>" style="background-image: url('<?= $item->getImgBanner($item->id) ?>')">
       <div class="media-body">
-        <h5 class="mt-0"><?= $item->title ?></h5>
-        <p><?= $item->description ?></p>
+        <h5 class="mt-0"><a href="<?= Url::to(['site/package', 'url'=>$item->url]) ?>"><?= $item->title ?></a></h5>
+        <p class="" style=""><?= $item->description ?></p>
         
       </div>
     </div>
@@ -69,11 +69,11 @@ foreach ($trekkingList as $item) { ?>
 <section class="container" id="classic-tour">
 <div class="row">
 <div class="col-12">
-	<h2 class="pt-3 text-center">Giras clásicas</h2>
+	<h2 class="pt-3 text-center" data-aos="zoom-in-right">Giras clásicas</h2>
 </div>
 <?php
 foreach ($categoryList as $item) { ?>
-    <div class="col-6 col-md-4">
+    <div class="col-6 col-md-4" data-aos="flip-right">
     	    <div class="card mt-4 box-item-cat" style="width: ;">
   <div class="card-body">
   <div class="boxImage p-4 text-center" style="background-image: url('<?= $item->getImgBanner() ?>')">
@@ -92,7 +92,7 @@ foreach ($categoryList as $item) { ?>
 	<div class="row">
 		<div class="col-md-12 pt-3 text-center">
 		<hr style="border-top: 1px solid #4f4f4f">
-		<h2>Montañas en Bolivia</h2> 
+		<h2 data-aos="zoom-in-right">Montañas en Bolivia</h2> 
 <!-- Generator: Adobe Illustrator 25.2.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
 <svg class="pb-3" width="360" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
 	 viewBox="0 0 1000 1132" style="enable-background:new 0 0 1000 1132;" xml:space="preserve">

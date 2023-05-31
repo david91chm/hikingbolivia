@@ -54,7 +54,7 @@ $menuItems->orderBy(['sorterAt'=>SORT_ASC])
     				<a href="https://api.whatsapp.com/send?phone=59171508169&text=Hi Hiking Bolivia" target="_blank" class="btn btn-secondary"><i class="icon-nav fab fa-whatsapp"></i></a>
     				<a href="#" class="btn btn-secondary" target="_blank"><i class="icon-nav fas fa-map"></i></a>
     				<!--a class=" btn-lg1"><img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/bo.svg" class="icon-nav map" width="20px"></a-->
-    				<a href="#" class="btn btn-secondary" target="_blank"><i class="icon-nav fas fa-cloud-sun"></i></a>
+    				<a href="https://www.meteoblue.com/es/tiempo/semana/la-paz_bolivia_3911925" class="btn btn-secondary" target="_blank"><i class="icon-nav fas fa-cloud-sun"></i></a>
     			</div>
                 <div class="btn-language text-right">
                 	<div class="btn-group" role="group" aria-label="Basic example">
@@ -82,7 +82,7 @@ $menuItems->orderBy(['sorterAt'=>SORT_ASC])
 	</nav>
 </header>
 <div id="sidebar" class="sidenav">
-  <a class="closebtn">&times;</a>
+  <a class="closebtn"><i class="fas fa-window-close"></i></a>
   <ul class="navbar-nav nav">
   <?php
                 foreach($menuItems->all() as $key=>$item){
@@ -175,7 +175,7 @@ $menuItems->orderBy(['sorterAt'=>SORT_ASC])
 <footer class="p-4">
     <div class="container">
 			<div class="row justify-content-center">
-				<div class="col-6 col-md-4 my-aut text-center">
+				<div class="col-12 col-md-4 my-aut text-center" data-aos="fade-left">
 				  <div class="social-btns text-center">
 				   <div class="social-btns text-center">
 						<h4><a href="https://goo.gl/maps/zx1vp5GkYvWZHcwq5" target="_blank" class=" btn-lg"><i class="icon fas fa-map-marked"></i></a> <strong>Dirección</strong></h4>
@@ -188,12 +188,12 @@ $menuItems->orderBy(['sorterAt'=>SORT_ASC])
 				   <a type="button" class=" btn-lg"><i class="icon fab fa-whatsapp"></i></a>-->
 				  </div>
 				</div>
-				<div class="col-3 col-md-4 my-aut text-center">
+				<div class="col-6 col-md-4 my-aut text-center" data-aos="fade-up">
 				  <a href="">
 				  <img src="<?= Yii::$app->urlMedia->baseUrl ?>/images/icon-comentarios.png" width="100">
 				  </a>
 				</div>
-				<div class="col-3 col-md-4">
+				<div class="col-6 col-md-4" data-aos="fade-right">
 				  <div class="social-btns text-right">
 				   <a href="https://www.youtube.com/channel/UCI7APY_VD7KgcVhPDfQamDg" target="_blank" class="btn"><i class="icon fab fa-youtube fa-2x"></i></a>
 				   <!--a type="button" class="btn"><i class="icon fab fa-instagram fa-2x"></i></a-->
