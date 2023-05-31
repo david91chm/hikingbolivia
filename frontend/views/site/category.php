@@ -18,7 +18,7 @@ $this->registerJsFile(Yii::$app->request->BaseUrl."/js/aos.js",['depends' => [\y
 				'options'=>['class'=>'list-view row thumbnails'],
 				'layout'=>'{items} <div class="col-md-12 mt-3">{pager}</div>',
 		    'dataProvider' => $providerPackages,
-				'itemOptions' => ['class' => 'col-12 col-md-6'],
+				'itemOptions' => ['class' => 'col-12 col-md-6 ', "data-aos"=>"fade-up"],
 				/*'itemView' => function ($model, $key, $index, $widget) {
 					return Yii::$app->controller->renderPartial('_itemView', ['prod'=>$model]);
 				},*/

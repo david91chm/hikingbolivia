@@ -334,6 +334,34 @@ footer p {
   color: #ff0000;
   text-decoration: none;
 }
+.pagination li:first-child span {
+  border-top-left-radius: 0.25rem;
+  border-bottom-left-radius: 0.25rem;
+}
+.pagination li:last-child span {
+  border-top-right-radius: 0.25rem;
+  border-bottom-right-radius: 0.25rem;
+}
+.pagination li:first-child span,
+.pagination li:last-child span {
+  position: relative;
+  display: block;
+  padding: 0.5rem 0.75rem;
+  margin-left: -1px;
+  line-height: 1.25;
+  color: #f00;
+  background-color: #fff;
+  border: 1px solid #dee2e6;
+  margin-left: 0;
+}
+.pagination li a {
+  color: #f00;
+}
+.pagination li.active a {
+  background-color: #f00 !important;
+  color: #fff;
+  border-color: #f00 !important;
+}
 .box-item-cat {
   /*background-color: #E30513;*/
   animation: fadeIn;
