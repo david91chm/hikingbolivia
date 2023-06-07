@@ -11,7 +11,41 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.carousel.min.css",[
 $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.css",['depends' => [\yii\web\JqueryAsset::className()]]);
 ?>
 <hr>
-<div class="container p-3 mt-7" style="box-shadow: 0px 0px 49px #00000054;">
+<div class="container-fluid mt-7">
+	<div class="owl-carousel slide-one-item">
+		<?php
+		if (count($galleryList)>0) {
+		    foreach ($galleryList as $gItem) { ?>
+              <div class="site-section-cover overlay img-bg-section-pkg rounded" style="background-image: url('<?= Yii::$app->urlMedia->baseUrl."/uploads/xl/".$gItem->fileName ?>'); " >
+                <div class="container">
+                  <div class="row align-items-center justify-content-center text-center">
+                    <!--div class="col-md-12 col-lg-7">
+                      <h1 data-aos="fade-up" data-aos-delay=""><b>Welcome</b><br>to this high <br>adventure</h1>  
+                      <p class="mb-5" data-aos="fade-up" data-aos-delay="100"><?= $gItem->caption ?></p>
+                    </div-->
+                  </div>
+                </div>
+        
+              </div>
+           <?php }
+		}
+		else{ ?>
+		<div class="site-section-cover overlay img-bg-section-pkg rounded" style="background-image: url('<?= Yii::$app->urlMedia->baseUrl."/images/banner-img.jpg" ?>'); " >
+                <div class="container">
+                  <div class="row align-items-center justify-content-center text-center">
+                    <!--div class="col-md-12 col-lg-7">
+                      <h1 data-aos="fade-up" data-aos-delay=""><b>Welcome</b><br>to this high <br>adventure</h1>  
+                      <p class="mb-5" data-aos="fade-up" data-aos-delay="100">-</p>
+                    </div-->
+                  </div>
+                </div>
+        
+              </div>
+		
+		<?php } ?>
+    </div>
+</div>
+<div class="container p-3" style="box-shadow: 0px 0px 49px #00000054; background: rgba(0,0,0,0.3);">
     <div class="row">
     	<div class="col-12 col-md-12">
     		
@@ -37,41 +71,9 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
                     </div>
         		</div>
     		</div>
-    		<div class="owl-carousel slide-one-item">
-    			<?php
-    			if (count($galleryList)>0) {
-    			    foreach ($galleryList as $gItem) { ?>
-                      <div class="site-section-cover overlay img-bg-section-pkg rounded" style="background-image: url('<?= Yii::$app->urlMedia->baseUrl."/uploads/s/".$gItem->fileName ?>'); " >
-                        <div class="container">
-                          <div class="row align-items-center justify-content-center text-center">
-                            <!--div class="col-md-12 col-lg-7">
-                              <h1 data-aos="fade-up" data-aos-delay=""><b>Welcome</b><br>to this high <br>adventure</h1>  
-                              <p class="mb-5" data-aos="fade-up" data-aos-delay="100"><?= $gItem->caption ?></p>
-                            </div-->
-                          </div>
-                        </div>
-                
-                      </div>
-                   <?php }
-    			}
-    			else{ ?>
-    			<div class="site-section-cover overlay img-bg-section-pkg rounded" style="background-image: url('<?= Yii::$app->urlMedia->baseUrl."/images/banner-img.jpg" ?>'); " >
-                        <div class="container">
-                          <div class="row align-items-center justify-content-center text-center">
-                            <!--div class="col-md-12 col-lg-7">
-                              <h1 data-aos="fade-up" data-aos-delay=""><b>Welcome</b><br>to this high <br>adventure</h1>  
-                              <p class="mb-5" data-aos="fade-up" data-aos-delay="100">-</p>
-                            </div-->
-                          </div>
-                        </div>
-                
-                      </div>
-    			
-    			<?php } ?>
-            </div>
+    		
     	</div>
     </div>
-    <hr>
     <div class="row">
     	<div class="col-md-12">
     		<p><?= $model->description ?></p>
@@ -157,7 +159,7 @@ $this->registerCssFile(Yii::$app->request->BaseUrl."/css/owl.theme.default.min.c
     <hr style="border-top: 1px solid #4f4f4f">
     <div class="row">
     	<div class="col-md-12">
-    	<h4>Otros paquetes</h4>
+    	<h3 class="text-white">Otros paquetes</h3>
     	<?php foreach ($others as $item) { ?>
         <div class="d-flex " style="border-bottom: 1px solid #4f4f4f; margin-bottom: 10px;">
           <div class="flex-shrink-0">

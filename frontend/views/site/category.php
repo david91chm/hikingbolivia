@@ -7,9 +7,20 @@ use yii\widgets\ListView;
 $this->title = $model->title;
 $this->registerJsFile(Yii::$app->request->BaseUrl."/js/aos.js",['depends' => [\yii\web\JqueryAsset::className()]]);
 ?>
-<div class="myContent">
-<h1><?= $model->title ?></h1>
-<pre><?php //print_r($packages) ?></pre>
+<div class="container-fluid page-header py-5 pb-0 mb-5 mt-7" style="background-image: url('<?= Yii::$app->urlMedia->baseUrl."/uploads/m/".$model->banner ?>')">
+        <div class="container py-5">
+        <br><br>
+            <h1 class=" mb-3"><strong><?= $model->title ?></strong></h1>
+            <!--nav aria-label="breadcrumb animated slideInDown">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a class="text-white" href="#">Home</a></li>
+                    <li class="breadcrumb-item"><a class="text-white" href="#">Pages</a></li>
+                    <li class="breadcrumb-item text-white active" aria-current="page">Services</li>
+                </ol>
+            </nav-->
+        </div>
+    </div>
+<div class="container">
 <div class="row">
 <?php Pjax::begin(['id' => 'producto-grid']); ?>
 				
